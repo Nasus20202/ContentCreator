@@ -1,0 +1,186 @@
+{
+  "episodeId": "cosmic-top-5-fastest-spacecraft",
+  "series": "cosmic-top-5",
+  "title": "Cosmic Top 5 · Fastest spacecraft",
+  "badge": "Cosmic Top 5 · Fastest spacecraft",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.08
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": ["The five fastest spacecraft ever built.", "Ranked by top speed, relative to the Sun."],
+      "factIds": ["ranking", "parker-fastest"],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "img-sun",
+        "zoom": [1, 1.12],
+        "focus": [0.5, 0.5],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Cosmic Top 5",
+        "title": "The fastest spacecraft",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "n5",
+      "narration": ["Number five: Helios 1, at 238,000 kilometres an hour."],
+      "factIds": ["helios1", "ranking"],
+      "chips": [
+        {
+          "text": "#5 · HELIOS 1 · 238,000 KM/H",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-helios1-pad",
+        "zoom": [1, 1.12],
+        "focus": [0.4, 0.4],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "n4",
+      "narration": ["Number four: Europe's Solar Orbiter, about 245,000."],
+      "factIds": ["solo", "juno-kmh-rounded", "solo-esa", "ranking"],
+      "chips": [
+        {
+          "text": "#4 · SOLAR ORBITER · 245,000 KM/H",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-solo",
+        "zoom": [1, 1.15],
+        "focus": [0.5, 0.5],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "n3",
+      "narration": ["Number three: Helios 2, at 247,000.", "Its 1976 record stood for 42 years."],
+      "factIds": ["helios2", "helios2-perihelion", "record-years", "juno-kmh-rounded", "ranking"],
+      "chips": [
+        {
+          "text": "#3 · HELIOS 2 · 247,000 KM/H",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-helios2",
+        "zoom": [1, 1.12],
+        "focus": [0.45, 0.4],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "n2",
+      "narration": ["Number two: Juno, about 248,500, swinging past Jupiter in 2023."],
+      "factIds": ["juno", "juno-kmh-rounded", "helios2", "ranking"],
+      "chips": [
+        {
+          "text": "#2 · JUNO · 248,500 KM/H",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-juno",
+        "zoom": [1, 1.15],
+        "focus": [0.5, 0.45],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "n1",
+      "narration": [
+        "And number one: Parker Solar Probe, at 692,000 kilometres an hour.",
+        "It dives to 6.1 million kilometres from the Sun's surface."
+      ],
+      "factIds": ["parker", "parker-fastest", "parker-hz", "ranking"],
+      "chips": [
+        {
+          "text": "#1 · PARKER SOLAR PROBE · 692,000 KM/H",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-parker-launch",
+        "zoom": [1, 1.15],
+        "focus": [0.6, 0.5],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "gap",
+      "narration": [
+        "Two to five are within about 10,000 kilometres an hour of each other.",
+        "Parker is almost three times faster."
+      ],
+      "factIds": ["spread", "comparison", "parker", "juno-kmh-rounded", "helios1", "helios2", "ranking"],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Top speed relative to the Sun",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "#1 Parker Solar Probe",
+            "value": 692000,
+            "display": "692,000 km/h"
+          },
+          {
+            "label": "#2 Juno",
+            "value": 248500,
+            "display": "248,500 km/h"
+          },
+          {
+            "label": "#3 Helios 2",
+            "value": 247000,
+            "display": "247,000 km/h"
+          },
+          {
+            "label": "#4 Solar Orbiter",
+            "value": 245000,
+            "display": "245,000 km/h"
+          },
+          {
+            "label": "#5 Helios 1",
+            "value": 238000,
+            "display": "238,000 km/h"
+          }
+        ],
+        "note": "Drawn to scale · NASA, ESA, JPL Horizons"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": ["That's the countdown.", "Follow for the next five."],
+      "factIds": ["ranking"],
+      "template": "outro",
+      "params": {
+        "kicker": "Cosmic Top 5",
+        "cta": "FOLLOW\nFOR THE\nNEXT FIVE",
+        "footnote": "Speeds relative to the Sun: NASA, JPL Horizons"
+      }
+    }
+  ],
+  "post": {
+    "title": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️",
+    "description": "Ranked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass: https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun\nNASA, Helios 2 speed record (153,454 mph): https://nasa.gov/solar-system/parker-solar-probe-breaks-record-becomes-closest-spacecraft-to-sun\nNASA, Helios 1: https://science.nasa.gov/mission/helios-1/\nESA, Solar Orbiter factsheet: https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories: https://ssd.jpl.nasa.gov/horizons/\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.",
+    "hashtags": ["#space", "#astronomy", "#science", "#top5", "#nasa", "#parkersolarprobe"]
+  }
+}

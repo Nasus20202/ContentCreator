@@ -1,0 +1,21 @@
+{
+  "id": "weird-physics-gps-clocks",
+  "series": "weird-physics",
+  "createdAt": "2026-12-04T17:00:09.008Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "13e85be7f51473c0",
+    "factcheckedPlan": "13e85be7f51473c0",
+    "narration": "3aedfaca21425ece",
+    "video": "71d459447ba3a8834d95dd135e982b3fdfaf2a68f8c4d82e7b370c070dfd5a28"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-04T18:33:35.941Z",
+      "videoSha256": "71d459447ba3a8834d95dd135e982b3fdfaf2a68f8c4d82e7b370c070dfd5a28",
+      "note": "Approved under autoApprove on the owner's instruction (2026-12-04, chat); fact-check and QA reviews passed"
+    }
+  ]
+}

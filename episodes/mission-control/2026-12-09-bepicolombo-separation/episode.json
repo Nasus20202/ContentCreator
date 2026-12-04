@@ -1,0 +1,21 @@
+{
+  "id": "mission-control-2026-12-09-bepicolombo-separation",
+  "series": "mission-control",
+  "createdAt": "2026-12-04T16:41:43.535Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "45825d4c3ef739e7",
+    "factcheckedPlan": "45825d4c3ef739e7",
+    "narration": "9d409e8e7621d6fb",
+    "video": "3d3d0d7fde8149f1ce2e6457234c40aa7a451b58123c23a568447650fabd87fd"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-04T18:33:35.131Z",
+      "videoSha256": "3d3d0d7fde8149f1ce2e6457234c40aa7a451b58123c23a568447650fabd87fd",
+      "note": "Approved under autoApprove on the owner's instruction (2026-12-04, chat); fact-check and QA reviews passed"
+    }
+  ]
+}

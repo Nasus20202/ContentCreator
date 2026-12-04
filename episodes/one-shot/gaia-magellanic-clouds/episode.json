@@ -1,0 +1,21 @@
+{
+  "id": "one-shot-gaia-magellanic-clouds",
+  "series": "one-shot",
+  "createdAt": "2026-12-04T17:04:41.709Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "031439f065b35212",
+    "factcheckedPlan": "031439f065b35212",
+    "narration": "5eb29bfbba1da3ac",
+    "video": "7ddb5eca81a046d467537b633c6ebc0e404f39963be8dfdf1b3936391e70ceda"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-04T18:33:36.782Z",
+      "videoSha256": "7ddb5eca81a046d467537b633c6ebc0e404f39963be8dfdf1b3936391e70ceda",
+      "note": "Approved under autoApprove on the owner's instruction (2026-12-04, chat); fact-check and QA reviews passed"
+    }
+  ]
+}

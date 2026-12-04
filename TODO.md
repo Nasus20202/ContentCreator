@@ -6,16 +6,20 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Needs the owner
 
-_Nothing waiting on approval._
+- [ ] **Watch the five Claude-approved videos for 8–14 Dec** (approved under `autoApprove`, 2026-12-04). Stills can't
+      show motion, voice or the music mix; if one is off, re-render and swap it in with
+      `cc publish reschedule <id> --replace-video`.
+- [ ] **BepiColombo (Wed 9 Dec)** assumes the separation outcome is still unknown at 17:00 UTC. If ESA announces a
+      delay before then, unschedule or rewrite it.
+- [ ] **Gaia One Shot (Sat 12 Dec)** uses ESA images under CC BY-SA 3.0 IGO (the Hera image was dropped: ESA Standard
+      Licence, no commercial use). The outro says "one photo a week" over a data map.
 
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
-- Scheduled on all three platforms (17:00 UTC unless noted): 4–6 Dec, Geminids radiant (Mon 7 Dec), Sky This Week
-  Dec 14 (Fri 11 Dec), Sky Tonight Geminids (Sun 13 Dec, 15:00 UTC). The last three are the original renders, published
-  with `--cover-at 1` (2026-12-04).
-- [ ] **Gaps 8, 9, 10, 12 and 14 Dec:** episodes in production (2026-12-04): Cosmic Top 5 fastest spacecraft (Tue 8),
-      Mission Control BepiColombo separation (Wed 9), Weird Physics GPS/gravity clocks (Thu 10), One Shot Hera/Dimorphos
-      (Sat 12), Sky School (Mon 14). Owner approval → schedule.
+- Full from 5 to 14 Dec on all three platforms (30 posts, checked in Buffer 2026-12-04), 17:00 UTC except Sky Tonight
+  Geminids (Sun 13 Dec, 15:00 UTC). Geminids radiant, Sky This Week Dec 14 and Sky Tonight are the original renders,
+  published with `--cover-at 1`.
+- [ ] **Fill 15 Dec onward** as slots free up. Next: Sky This Week Dec 21 goes on Fri 18 Dec (schedule from 8 Dec).
 - [ ] **Approved, waiting for the 10-day window:** Sky This Week Dec 21 (Fri 18 Dec), Sky This Week Jan 4 (Fri 1 Jan),
       Mars opposition (Mon 15 Feb, needs a re-render and new approval). Publish older renders with `--cover-at 1`.
 - [ ] **Produce videos for 15 Dec onward** (weekday rotation in the series files).
@@ -37,6 +41,11 @@ _Nothing waiting on approval._
       decisions). If a CC-licensed clip appears on Wikimedia Commons, prefer it for future Starship episodes.
 
 ## Done
+
+- [x] 2026-12-04 Queue filled to 14 Dec: scheduled Geminids radiant, Sky This Week Dec 14 and Sky Tonight Geminids;
+      produced, Claude-approved and scheduled Cosmic Top 5 fastest spacecraft, Mission Control BepiColombo
+      separation, Weird Physics GPS clocks, One Shot Gaia Magellanic Clouds and Sky School earliest sunset. The owner
+      turned on `autoApprove` (channel decision; CLAUDE.md and the skills updated).
 
 - [x] 2026-11-26 Refilled the empty queue (twin paradox went out the same day), added a `--cover-at` option to the
       publish command, produced six new episodes, recorded the owner's approval and scheduled them.

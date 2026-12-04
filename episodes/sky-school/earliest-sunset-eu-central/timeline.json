@@ -1,0 +1,784 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "cdbc986c7b5dc4b4",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 8.135,
+      "sentences": [
+        {
+          "text": "In central Europe, this winter's earliest sunset was Saturday, at 3:58 p.m.",
+          "start": 0.15,
+          "end": 5.14,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.367
+            },
+            {
+              "w": "central",
+              "start": 0.367,
+              "end": 0.855
+            },
+            {
+              "w": "Europe,",
+              "start": 0.855,
+              "end": 1.452
+            },
+            {
+              "w": "this",
+              "start": 1.452,
+              "end": 1.777
+            },
+            {
+              "w": "winter's",
+              "start": 1.777,
+              "end": 2.32
+            },
+            {
+              "w": "earliest",
+              "start": 2.32,
+              "end": 2.862
+            },
+            {
+              "w": "sunset",
+              "start": 2.862,
+              "end": 3.296
+            },
+            {
+              "w": "was",
+              "start": 3.296,
+              "end": 3.567
+            },
+            {
+              "w": "Saturday,",
+              "start": 3.567,
+              "end": 4.272
+            },
+            {
+              "w": "at",
+              "start": 4.272,
+              "end": 4.489
+            },
+            {
+              "w": "3:58",
+              "start": 4.489,
+              "end": 4.76
+            },
+            {
+              "w": "p.m.",
+              "start": 4.76,
+              "end": 5.14
+            }
+          ]
+        },
+        {
+          "text": "But the shortest day is Monday the twenty-first.",
+          "start": 5.42,
+          "end": 7.855,
+          "words": [
+            {
+              "w": "But",
+              "start": 5.42,
+              "end": 5.63
+            },
+            {
+              "w": "the",
+              "start": 5.63,
+              "end": 5.84
+            },
+            {
+              "w": "shortest",
+              "start": 5.84,
+              "end": 6.26
+            },
+            {
+              "w": "day",
+              "start": 6.26,
+              "end": 6.47
+            },
+            {
+              "w": "is",
+              "start": 6.47,
+              "end": 6.638
+            },
+            {
+              "w": "Monday",
+              "start": 6.638,
+              "end": 6.974
+            },
+            {
+              "w": "the",
+              "start": 6.974,
+              "end": 7.184
+            },
+            {
+              "w": "twenty-first.",
+              "start": 7.184,
+              "end": 7.855
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "mornings",
+      "audioFile": "voice/mornings.wav",
+      "duration": 5.183,
+      "sentences": [
+        {
+          "text": "And the latest sunrise is after it, on New Year's Eve, at 7:58 a.m.",
+          "start": 0.15,
+          "end": 4.903,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.426
+            },
+            {
+              "w": "the",
+              "start": 0.426,
+              "end": 0.703
+            },
+            {
+              "w": "latest",
+              "start": 0.703,
+              "end": 1.145
+            },
+            {
+              "w": "sunrise",
+              "start": 1.145,
+              "end": 1.642
+            },
+            {
+              "w": "is",
+              "start": 1.642,
+              "end": 1.863
+            },
+            {
+              "w": "after",
+              "start": 1.863,
+              "end": 2.25
+            },
+            {
+              "w": "it,",
+              "start": 2.25,
+              "end": 2.637
+            },
+            {
+              "w": "on",
+              "start": 2.637,
+              "end": 2.858
+            },
+            {
+              "w": "New",
+              "start": 2.858,
+              "end": 3.134
+            },
+            {
+              "w": "Year's",
+              "start": 3.134,
+              "end": 3.577
+            },
+            {
+              "w": "Eve,",
+              "start": 3.577,
+              "end": 4.019
+            },
+            {
+              "w": "at",
+              "start": 4.019,
+              "end": 4.24
+            },
+            {
+              "w": "7:58",
+              "start": 4.24,
+              "end": 4.516
+            },
+            {
+              "w": "a.m.",
+              "start": 4.516,
+              "end": 4.903
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 11.782,
+      "sentences": [
+        {
+          "text": "By the Sun, a day is not always twenty-four hours.",
+          "start": 0.15,
+          "end": 3.031,
+          "words": [
+            {
+              "w": "By",
+              "start": 0.15,
+              "end": 0.33
+            },
+            {
+              "w": "the",
+              "start": 0.33,
+              "end": 0.555
+            },
+            {
+              "w": "Sun,",
+              "start": 0.555,
+              "end": 0.915
+            },
+            {
+              "w": "a",
+              "start": 0.915,
+              "end": 1.05
+            },
+            {
+              "w": "day",
+              "start": 1.05,
+              "end": 1.275
+            },
+            {
+              "w": "is",
+              "start": 1.275,
+              "end": 1.455
+            },
+            {
+              "w": "not",
+              "start": 1.455,
+              "end": 1.68
+            },
+            {
+              "w": "always",
+              "start": 1.68,
+              "end": 2.04
+            },
+            {
+              "w": "twenty-four",
+              "start": 2.04,
+              "end": 2.581
+            },
+            {
+              "w": "hours.",
+              "start": 2.581,
+              "end": 3.031
+            }
+          ]
+        },
+        {
+          "text": "Photograph it at the same clock time all year, and it wanders in a lopsided loop.",
+          "start": 3.311,
+          "end": 7.692,
+          "words": [
+            {
+              "w": "Photograph",
+              "start": 3.311,
+              "end": 3.826
+            },
+            {
+              "w": "it",
+              "start": 3.826,
+              "end": 3.998
+            },
+            {
+              "w": "at",
+              "start": 3.998,
+              "end": 4.17
+            },
+            {
+              "w": "the",
+              "start": 4.17,
+              "end": 4.384
+            },
+            {
+              "w": "same",
+              "start": 4.384,
+              "end": 4.642
+            },
+            {
+              "w": "clock",
+              "start": 4.642,
+              "end": 4.943
+            },
+            {
+              "w": "time",
+              "start": 4.943,
+              "end": 5.201
+            },
+            {
+              "w": "all",
+              "start": 5.201,
+              "end": 5.415
+            },
+            {
+              "w": "year,",
+              "start": 5.415,
+              "end": 5.802
+            },
+            {
+              "w": "and",
+              "start": 5.802,
+              "end": 6.017
+            },
+            {
+              "w": "it",
+              "start": 6.017,
+              "end": 6.188
+            },
+            {
+              "w": "wanders",
+              "start": 6.188,
+              "end": 6.575
+            },
+            {
+              "w": "in",
+              "start": 6.575,
+              "end": 6.747
+            },
+            {
+              "w": "a",
+              "start": 6.747,
+              "end": 6.876
+            },
+            {
+              "w": "lopsided",
+              "start": 6.876,
+              "end": 7.305
+            },
+            {
+              "w": "loop.",
+              "start": 7.305,
+              "end": 7.692
+            }
+          ]
+        },
+        {
+          "text": "Earth's tilt and oval orbit make the Sun run fast or slow.",
+          "start": 7.972,
+          "end": 11.502,
+          "words": [
+            {
+              "w": "Earth's",
+              "start": 7.972,
+              "end": 8.407
+            },
+            {
+              "w": "tilt",
+              "start": 8.407,
+              "end": 8.697
+            },
+            {
+              "w": "and",
+              "start": 8.697,
+              "end": 8.939
+            },
+            {
+              "w": "oval",
+              "start": 8.939,
+              "end": 9.229
+            },
+            {
+              "w": "orbit",
+              "start": 9.229,
+              "end": 9.568
+            },
+            {
+              "w": "make",
+              "start": 9.568,
+              "end": 9.858
+            },
+            {
+              "w": "the",
+              "start": 9.858,
+              "end": 10.1
+            },
+            {
+              "w": "Sun",
+              "start": 10.1,
+              "end": 10.342
+            },
+            {
+              "w": "run",
+              "start": 10.342,
+              "end": 10.583
+            },
+            {
+              "w": "fast",
+              "start": 10.583,
+              "end": 10.874
+            },
+            {
+              "w": "or",
+              "start": 10.874,
+              "end": 11.067
+            },
+            {
+              "w": "slow.",
+              "start": 11.067,
+              "end": 11.502
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "drift",
+      "audioFile": "voice/drift.wav",
+      "duration": 8.253,
+      "sentences": [
+        {
+          "text": "In December each solar day runs long: the Sun is due south at 11:49 on the first, but 12:03 on the thirty-first.",
+          "start": 0.15,
+          "end": 7.973,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.377
+            },
+            {
+              "w": "December",
+              "start": 0.377,
+              "end": 0.944
+            },
+            {
+              "w": "each",
+              "start": 0.944,
+              "end": 1.284
+            },
+            {
+              "w": "solar",
+              "start": 1.284,
+              "end": 1.681
+            },
+            {
+              "w": "day",
+              "start": 1.681,
+              "end": 1.964
+            },
+            {
+              "w": "runs",
+              "start": 1.964,
+              "end": 2.304
+            },
+            {
+              "w": "long:",
+              "start": 2.304,
+              "end": 2.814
+            },
+            {
+              "w": "the",
+              "start": 2.814,
+              "end": 3.098
+            },
+            {
+              "w": "Sun",
+              "start": 3.098,
+              "end": 3.381
+            },
+            {
+              "w": "is",
+              "start": 3.381,
+              "end": 3.608
+            },
+            {
+              "w": "due",
+              "start": 3.608,
+              "end": 3.892
+            },
+            {
+              "w": "south",
+              "start": 3.892,
+              "end": 4.288
+            },
+            {
+              "w": "at",
+              "start": 4.288,
+              "end": 4.515
+            },
+            {
+              "w": "11:49",
+              "start": 4.515,
+              "end": 4.855
+            },
+            {
+              "w": "on",
+              "start": 4.855,
+              "end": 5.082
+            },
+            {
+              "w": "the",
+              "start": 5.082,
+              "end": 5.366
+            },
+            {
+              "w": "first,",
+              "start": 5.366,
+              "end": 5.933
+            },
+            {
+              "w": "but",
+              "start": 5.933,
+              "end": 6.216
+            },
+            {
+              "w": "12:03",
+              "start": 6.216,
+              "end": 6.556
+            },
+            {
+              "w": "on",
+              "start": 6.556,
+              "end": 6.783
+            },
+            {
+              "w": "the",
+              "start": 6.783,
+              "end": 7.066
+            },
+            {
+              "w": "thirty-first.",
+              "start": 7.066,
+              "end": 7.973
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "balance",
+      "audioFile": "voice/balance.wav",
+      "duration": 10.427,
+      "sentences": [
+        {
+          "text": "Until the twelfth, the shrinking afternoon wins, and sunsets get earlier.",
+          "start": 0.15,
+          "end": 4.196,
+          "words": [
+            {
+              "w": "Until",
+              "start": 0.15,
+              "end": 0.461
+            },
+            {
+              "w": "the",
+              "start": 0.461,
+              "end": 0.683
+            },
+            {
+              "w": "twelfth,",
+              "start": 0.683,
+              "end": 1.217
+            },
+            {
+              "w": "the",
+              "start": 1.217,
+              "end": 1.439
+            },
+            {
+              "w": "shrinking",
+              "start": 1.439,
+              "end": 1.928
+            },
+            {
+              "w": "afternoon",
+              "start": 1.928,
+              "end": 2.417
+            },
+            {
+              "w": "wins,",
+              "start": 2.417,
+              "end": 2.817
+            },
+            {
+              "w": "and",
+              "start": 2.817,
+              "end": 3.04
+            },
+            {
+              "w": "sunsets",
+              "start": 3.04,
+              "end": 3.44
+            },
+            {
+              "w": "get",
+              "start": 3.44,
+              "end": 3.662
+            },
+            {
+              "w": "earlier.",
+              "start": 3.662,
+              "end": 4.196
+            }
+          ]
+        },
+        {
+          "text": "Then noon's drift wins.",
+          "start": 4.476,
+          "end": 5.783,
+          "words": [
+            {
+              "w": "Then",
+              "start": 4.476,
+              "end": 4.737
+            },
+            {
+              "w": "noon's",
+              "start": 4.737,
+              "end": 5.086
+            },
+            {
+              "w": "drift",
+              "start": 5.086,
+              "end": 5.391
+            },
+            {
+              "w": "wins.",
+              "start": 5.391,
+              "end": 5.783
+            }
+          ]
+        },
+        {
+          "text": "So sunsets are already getting later, more than a week before the shortest day.",
+          "start": 6.063,
+          "end": 10.147,
+          "words": [
+            {
+              "w": "So",
+              "start": 6.063,
+              "end": 6.23
+            },
+            {
+              "w": "sunsets",
+              "start": 6.23,
+              "end": 6.605
+            },
+            {
+              "w": "are",
+              "start": 6.605,
+              "end": 6.813
+            },
+            {
+              "w": "already",
+              "start": 6.813,
+              "end": 7.188
+            },
+            {
+              "w": "getting",
+              "start": 7.188,
+              "end": 7.564
+            },
+            {
+              "w": "later,",
+              "start": 7.564,
+              "end": 7.98
+            },
+            {
+              "w": "more",
+              "start": 7.98,
+              "end": 8.23
+            },
+            {
+              "w": "than",
+              "start": 8.23,
+              "end": 8.48
+            },
+            {
+              "w": "a",
+              "start": 8.48,
+              "end": 8.605
+            },
+            {
+              "w": "week",
+              "start": 8.605,
+              "end": 8.855
+            },
+            {
+              "w": "before",
+              "start": 8.855,
+              "end": 9.189
+            },
+            {
+              "w": "the",
+              "start": 9.189,
+              "end": 9.397
+            },
+            {
+              "w": "shortest",
+              "start": 9.397,
+              "end": 9.814
+            },
+            {
+              "w": "day.",
+              "start": 9.814,
+              "end": 10.147
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.326,
+      "sentences": [
+        {
+          "text": "Times computed for central Europe.",
+          "start": 0.15,
+          "end": 1.938,
+          "words": [
+            {
+              "w": "Times",
+              "start": 0.15,
+              "end": 0.448
+            },
+            {
+              "w": "computed",
+              "start": 0.448,
+              "end": 0.874
+            },
+            {
+              "w": "for",
+              "start": 0.874,
+              "end": 1.087
+            },
+            {
+              "w": "central",
+              "start": 1.087,
+              "end": 1.47
+            },
+            {
+              "w": "Europe.",
+              "start": 1.47,
+              "end": 1.938
+            }
+          ]
+        },
+        {
+          "text": "Clear skies.",
+          "start": 2.218,
+          "end": 3.046,
+          "words": [
+            {
+              "w": "Clear",
+              "start": 2.218,
+              "end": 2.559
+            },
+            {
+              "w": "skies.",
+              "start": 2.559,
+              "end": 3.046
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

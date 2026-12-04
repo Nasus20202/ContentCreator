@@ -1,0 +1,201 @@
+{
+  "facts": [
+    {
+      "id": "separation",
+      "statement": "On the night of 9 December 2026 (European time), ESA's Mercury Planetary Orbiter (MPO) and JAXA's Mio orbiter are due to separate from one another, making BepiColombo the first mission to orbit Mercury with two spacecraft at the same time.",
+      "values": [
+        9,
+        10,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "stacked",
+      "statement": "BepiColombo has travelled as a single composite spacecraft for the last eight years; Mio has been nestled inside a sunshield on top of MPO.",
+      "values": [
+        8
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "orbit",
+      "statement": "After the Mercury Transfer Module separated on 3 September, the remaining stack entered orbit around Mercury on 21 November 2026. BepiColombo is the second mission ever to orbit Mercury.",
+      "values": [
+        21,
+        2026,
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "go-decision",
+      "statement": "Mission control at ESOC in Darmstadt, Germany, starts operations at 3:47 CET on 9 December; at 21:17 CET (9:17 p.m.) it announces whether separation can go ahead. If go, MPO and Mio autonomously run pre-programmed commands and separate two and a half hours later.",
+      "values": [
+        21,
+        17,
+        9,
+        2.5,
+        3,
+        47
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "mechanism",
+      "statement": "At separation the power and data links between the spacecraft disconnect, a blade cuts the wires holding them together, and a spring mechanism pushes MPO and Mio apart.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "confirm",
+      "statement": "ESA says success cannot be declared until telemetry confirms the spacecraft positions and full health checks are done; it will confirm the post-separation status after 10:00 CET on 10 December, in a press briefing.",
+      "values": [
+        10
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "mio-first",
+      "statement": "After separation Mio generates its own power from solar arrays on its eight sides; it will be the first spin-stabilised spacecraft ever to orbit Mercury.",
+      "values": [
+        8
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "distance",
+      "statement": "Ignacio Tanco, ESA's BepiColombo Flight Operations Director: the two spacecraft are orbiting a planet 200 million km from Earth.",
+      "values": [
+        200
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        "title": "BepiColombo orbiters to separate on 9–10 December",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "next",
+      "statement": "Mio's sunshield (MOSIF) stays attached to MPO until it is ejected on 16 December; further burns take MPO to its final orbit by March 2027, and science operations begin in April 2027.",
+      "values": [
+        16,
+        2027,
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+        "title": "BepiColombo safely in Mercury orbit despite unexpected challenge",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "japan-date",
+      "statement": "BepiColombo is on track for the separation of its two science orbiters on 9 December in Germany (10 December in Japan).",
+      "values": [
+        9,
+        10
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge",
+        "title": "BepiColombo safely in Mercury orbit despite unexpected challenge",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "photo-north",
+      "statement": "Real photo: BepiColombo's monitoring camera 1 imaged Mercury's sunlit northern hemisphere on 8 January 2025, during its sixth and final Mercury flyby, about 1427 km from the surface.",
+      "values": [
+        8,
+        2025,
+        1427,
+        6
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/media/mercury-s-sunlit-north-viewed-by-m-cam-1",
+        "title": "Mercury's sunlit north viewed by M-CAM 1",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "photo-stack",
+      "statement": "Real photo: the full BepiColombo stack in ESA's test centre in May 2017; from bottom to top the Mercury Transfer Module, the Mercury Planetary Orbiter and the Mercury Magnetospheric Orbiter (Mio).",
+      "values": [
+        2017
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/media/bepicolombo-stack-without-sunshield",
+        "title": "BepiColombo stack – without sunshield",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "photo-closest",
+      "statement": "Real photo: BepiColombo's monitoring camera 2 imaged Mercury on 4 September 2024, seconds after closest approach of its fourth flyby, 177 km from the surface.",
+      "values": [
+        4,
+        2024,
+        177
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/media/bepicolombo-s-closest-view-of-mercury",
+        "title": "BepiColombo's closest view of Mercury",
+        "publisher": "European Space Agency (ESA)",
+        "accessed": "2026-12-04"
+      }
+    }
+  ]
+}

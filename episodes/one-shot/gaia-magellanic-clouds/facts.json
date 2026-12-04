@@ -1,0 +1,94 @@
+{
+  "facts": [
+    {
+      "id": "sky-map",
+      "statement": "ESA's all-sky view from Gaia Data Release 4 (released 2 December 2026) maps the total light detected by Gaia in each pixel and captures the light from more than two billion stars; the Large and Small Magellanic Clouds, neighbouring galaxies, appear at bottom right.",
+      "values": [
+        2,
+        2026
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4",
+        "title": "The Milky Way in full colour from Gaia's Data Release 4",
+        "publisher": "ESA",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "not-photo",
+      "statement": "The Gaia DR4 colour sky map is not a photograph but a visualisation of Gaia's data: the summed source fluxes in Gaia's red (GRP), broad (G) and blue (GBP) bands are mapped to red, green and blue.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.cosmos.esa.int/web/gaia/dr4-milky-way",
+        "title": "Gaia DR4: Milky Way",
+        "publisher": "ESA Cosmos (Gaia DPAC)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "dr4",
+      "statement": "Gaia Data Release 4, released 2 December 2026, comprises data collected between 25 July 2014 and 20 January 2020 (66 months): 1.5 trillion observations of 2.8 billion stars and other objects.",
+      "values": [
+        2,
+        2026,
+        2014,
+        2020,
+        66,
+        1.5,
+        2.8
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "publisher": "ESA",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "lmc",
+      "statement": "Gaia DR4 provides the first direct three-dimensional map of another galaxy, the Large Magellanic Cloud, using parallax distances; the LMC is at a distance of about 150,000 light-years and has about 15% of the Milky Way's mass.",
+      "values": [
+        1,
+        3,
+        150000,
+        15
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies",
+        "title": "Gaia DR4: Neighbouring galaxies",
+        "publisher": "ESA Cosmos (Gaia DPAC)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "lmc-light",
+      "statement": "Light takes a long time to reach us from the LMC: Gaia's map shows what the LMC looked like when humans were living in the Palaeolithic, around 150,000 years ago (Alejandra Recio-Blanco).",
+      "values": [
+        150000
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies",
+        "title": "Gaia DR4: Neighbouring galaxies",
+        "publisher": "ESA Cosmos (Gaia DPAC)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "milky-way-band",
+      "statement": "In Gaia's DR4 all-sky colour view, the bright horizontal structure that dominates the image is the plane of our galaxy, a flattened disc seen edge-on; darker regions are foreground clouds of interstellar gas and dust.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4",
+        "title": "The Milky Way in full colour from Gaia's Data Release 4",
+        "publisher": "ESA",
+        "accessed": "2026-12-04"
+      }
+    }
+  ]
+}

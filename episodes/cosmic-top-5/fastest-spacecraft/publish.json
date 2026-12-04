@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-04T18:33:44.241Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-08T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "7b42ef6830e2db9098d2442885b3c6b5ae2412c8008d7b4d778a0a7841b51143",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Ranked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass: https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun\nNASA, Helios 2 speed record (153,454 mph): https://nasa.gov/solar-system/parker-solar-probe-breaks-record-becomes-closest-spacecraft-to-sun\nNASA, Helios 1: https://science.nasa.gov/mission/helios-1/\nESA, Solar Orbiter factsheet: https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories: https://ssd.jpl.nasa.gov/horizons/\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #nasa #parkersolarprobe",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-08T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️\n\nRanked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass: https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun\nNASA, Helios 2 speed record (153,454 mph): https://nasa.gov/solar-system/parker-solar-probe-breaks-record-becomes-closest-spacecraft-to-sun\nNASA, Helios 1: https://science.nasa.gov/mission/helios-1/\nESA, Solar Orbiter factsheet: https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories: https://ssd.jpl.nasa.gov/horizons/\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #nasa #parkersolarprobe",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-08T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️\n\nRanked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass\nNASA, Helios 2 speed record (153,454 mph)\nNASA, Helios 1\nESA, Solar Orbiter factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #nasa #parkersolarprobe",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-08T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-04T18:33:56.284Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-08T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "7b42ef6830e2db9098d2442885b3c6b5ae2412c8008d7b4d778a0a7841b51143",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b1307a6e6d8f4e4b999e8a3",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Ranked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass: https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun\nNASA, Helios 2 speed record (153,454 mph): https://nasa.gov/solar-system/parker-solar-probe-breaks-record-becomes-closest-spacecraft-to-sun\nNASA, Helios 1: https://science.nasa.gov/mission/helios-1/\nESA, Solar Orbiter factsheet: https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories: https://ssd.jpl.nasa.gov/horizons/\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #nasa #parkersolarprobe",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-08T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/fastest-spacecraft-7b42ef68.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b1307a7e6d8f4e4b999e8ff",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️\n\nRanked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass: https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun\nNASA, Helios 2 speed record (153,454 mph): https://nasa.gov/solar-system/parker-solar-probe-breaks-record-becomes-closest-spacecraft-to-sun\nNASA, Helios 1: https://science.nasa.gov/mission/helios-1/\nESA, Solar Orbiter factsheet: https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories: https://ssd.jpl.nasa.gov/horizons/\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #nasa #parkersolarprobe",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-08T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/fastest-spacecraft-7b42ef68.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b1307a8e6d8f4e4b999e93d",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️\n\nRanked by top speed relative to the Sun reached so far (as of December 2026):\n#5 Helios 1: 238,000 km/h (1975)\n#4 Solar Orbiter: about 245,000 km/h\n#3 Helios 2: about 247,000 km/h (1976), a record that stood for 42 years\n#2 Juno: about 248,500 km/h, passing Jupiter in 2023\n#1 Parker Solar Probe: about 692,000 km/h (24 Dec 2024), diving to 6.1 million km from the Sun's surface\n\nSources:\nNASA, Parker's closest pass\nNASA, Helios 2 speed record (153,454 mph)\nNASA, Helios 1\nESA, Solar Orbiter factsheet\nJuno and Solar Orbiter speeds computed from JPL Horizons heliocentric trajectories\n\nImages: NASA / GSFC (Sun), NASA / KSC (Helios 1 rocket), NASA / KSC / Ben Smegelsky (Solar Orbiter), San Diego Air & Space Museum (Helios 2 launch), NASA / JPL-Caltech / Lockheed Martin (Juno), NASA / Bill Ingalls (Parker launch). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #nasa #parkersolarprobe",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-08T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/fastest-spacecraft-7b42ef68.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/fastest-spacecraft-7b42ef68.mp4"
+      }
+    }
+  ]
+}

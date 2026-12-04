@@ -1,0 +1,55 @@
+{
+  "assets": [
+    {
+      "id": "gaia-sky",
+      "kind": "image",
+      "file": "assets/gaia-sky.jpg",
+      "sha256": "e8ac3f680aca075b34ebdba0516e0d2450919b35d6645821cfec65fbe75ab806",
+      "source": {
+        "provider": "web",
+        "url": "https://www.cosmos.esa.int/web/gaia/dr4-milky-way",
+        "pageUrl": "https://www.cosmos.esa.int/web/gaia/dr4-milky-way",
+        "title": "Gaia DR4 colour flux map of the whole sky (Cartesian projection, Galactic coordinates); visualisation of Gaia data, not a photograph",
+        "credit": "ESA/Gaia/DPAC",
+        "license": "CC BY-SA 3.0 IGO",
+        "derivation": "Licence as stated on ESA Cosmos Gaia DR4 Milky Way page, Figure 3 ('Credits: ESA/Gaia/DPAC - CC BY-SA 3.0'); ESA media page https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4 gives 'CC BY-SA 3.0 IGO or ESA Standard Licence'. Acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). File: 8000x4000 PNG (media.esa.int gaia-dr4-rgb-cartesian-8000x4000.png) converted to JPEG q90; cropped/zoomed in the video."
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:15:25.205Z"
+    },
+    {
+      "id": "gaia-south",
+      "kind": "image",
+      "file": "assets/gaia-south.jpg",
+      "sha256": "ee686632e6b8c649febbc9b1317a7186729c5a5afceeb2f9c6f8497dc1a486cf",
+      "source": {
+        "provider": "web",
+        "url": "https://www.cosmos.esa.int/web/gaia/dr4-milky-way",
+        "pageUrl": "https://www.cosmos.esa.int/web/gaia/dr4-milky-way",
+        "title": "Gaia DR4 colour flux map, cropped to the southern Milky Way with the Large and Small Magellanic Clouds; visualisation of Gaia data, not a photograph",
+        "credit": "ESA/Gaia/DPAC",
+        "license": "CC BY-SA 3.0 IGO",
+        "derivation": "Same source and licence as gaia-sky (Cosmos Figure 3, CC BY-SA 3.0; acknowledgements S. Moreira, A. Moitinho, GAVS). Cropped 1575x2800 at x=5007,y=1200 from the 8000x4000 PNG so the LMC sits near the frame centre; JPEG q92."
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:15:25.996Z"
+    },
+    {
+      "id": "gaia-lmc",
+      "kind": "image",
+      "file": "assets/gaia-lmc.jpg",
+      "sha256": "892dd933b2d2715445efc6a779a224df7495a9e1e685ab0204fb7bff7c35b401",
+      "source": {
+        "provider": "web",
+        "url": "https://www.cosmos.esa.int/web/gaia/dr4-star-fields",
+        "pageUrl": "https://www.cosmos.esa.int/web/gaia/dr4-star-fields",
+        "title": "Gaia data visualisation: the Large Magellanic Cloud (GaiaStars renderer, Gaia DR4); not a photograph",
+        "credit": "ESA/Gaia/DPAC",
+        "license": "CC BY-SA 3.0 IGO",
+        "derivation": "Licence as stated on ESA Cosmos Gaia DR4 Star fields page, Figure 5 ('Credits: ESA/Gaia/DPAC - CC BY-SA 3.0 IGO'). Acknowledgements: created by G. Jevardat with the GaiaStars renderer. File: LMC_4K.tiff (3840x2160, 16-bit) converted to 8-bit JPEG q92; cropped/zoomed in the video."
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:15:26.792Z"
+    }
+  ]
+}

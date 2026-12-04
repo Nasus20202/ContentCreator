@@ -1,0 +1,308 @@
+{
+  "episodeId": "sky-school-earliest-sunset-eu-central",
+  "series": "sky-school",
+  "title": "Sky School · Why the earliest sunset is not on the shortest day",
+  "badge": "Sky School · Earliest sunset",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "In central Europe, this winter's earliest sunset was Saturday, at 3:58 p.m.",
+        "But the shortest day is Monday the twenty-first."
+      ],
+      "factIds": [
+        "earliest-sunset",
+        "shortest-day",
+        "dusk-sky-12-dec",
+        "episode-location"
+      ],
+      "chips": [
+        {
+          "text": "EARLIEST SUNSET · SAT 12 DEC · 15:58",
+          "from": {
+            "sentence": 0,
+            "edge": "start",
+            "offset": 1.2
+          },
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        },
+        {
+          "text": "SHORTEST DAY · MON 21 DEC",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "title": {
+        "kicker": "Sky School",
+        "title": "Earliest sunset",
+        "from": 0.1,
+        "to": 3
+      },
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2026-12-12T15:40:00.000Z",
+        "bodies": [
+          "Moon"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "azAlt": [
+                228,
+                14
+              ]
+            },
+            "fov": 100,
+            "dAz": 0,
+            "dAlt": 0
+          },
+          {
+            "at": {
+              "sentence": 1,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "azAlt": [
+                222,
+                14
+              ]
+            },
+            "fov": 84,
+            "dAz": 0,
+            "dAlt": 0
+          }
+        ],
+        "labels": [],
+        "starLabels": [],
+        "twilight": 1,
+        "constellationLines": 0.04
+      }
+    },
+    {
+      "id": "mornings",
+      "narration": [
+        "And the latest sunrise is after it, on New Year's Eve, at 7:58 a.m."
+      ],
+      "factIds": [
+        "latest-sunrise",
+        "shortest-day"
+      ],
+      "chips": [
+        {
+          "text": "LATEST SUNRISE · THU 31 DEC · 07:58",
+          "from": {
+            "sentence": 0,
+            "edge": "start",
+            "offset": 0.6
+          }
+        }
+      ],
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2026-12-31T06:30:00.000Z",
+        "bodies": [],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "azAlt": [
+                128,
+                14
+              ]
+            },
+            "fov": 100,
+            "dAz": 0,
+            "dAlt": 0
+          },
+          {
+            "at": {
+              "sentence": 0,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "azAlt": [
+                124,
+                12
+              ]
+            },
+            "fov": 86,
+            "dAz": 0,
+            "dAlt": 0
+          }
+        ],
+        "labels": [],
+        "starLabels": [],
+        "twilight": 1,
+        "constellationLines": 0.04
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "By the Sun, a day is not always twenty-four hours.",
+        "Photograph it at the same clock time all year, and it wanders in a lopsided loop.",
+        "Earth's tilt and oval orbit make the Sun run fast or slow."
+      ],
+      "factIds": [
+        "eot-mechanism",
+        "analemma"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "image",
+      "params": {
+        "assetId": "analemma-photo",
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "focus": [
+          0.66,
+          0.4
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "drift",
+      "narration": [
+        "In December each solar day runs long: the Sun is due south at 11:49 on the first, but 12:03 on the thirty-first."
+      ],
+      "factIds": [
+        "solar-noon-drift",
+        "eot-mechanism"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "+14 min",
+        "label": "solar noon, 1 Dec → 31 Dec",
+        "sourceLine": "Computed with astronomy-engine · 50°N 15°E"
+      }
+    },
+    {
+      "id": "balance",
+      "narration": [
+        "Until the twelfth, the shrinking afternoon wins, and sunsets get earlier.",
+        "Then noon's drift wins.",
+        "So sunsets are already getting later, more than a week before the shortest day."
+      ],
+      "factIds": [
+        "balance-12-dec",
+        "shortest-day",
+        "earliest-sunset"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "compare",
+      "params": {
+        "heading": "12 → 13 Dec, in seconds",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "afternoon gets shorter",
+            "value": 26,
+            "display": "−26 s"
+          },
+          {
+            "label": "noon moves later",
+            "value": 28,
+            "display": "+28 s"
+          }
+        ],
+        "note": "Sunset: 2 s later. Drawn to scale."
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Times computed for central Europe.",
+        "Clear skies."
+      ],
+      "factIds": [
+        "episode-location"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "outro",
+      "params": {
+        "kicker": "Sky School",
+        "cta": "Follow\nfor more\nsky, explained",
+        "footnote": "Times computed for central Europe · 50°N 15°E · CET",
+        "sky": {
+          "time": "2026-12-12T15:40:00.000Z",
+          "bodies": [
+            "Moon"
+          ],
+          "camera": [
+            {
+              "at": 0,
+              "target": {
+                "azAlt": [
+                  222,
+                  25
+                ]
+              },
+              "fov": 110,
+              "dAz": 0,
+              "dAlt": 0
+            },
+            {
+              "at": 2.5,
+              "target": {
+                "azAlt": [
+                  215,
+                  30
+                ]
+              },
+              "fov": 100,
+              "dAz": 0,
+              "dAlt": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "post": {
+    "title": "Why the earliest sunset comes before the shortest day 🌇",
+    "description": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#astronomy",
+      "#space",
+      "#science",
+      "#nightsky",
+      "#wintersolstice",
+      "#sunset"
+    ],
+    "coverAt": 0.3
+  }
+}

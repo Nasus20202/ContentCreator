@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "id": "gps-iiia-art",
+      "kind": "image",
+      "file": "assets/gps-iiia-art.jpg",
+      "sha256": "1fe9b4cefb6278e1efff990debe2f5959f85b95da09cbda18ed8e81d40d13ab4",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/GPS_Block_IIIA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg",
+        "title": "GPS Block IIIA.jpg",
+        "credit": "U.S. Air Force / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:00:18.376Z"
+    },
+    {
+      "id": "everest-iss",
+      "kind": "image",
+      "file": "assets/everest-iss.jpg",
+      "sha256": "b33ec32a9049bb8bb87d693a8bf3134fb29363e6d0ccd07477cd42bee4d33b77",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss069e003192/iss069e003192~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss069e003192",
+        "title": "The Himalayas and Mount Everest in Nepal",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:01:18.697Z"
+    },
+    {
+      "id": "gps-delta-launch",
+      "kind": "image",
+      "file": "assets/gps-delta-launch.jpg",
+      "sha256": "25f0d3de437c14e767d760a2816f82f9148efac70d206b7c4730462f824e0043",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/9304431/9304431~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/9304431",
+        "title": "Launch Vehicles",
+        "credit": "NASA / MSFC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:03:16.589Z"
+    },
+    {
+      "id": "earth-apollo17",
+      "kind": "image",
+      "file": "assets/earth-apollo17.jpg",
+      "sha256": "36dad3314b64319ea75465c4293719eb131d943566eb462e8bac3281e02c3bd4",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as17-148-22727",
+        "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:03:18.596Z"
+    },
+    {
+      "id": "gps-iii-photo",
+      "kind": "image",
+      "file": "assets/gps-iii-photo.jpg",
+      "sha256": "7a9e5727f94cf62d0b41dd2b2f331bcd19c670932bfe80dad0448063e6de594e",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/GPS_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:GPS_III.jpg",
+        "title": "GPS III.jpg",
+        "credit": "Lockheed Martin for the United States Space Force / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:04:17.450Z"
+    }
+  ]
+}

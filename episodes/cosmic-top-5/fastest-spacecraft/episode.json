@@ -1,0 +1,21 @@
+{
+  "id": "cosmic-top-5-fastest-spacecraft",
+  "series": "cosmic-top-5",
+  "createdAt": "2026-12-04T17:19:42.445Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "b813053692ef2150",
+    "factcheckedPlan": "b813053692ef2150",
+    "narration": "4e3f9a23bb60e6a3",
+    "video": "7b42ef6830e2db9098d2442885b3c6b5ae2412c8008d7b4d778a0a7841b51143"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-04T18:33:34.332Z",
+      "videoSha256": "7b42ef6830e2db9098d2442885b3c6b5ae2412c8008d7b4d778a0a7841b51143",
+      "note": "Approved under autoApprove on the owner's instruction (2026-12-04, chat); fact-check and QA reviews passed"
+    }
+  ]
+}

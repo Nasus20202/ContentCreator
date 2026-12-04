@@ -1,0 +1,204 @@
+{
+  "episodeId": "weird-physics-gps-clocks",
+  "series": "weird-physics",
+  "title": "Weird Physics · Time runs faster on a mountain",
+  "badge": "Weird Physics · GPS clocks",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Time runs faster on a mountain than at the beach."
+      ],
+      "factIds": [
+        "nist-height",
+        "photo-everest"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "everest-iss",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "Weird Physics",
+        "title": "Time runs faster up high",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "proof",
+      "narration": [
+        "Not a metaphor: NIST atomic clocks caught it with a height difference of just 33 centimetres.",
+        "Weaker gravity, faster time."
+      ],
+      "factIds": [
+        "nist-height",
+        "nist-ref"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "33 cm",
+        "label": "higher was enough for an atomic clock to tick faster",
+        "sourceLine": "NIST aluminium-ion clocks, 2010"
+      }
+    },
+    {
+      "id": "gps",
+      "narration": [
+        "GPS satellites take this to the extreme.",
+        "They carry atomic clocks about 20,200 kilometres up."
+      ],
+      "factIds": [
+        "gps-orbit",
+        "photo-gps-iii"
+      ],
+      "chips": [
+        {
+          "text": "GPS ORBIT ≈ 20,200 KM UP",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "gps-iii-photo",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.45,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "tug",
+      "narration": [
+        "Up there, weaker gravity makes their clocks gain about 45.8 microseconds a day.",
+        "But they also fly at about 14,000 kilometres an hour, and speed slows a clock by 7.2."
+      ],
+      "factIds": [
+        "gravity-gain",
+        "speed-loss",
+        "gps-speed",
+        "gps-orbit"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "GPS clock vs ground clock",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "Weaker gravity: gains",
+            "value": 45.8,
+            "display": "+45.8 µs/day"
+          },
+          {
+            "label": "Orbital speed: loses",
+            "value": 7.2,
+            "display": "−7.2 µs/day"
+          }
+        ],
+        "note": "Computed: circular orbit, spherical Earth"
+      }
+    },
+    {
+      "id": "payoff",
+      "narration": [
+        "Net, each satellite clock runs 38.6 microseconds a day fast.",
+        "Sounds tiny, but light covers over 11 kilometres in that time."
+      ],
+      "factIds": [
+        "net-gain",
+        "range-drift",
+        "light-speed"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "+38.6 µs",
+        "label": "per day: how fast an uncorrected GPS clock runs",
+        "sourceLine": "computed from NASA, NIST and GPS.gov data"
+      }
+    },
+    {
+      "id": "fix",
+      "narration": [
+        "Left alone, GPS ranges would drift by kilometres every day.",
+        "So the clocks are tuned to tick slightly slow before launch, and relativity brings them back in step."
+      ],
+      "factIds": [
+        "ashby-offset",
+        "range-drift",
+        "photo-navstar"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "gps-delta-launch",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Your phone finds you only because GPS corrects for faster time up there.",
+        "Follow for more weird physics."
+      ],
+      "factIds": [
+        "ashby-offset",
+        "net-gain",
+        "ashby-ref"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Weird Physics",
+        "cta": "FOLLOW\nFOR MORE\nWEIRD PHYSICS",
+        "footnote": "Computed: circular GPS orbit, spherical Earth · NASA, NIST/CODATA, GPS.gov, Ashby 2003"
+      }
+    }
+  ],
+  "post": {
+    "title": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️",
+    "description": "Clocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNIST/CODATA speed of light: https://physics.nist.gov/cgi-bin/cuu/Value?c\nGPS.gov Space Segment: https://archive.gps.gov/systems/gps/space\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003): https://link.springer.com/article/10.12942/lrr-2003-1\nNIST 2010 clock experiment: https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#physics",
+      "#science",
+      "#space",
+      "#weirdphysics",
+      "#relativity"
+    ]
+  }
+}

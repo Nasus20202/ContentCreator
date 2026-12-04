@@ -1,0 +1,858 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "3aedfaca21425ece",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 2.83,
+      "sentences": [
+        {
+          "text": "Time runs faster on a mountain than at the beach.",
+          "start": 0.15,
+          "end": 2.55,
+          "words": [
+            {
+              "w": "Time",
+              "start": 0.15,
+              "end": 0.382
+            },
+            {
+              "w": "runs",
+              "start": 0.382,
+              "end": 0.614
+            },
+            {
+              "w": "faster",
+              "start": 0.614,
+              "end": 0.924
+            },
+            {
+              "w": "on",
+              "start": 0.924,
+              "end": 1.079
+            },
+            {
+              "w": "a",
+              "start": 1.079,
+              "end": 1.195
+            },
+            {
+              "w": "mountain",
+              "start": 1.195,
+              "end": 1.582
+            },
+            {
+              "w": "than",
+              "start": 1.582,
+              "end": 1.814
+            },
+            {
+              "w": "at",
+              "start": 1.814,
+              "end": 1.969
+            },
+            {
+              "w": "the",
+              "start": 1.969,
+              "end": 2.163
+            },
+            {
+              "w": "beach.",
+              "start": 2.163,
+              "end": 2.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "proof",
+      "audioFile": "voice/proof.wav",
+      "duration": 7.767,
+      "sentences": [
+        {
+          "text": "Not a metaphor: NIST atomic clocks caught it with a height difference of just 33 centimetres.",
+          "start": 0.15,
+          "end": 5.448,
+          "words": [
+            {
+              "w": "Not",
+              "start": 0.15,
+              "end": 0.382
+            },
+            {
+              "w": "a",
+              "start": 0.382,
+              "end": 0.522
+            },
+            {
+              "w": "metaphor:",
+              "start": 0.522,
+              "end": 1.126
+            },
+            {
+              "w": "NIST",
+              "start": 1.126,
+              "end": 1.405
+            },
+            {
+              "w": "atomic",
+              "start": 1.405,
+              "end": 1.777
+            },
+            {
+              "w": "clocks",
+              "start": 1.777,
+              "end": 2.148
+            },
+            {
+              "w": "caught",
+              "start": 2.148,
+              "end": 2.52
+            },
+            {
+              "w": "it",
+              "start": 2.52,
+              "end": 2.706
+            },
+            {
+              "w": "with",
+              "start": 2.706,
+              "end": 2.985
+            },
+            {
+              "w": "a",
+              "start": 2.985,
+              "end": 3.125
+            },
+            {
+              "w": "height",
+              "start": 3.125,
+              "end": 3.496
+            },
+            {
+              "w": "difference",
+              "start": 3.496,
+              "end": 4.054
+            },
+            {
+              "w": "of",
+              "start": 4.054,
+              "end": 4.24
+            },
+            {
+              "w": "just",
+              "start": 4.24,
+              "end": 4.519
+            },
+            {
+              "w": "33",
+              "start": 4.519,
+              "end": 4.705
+            },
+            {
+              "w": "centimetres.",
+              "start": 4.705,
+              "end": 5.448
+            }
+          ]
+        },
+        {
+          "text": "Weaker gravity, faster time.",
+          "start": 5.728,
+          "end": 7.487,
+          "words": [
+            {
+              "w": "Weaker",
+              "start": 5.728,
+              "end": 6.109
+            },
+            {
+              "w": "gravity,",
+              "start": 6.109,
+              "end": 6.679
+            },
+            {
+              "w": "faster",
+              "start": 6.679,
+              "end": 7.059
+            },
+            {
+              "w": "time.",
+              "start": 7.059,
+              "end": 7.487
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "gps",
+      "audioFile": "voice/gps.wav",
+      "duration": 6.754,
+      "sentences": [
+        {
+          "text": "GPS satellites take this to the extreme.",
+          "start": 0.15,
+          "end": 2.541,
+          "words": [
+            {
+              "w": "GPS",
+              "start": 0.15,
+              "end": 0.389
+            },
+            {
+              "w": "satellites",
+              "start": 0.389,
+              "end": 0.963
+            },
+            {
+              "w": "take",
+              "start": 0.963,
+              "end": 1.25
+            },
+            {
+              "w": "this",
+              "start": 1.25,
+              "end": 1.537
+            },
+            {
+              "w": "to",
+              "start": 1.537,
+              "end": 1.728
+            },
+            {
+              "w": "the",
+              "start": 1.728,
+              "end": 1.967
+            },
+            {
+              "w": "extreme.",
+              "start": 1.967,
+              "end": 2.541
+            }
+          ]
+        },
+        {
+          "text": "They carry atomic clocks about 20,200 kilometres up.",
+          "start": 2.821,
+          "end": 6.474,
+          "words": [
+            {
+              "w": "They",
+              "start": 2.821,
+              "end": 3.174
+            },
+            {
+              "w": "carry",
+              "start": 3.174,
+              "end": 3.587
+            },
+            {
+              "w": "atomic",
+              "start": 3.587,
+              "end": 4.058
+            },
+            {
+              "w": "clocks",
+              "start": 4.058,
+              "end": 4.53
+            },
+            {
+              "w": "about",
+              "start": 4.53,
+              "end": 4.942
+            },
+            {
+              "w": "20,200",
+              "start": 4.942,
+              "end": 5.355
+            },
+            {
+              "w": "kilometres",
+              "start": 5.355,
+              "end": 6.062
+            },
+            {
+              "w": "up.",
+              "start": 6.062,
+              "end": 6.474
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "tug",
+      "audioFile": "voice/tug.wav",
+      "duration": 12.241,
+      "sentences": [
+        {
+          "text": "Up there, weaker gravity makes their clocks gain about 45.8 microseconds a day.",
+          "start": 0.15,
+          "end": 5.485,
+          "words": [
+            {
+              "w": "Up",
+              "start": 0.15,
+              "end": 0.372
+            },
+            {
+              "w": "there,",
+              "start": 0.372,
+              "end": 0.928
+            },
+            {
+              "w": "weaker",
+              "start": 0.928,
+              "end": 1.373
+            },
+            {
+              "w": "gravity",
+              "start": 1.373,
+              "end": 1.873
+            },
+            {
+              "w": "makes",
+              "start": 1.873,
+              "end": 2.262
+            },
+            {
+              "w": "their",
+              "start": 2.262,
+              "end": 2.651
+            },
+            {
+              "w": "clocks",
+              "start": 2.651,
+              "end": 3.095
+            },
+            {
+              "w": "gain",
+              "start": 3.095,
+              "end": 3.429
+            },
+            {
+              "w": "about",
+              "start": 3.429,
+              "end": 3.818
+            },
+            {
+              "w": "45.8",
+              "start": 3.818,
+              "end": 4.095
+            },
+            {
+              "w": "microseconds",
+              "start": 4.095,
+              "end": 4.873
+            },
+            {
+              "w": "a",
+              "start": 4.873,
+              "end": 5.04
+            },
+            {
+              "w": "day.",
+              "start": 5.04,
+              "end": 5.485
+            }
+          ]
+        },
+        {
+          "text": "But they also fly at about 14,000 kilometres an hour, and speed slows a clock by 7.2.",
+          "start": 5.765,
+          "end": 11.961,
+          "words": [
+            {
+              "w": "But",
+              "start": 5.765,
+              "end": 6.06
+            },
+            {
+              "w": "they",
+              "start": 6.06,
+              "end": 6.414
+            },
+            {
+              "w": "also",
+              "start": 6.414,
+              "end": 6.768
+            },
+            {
+              "w": "fly",
+              "start": 6.768,
+              "end": 7.063
+            },
+            {
+              "w": "at",
+              "start": 7.063,
+              "end": 7.299
+            },
+            {
+              "w": "about",
+              "start": 7.299,
+              "end": 7.712
+            },
+            {
+              "w": "14,000",
+              "start": 7.712,
+              "end": 8.125
+            },
+            {
+              "w": "kilometres",
+              "start": 8.125,
+              "end": 8.833
+            },
+            {
+              "w": "an",
+              "start": 8.833,
+              "end": 9.069
+            },
+            {
+              "w": "hour,",
+              "start": 9.069,
+              "end": 9.6
+            },
+            {
+              "w": "and",
+              "start": 9.6,
+              "end": 9.895
+            },
+            {
+              "w": "speed",
+              "start": 9.895,
+              "end": 10.308
+            },
+            {
+              "w": "slows",
+              "start": 10.308,
+              "end": 10.721
+            },
+            {
+              "w": "a",
+              "start": 10.721,
+              "end": 10.898
+            },
+            {
+              "w": "clock",
+              "start": 10.898,
+              "end": 11.311
+            },
+            {
+              "w": "by",
+              "start": 11.311,
+              "end": 11.548
+            },
+            {
+              "w": "7.2.",
+              "start": 11.548,
+              "end": 11.961
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "audioFile": "voice/payoff.wav",
+      "duration": 8.968,
+      "sentences": [
+        {
+          "text": "Net, each satellite clock runs 38.6 microseconds a day fast.",
+          "start": 0.15,
+          "end": 4.59,
+          "words": [
+            {
+              "w": "Net,",
+              "start": 0.15,
+              "end": 0.63
+            },
+            {
+              "w": "each",
+              "start": 0.63,
+              "end": 0.99
+            },
+            {
+              "w": "satellite",
+              "start": 0.99,
+              "end": 1.65
+            },
+            {
+              "w": "clock",
+              "start": 1.65,
+              "end": 2.07
+            },
+            {
+              "w": "runs",
+              "start": 2.07,
+              "end": 2.43
+            },
+            {
+              "w": "38.6",
+              "start": 2.43,
+              "end": 2.73
+            },
+            {
+              "w": "microseconds",
+              "start": 2.73,
+              "end": 3.57
+            },
+            {
+              "w": "a",
+              "start": 3.57,
+              "end": 3.75
+            },
+            {
+              "w": "day",
+              "start": 3.75,
+              "end": 4.05
+            },
+            {
+              "w": "fast.",
+              "start": 4.05,
+              "end": 4.59
+            }
+          ]
+        },
+        {
+          "text": "Sounds tiny, but light covers over 11 kilometres in that time.",
+          "start": 4.87,
+          "end": 8.688,
+          "words": [
+            {
+              "w": "Sounds",
+              "start": 4.87,
+              "end": 5.261
+            },
+            {
+              "w": "tiny,",
+              "start": 5.261,
+              "end": 5.702
+            },
+            {
+              "w": "but",
+              "start": 5.702,
+              "end": 5.946
+            },
+            {
+              "w": "light",
+              "start": 5.946,
+              "end": 6.289
+            },
+            {
+              "w": "covers",
+              "start": 6.289,
+              "end": 6.681
+            },
+            {
+              "w": "over",
+              "start": 6.681,
+              "end": 6.974
+            },
+            {
+              "w": "11",
+              "start": 6.974,
+              "end": 7.17
+            },
+            {
+              "w": "kilometres",
+              "start": 7.17,
+              "end": 7.758
+            },
+            {
+              "w": "in",
+              "start": 7.758,
+              "end": 7.953
+            },
+            {
+              "w": "that",
+              "start": 7.953,
+              "end": 8.247
+            },
+            {
+              "w": "time.",
+              "start": 8.247,
+              "end": 8.688
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "fix",
+      "audioFile": "voice/fix.wav",
+      "duration": 9.803,
+      "sentences": [
+        {
+          "text": "Left alone, GPS ranges would drift by kilometres every day.",
+          "start": 0.15,
+          "end": 4.097,
+          "words": [
+            {
+              "w": "Left",
+              "start": 0.15,
+              "end": 0.47
+            },
+            {
+              "w": "alone,",
+              "start": 0.47,
+              "end": 1.003
+            },
+            {
+              "w": "GPS",
+              "start": 1.003,
+              "end": 1.27
+            },
+            {
+              "w": "ranges",
+              "start": 1.27,
+              "end": 1.697
+            },
+            {
+              "w": "would",
+              "start": 1.697,
+              "end": 2.07
+            },
+            {
+              "w": "drift",
+              "start": 2.07,
+              "end": 2.443
+            },
+            {
+              "w": "by",
+              "start": 2.443,
+              "end": 2.657
+            },
+            {
+              "w": "kilometres",
+              "start": 2.657,
+              "end": 3.297
+            },
+            {
+              "w": "every",
+              "start": 3.297,
+              "end": 3.67
+            },
+            {
+              "w": "day.",
+              "start": 3.67,
+              "end": 4.097
+            }
+          ]
+        },
+        {
+          "text": "So the clocks are tuned to tick slightly slow before launch, and relativity brings them back in step.",
+          "start": 4.377,
+          "end": 9.523,
+          "words": [
+            {
+              "w": "So",
+              "start": 4.377,
+              "end": 4.543
+            },
+            {
+              "w": "the",
+              "start": 4.543,
+              "end": 4.75
+            },
+            {
+              "w": "clocks",
+              "start": 4.75,
+              "end": 5.082
+            },
+            {
+              "w": "are",
+              "start": 5.082,
+              "end": 5.29
+            },
+            {
+              "w": "tuned",
+              "start": 5.29,
+              "end": 5.58
+            },
+            {
+              "w": "to",
+              "start": 5.58,
+              "end": 5.746
+            },
+            {
+              "w": "tick",
+              "start": 5.746,
+              "end": 5.995
+            },
+            {
+              "w": "slightly",
+              "start": 5.995,
+              "end": 6.41
+            },
+            {
+              "w": "slow",
+              "start": 6.41,
+              "end": 6.659
+            },
+            {
+              "w": "before",
+              "start": 6.659,
+              "end": 6.991
+            },
+            {
+              "w": "launch,",
+              "start": 6.991,
+              "end": 7.448
+            },
+            {
+              "w": "and",
+              "start": 7.448,
+              "end": 7.655
+            },
+            {
+              "w": "relativity",
+              "start": 7.655,
+              "end": 8.153
+            },
+            {
+              "w": "brings",
+              "start": 8.153,
+              "end": 8.485
+            },
+            {
+              "w": "them",
+              "start": 8.485,
+              "end": 8.734
+            },
+            {
+              "w": "back",
+              "start": 8.734,
+              "end": 8.983
+            },
+            {
+              "w": "in",
+              "start": 8.983,
+              "end": 9.149
+            },
+            {
+              "w": "step.",
+              "start": 9.149,
+              "end": 9.523
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 6.229,
+      "sentences": [
+        {
+          "text": "Your phone finds you only because GPS corrects for faster time up there.",
+          "start": 0.15,
+          "end": 4.147,
+          "words": [
+            {
+              "w": "Your",
+              "start": 0.15,
+              "end": 0.422
+            },
+            {
+              "w": "phone",
+              "start": 0.422,
+              "end": 0.74
+            },
+            {
+              "w": "finds",
+              "start": 0.74,
+              "end": 1.058
+            },
+            {
+              "w": "you",
+              "start": 1.058,
+              "end": 1.285
+            },
+            {
+              "w": "only",
+              "start": 1.285,
+              "end": 1.558
+            },
+            {
+              "w": "because",
+              "start": 1.558,
+              "end": 1.967
+            },
+            {
+              "w": "GPS",
+              "start": 1.967,
+              "end": 2.194
+            },
+            {
+              "w": "corrects",
+              "start": 2.194,
+              "end": 2.648
+            },
+            {
+              "w": "for",
+              "start": 2.648,
+              "end": 2.875
+            },
+            {
+              "w": "faster",
+              "start": 2.875,
+              "end": 3.238
+            },
+            {
+              "w": "time",
+              "start": 3.238,
+              "end": 3.511
+            },
+            {
+              "w": "up",
+              "start": 3.511,
+              "end": 3.692
+            },
+            {
+              "w": "there.",
+              "start": 3.692,
+              "end": 4.147
+            }
+          ]
+        },
+        {
+          "text": "Follow for more weird physics.",
+          "start": 4.427,
+          "end": 5.949,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 4.427,
+              "end": 4.747
+            },
+            {
+              "w": "for",
+              "start": 4.747,
+              "end": 4.947
+            },
+            {
+              "w": "more",
+              "start": 4.947,
+              "end": 5.188
+            },
+            {
+              "w": "weird",
+              "start": 5.188,
+              "end": 5.468
+            },
+            {
+              "w": "physics.",
+              "start": 5.468,
+              "end": 5.949
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

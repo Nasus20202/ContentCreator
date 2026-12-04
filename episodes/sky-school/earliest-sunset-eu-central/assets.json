@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "id": "analemma-photo",
+      "kind": "image",
+      "file": "assets/analemma-photo.jpg",
+      "sha256": "4c20d0d16832bd5381c46f68eb692ebeefd916332c63ba8770770baca0ba8112",
+      "source": {
+        "provider": "web",
+        "url": "https://commons.wikimedia.org/wiki/File:Analemma_A14_2016_(25907420783).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Analemma_A14_2016_(25907420783).jpg",
+        "title": "Analemma A14 2016: the Sun photographed at the same time of day through a year (composite)",
+        "credit": "Giuseppe Donatiello / Wikimedia Commons (CC0)",
+        "license": "CC0 1.0 (public domain dedication), Flickr review passed",
+        "derivation": "original 4288x3216 from upload.wikimedia.org, scaled to 2400 px wide"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:17:22.612Z"
+    }
+  ]
+}

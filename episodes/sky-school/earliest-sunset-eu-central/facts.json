@@ -1,0 +1,175 @@
+{
+  "facts": [
+    {
+      "id": "earliest-sunset",
+      "statement": "At 50°N 15°E the earliest sunset of the 2026-27 winter is on Sat 12 Dec 2026 at 15:58 CET (3:58 p.m.; 14:58:01 UTC). By Mon 14 Dec sunset is 7 seconds later (15:58:08).",
+      "values": [
+        12,
+        2026,
+        7
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw (CET, UTC+1)",
+          "search": "daily SearchRiseSet(Sun) / SearchHourAngle(Sun,0), 25 Nov 2026 to 20 Jan 2027, refraction and upper limb per astronomy-engine default",
+          "script": "/tmp/opencode/sun.mjs"
+        }
+      }
+    },
+    {
+      "id": "shortest-day",
+      "statement": "The December solstice is Mon 21 Dec 2026 at 21:50 CET; at 50°N 15°E that is the shortest day, with 8 hours 4 minutes of daylight (sunrise 07:55, sunset 16:00 CET). It is 7 days after Mon 14 Dec and 9 days after the earliest sunset.",
+      "values": [
+        21,
+        8,
+        4,
+        7,
+        9
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw (CET, UTC+1)",
+          "search": "daily SearchRiseSet(Sun) / SearchHourAngle(Sun,0), 25 Nov 2026 to 20 Jan 2027, refraction and upper limb per astronomy-engine default",
+          "script": "/tmp/opencode/sun.mjs"
+        }
+      }
+    },
+    {
+      "id": "latest-sunrise",
+      "statement": "At 50°N 15°E the latest sunrise is on Thu 31 Dec 2026 at 07:58 CET (7:58 a.m.; 07:58:30), with Fri 1 Jan 2027 one second earlier (07:58:29); sunrise then gets earlier.",
+      "values": [
+        31,
+        1,
+        2027
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw (CET, UTC+1)",
+          "search": "daily SearchRiseSet(Sun) / SearchHourAngle(Sun,0), 25 Nov 2026 to 20 Jan 2027, refraction and upper limb per astronomy-engine default",
+          "script": "/tmp/opencode/sun.mjs"
+        }
+      }
+    },
+    {
+      "id": "solar-noon-drift",
+      "statement": "At 50°N 15°E solar noon (the Sun due south) is at 11:49 CET on 1 Dec 2026 and 12:03 CET on 31 Dec 2026: about 14 minutes later over December. Around the solstice it comes 28 to 30 seconds later each day.",
+      "values": [
+        14,
+        28,
+        30,
+        1,
+        31
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw (CET, UTC+1)",
+          "search": "daily SearchRiseSet(Sun) / SearchHourAngle(Sun,0), 25 Nov 2026 to 20 Jan 2027, refraction and upper limb per astronomy-engine default",
+          "script": "/tmp/opencode/sun.mjs"
+        }
+      }
+    },
+    {
+      "id": "balance-12-dec",
+      "statement": "From 12 to 13 Dec 2026 at 50°N 15°E the afternoon (solar noon to sunset) gets 26 seconds shorter, while solar noon moves 28 seconds later, so sunset moves 2 seconds later; before 12 Dec the shrinking afternoon wins and sunsets get earlier, after it the drift wins.",
+      "values": [
+        26,
+        28,
+        2,
+        12,
+        13
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw (CET, UTC+1)",
+          "search": "daily SearchRiseSet(Sun) / SearchHourAngle(Sun,0), 25 Nov 2026 to 20 Jan 2027, refraction and upper limb per astronomy-engine default",
+          "script": "/tmp/opencode/sun.mjs"
+        }
+      }
+    },
+    {
+      "id": "dusk-sky-12-dec",
+      "statement": "At 16:40 CET on 12 Dec 2026 (15:40 UTC) at 50°N 15°E the Sun is 6.5° below the horizon (end of civil twilight, 16:36 CET), it set in the south-west (azimuth 234°), and an 11%-lit crescent Moon is low in the south-south-west at 13° altitude.",
+      "values": [
+        6.5,
+        234,
+        11,
+        13
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "time": "2026-12-12T15:40:00Z",
+          "script": "/tmp/opencode/sun4.mjs"
+        }
+      }
+    },
+    {
+      "id": "episode-location",
+      "statement": "Times and positions are computed for central Europe (50°N, 15°E), Central European Time.",
+      "values": [
+        50,
+        15
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15
+        }
+      }
+    },
+    {
+      "id": "eot-mechanism",
+      "statement": "Clocks count every day as exactly 24 hours, but the time from one solar noon to the next varies: up to 22 seconds shorter or 29 seconds longer than 24 hours, because Earth's orbit is slightly elliptical and its axis is tilted. Around the December solstice the solar day is longer than 24 hours, so solar noon, sunrise and sunset all come later each day; the latest sunrise is after the solstice and the earliest sunset before it.",
+      "values": [
+        24,
+        22,
+        29
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.timeanddate.com/astronomy/equation-of-time.html",
+        "title": "What Is the Equation of Time?",
+        "publisher": "timeanddate.com (Graham Jones)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "analemma",
+      "statement": "If you photograph the Sun at the same time each day from the same place, it does not stay in the same position; over a year it traces a shape called an analemma, caused by Earth's motion around the Sun combined with the tilt of Earth's rotation axis.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://apod.nasa.gov/apod/ap020709.html",
+        "title": "APOD: 2002 July 9 - Analemma",
+        "publisher": "NASA Astronomy Picture of the Day",
+        "accessed": "2026-12-04"
+      }
+    }
+  ]
+}

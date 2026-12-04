@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-12-04T17:18:58.575Z",
+  "planHash": "031439f065b35212",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "This map of our sky was built from more than two billion stars.",
+        "number": 2000000000,
+        "raw": "two billion",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "how",
+        "where": "narration[0]",
+        "text": "Here's the whole sky. ESA's Gaia spacecraft gathered this data from 2014 to 2020.",
+        "number": 2014,
+        "raw": "2014",
+        "matchedFact": "dr4"
+      },
+      {
+        "sceneId": "how",
+        "where": "narration[0]",
+        "text": "Here's the whole sky. ESA's Gaia spacecraft gathered this data from 2014 to 2020.",
+        "number": 2020,
+        "raw": "2020",
+        "matchedFact": "dr4"
+      },
+      {
+        "sceneId": "how",
+        "where": "chips[0]",
+        "text": "ESA GAIA · DATA RELEASE 4 · DEC 2026",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "how",
+        "where": "chips[0]",
+        "text": "ESA GAIA · DATA RELEASE 4 · DEC 2026",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "scale",
+        "where": "narration[0]",
+        "text": "It's about a hundred and fifty thousand light-years away.",
+        "number": 150000,
+        "raw": "a hundred and fifty thousand",
+        "matchedFact": "lmc"
+      },
+      {
+        "sceneId": "scale",
+        "where": "factCard",
+        "text": "150,000 light-years to the Large Magellanic Cloud",
+        "number": 150000,
+        "raw": "150000",
+        "matchedFact": "lmc"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 2000000000,
+        "raw": "two billion",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 150000,
+        "raw": "150000",
+        "matchedFact": "lmc"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 150000,
+        "raw": "150000",
+        "matchedFact": "lmc"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 2000000000,
+        "raw": "two billion",
+        "matchedFact": "sky-map"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3.0",
+        "matchedFact": "lmc"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-04T17:19:00.124Z",
+    "verdict": "pass",
+    "notes": "Re-review after the length trim. Scene 2 now: 'Here's the whole sky. ESA's Gaia spacecraft gathered this data from 2014 to 2020.' (DR4 span 25 Jul 2014 – 20 Jan 2020); release date stays on the chip 'DEC 2026' (2 Dec 2026, fact sky-map). Scale: 'its light set off when humans were still living in the Stone Age' = ESA's Palaeolithic framing (~150,000 years ago) at about 150,000 light-years. Everything else as in the earlier reviews: hook (>2 billion stars, another galaxy = LMC), not a photo / red-blue colours, LMC below the Milky Way band, first direct 3D map of another galaxy, 150,000 ly card, post copy."
+  }
+}

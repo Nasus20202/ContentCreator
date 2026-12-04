@@ -1,0 +1,55 @@
+{
+  "assets": [
+    {
+      "id": "mercury-north",
+      "kind": "image",
+      "file": "assets/mercury-north.jpg",
+      "sha256": "f590558026431d963311ba7d4a3ae5b8ffe99364ebf591b3e8e4b959ef6eaa01",
+      "source": {
+        "provider": "web",
+        "url": "https://www.esa.int/media/mercury-s-sunlit-north-viewed-by-m-cam-1",
+        "pageUrl": "https://www.esa.int/media/mercury-s-sunlit-north-viewed-by-m-cam-1",
+        "title": "Mercury's sunlit north viewed by M-CAM 1 (BepiColombo, 8 Jan 2025)",
+        "credit": "ESA/BepiColombo/MTM",
+        "license": "CC BY-SA 3.0 IGO",
+        "derivation": "cropped off the bottom 8% (ESA's burned-in camera/date caption strip) and downscaled from 8533 px to 2400 px; source offers CC BY-SA 3.0 IGO or ESA Standard Licence, used under CC BY-SA 3.0 IGO"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:06:01.106Z"
+    },
+    {
+      "id": "mercury-close",
+      "kind": "image",
+      "file": "assets/mercury-close.jpg",
+      "sha256": "a8792d5d802599a95316c4fda03ed71248f8b3485f5a8c41cf5a36e3366256ac",
+      "source": {
+        "provider": "web",
+        "url": "https://www.esa.int/media/bepicolombo-s-closest-view-of-mercury",
+        "pageUrl": "https://www.esa.int/media/bepicolombo-s-closest-view-of-mercury",
+        "title": "BepiColombo's closest view of Mercury (4 Sep 2024)",
+        "credit": "ESA/BepiColombo/MTM",
+        "license": "CC BY-SA 3.0 IGO",
+        "derivation": "cropped off the bottom 8% (ESA's burned-in camera/date caption strip) and downscaled from 8533 px to 2400 px; source offers CC BY-SA 3.0 IGO or ESA Standard Licence, used under CC BY-SA 3.0 IGO"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:06:01.967Z"
+    },
+    {
+      "id": "stack",
+      "kind": "image",
+      "file": "assets/stack.jpg",
+      "sha256": "e603d1388fbd599d9cbc703825171695d25aebae1769a21dea83f2a02e305161",
+      "source": {
+        "provider": "web",
+        "url": "https://www.esa.int/media/bepicolombo-stack-without-sunshield",
+        "pageUrl": "https://www.esa.int/media/bepicolombo-stack-without-sunshield",
+        "title": "BepiColombo stack – without sunshield (ESA test centre, May 2017)",
+        "credit": "ESA–C. Carreau",
+        "license": "CC BY-SA 3.0 IGO",
+        "derivation": "unchanged; source offers CC BY-SA 3.0 IGO or ESA Standard Licence, used under CC BY-SA 3.0 IGO"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:06:02.867Z"
+    }
+  ]
+}

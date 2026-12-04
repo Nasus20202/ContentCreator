@@ -7,7 +7,7 @@ description: Hand an episode to the human for approval and publish it to YouTube
 
 ## Preconditions (enforced by the CLI)
 
-- Stage `approved`: a **human** ran `pnpm cc approve <id> --by "<name>"` on the exact video (sha256-pinned). If not, show them the video path and ask; never run approve yourself.
+- Stage `approved`: the owner (`pnpm cc approve <id> --by "<name>"`) or, since `autoApprove` is true, Claude (`pnpm -s cc approve <id> --actor claude --by "Claude"`, only after passing fact-check and QA reviews) approved the exact video (sha256-pinned).
 - `.env` has `BUFFER_API_KEY` (the human creates it; never ask them to paste it into chat). `channel.config.json → publishing.targets` lists Buffer channel ids (get them with `pnpm -s cc publish channels`). `gh` is logged in with push access to `publishing.mediaHost.repo`. Setup details: `docs/publishing.md`.
 
 ## Steps

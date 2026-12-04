@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-04T18:33:45.849Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-10T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "71d459447ba3a8834d95dd135e982b3fdfaf2a68f8c4d82e7b370c070dfd5a28",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Clocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNIST/CODATA speed of light: https://physics.nist.gov/cgi-bin/cuu/Value?c\nGPS.gov Space Segment: https://archive.gps.gov/systems/gps/space\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003): https://link.springer.com/article/10.12942/lrr-2003-1\nNIST 2010 clock experiment: https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #relativity",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-10T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️\n\nClocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNIST/CODATA speed of light: https://physics.nist.gov/cgi-bin/cuu/Value?c\nGPS.gov Space Segment: https://archive.gps.gov/systems/gps/space\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003): https://link.springer.com/article/10.12942/lrr-2003-1\nNIST 2010 clock experiment: https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #relativity",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-10T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️\n\nClocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet\nNIST/CODATA speed of light\nGPS.gov Space Segment\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003)\nNIST 2010 clock experiment\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #relativity",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-10T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-04T18:34:39.709Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-10T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "71d459447ba3a8834d95dd135e982b3fdfaf2a68f8c4d82e7b370c070dfd5a28",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b1307d18375ebce2d709f53",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Clocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNIST/CODATA speed of light: https://physics.nist.gov/cgi-bin/cuu/Value?c\nGPS.gov Space Segment: https://archive.gps.gov/systems/gps/space\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003): https://link.springer.com/article/10.12942/lrr-2003-1\nNIST 2010 clock experiment: https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #relativity",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-10T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/gps-clocks-71d45944.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b1307d1e6d8f4e4b99a1398",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️\n\nClocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNIST/CODATA speed of light: https://physics.nist.gov/cgi-bin/cuu/Value?c\nGPS.gov Space Segment: https://archive.gps.gov/systems/gps/space\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003): https://link.springer.com/article/10.12942/lrr-2003-1\nNIST 2010 clock experiment: https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #relativity",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-10T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/gps-clocks-71d45944.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b1307d2e6d8f4e4b99a140b",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️\n\nClocks tick faster where gravity is weaker: NIST saw it with atomic clocks just 33 cm apart in height. GPS satellites carry atomic clocks about 20,200 km up. There, weaker gravity makes them gain about 45.8 microseconds a day, while their speed (about 14,000 km/h) makes them lose about 7.2. Net: 38.6 microseconds a day fast. Light travels over 11 km in that time, so without correction GPS ranging would drift by kilometres every day. That's why GPS clocks are tuned slightly slow on the ground before launch.\n\nComputed for a circular orbit around a spherical Earth from:\nNASA Earth Fact Sheet\nNIST/CODATA speed of light\nGPS.gov Space Segment\nCross-checked with N. Ashby, Relativity in the Global Positioning System, Living Rev. Relativ. 6, 1 (2003)\nNIST 2010 clock experiment\n\nImages: NASA / JSC (ISS), Lockheed Martin for the U.S. Space Force (GPS III), NASA / MSFC (Delta II / NAVSTAR). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #relativity",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-10T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/gps-clocks-71d45944.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/gps-clocks-71d45944.mp4"
+      }
+    }
+  ]
+}

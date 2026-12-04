@@ -1,0 +1,28 @@
+{
+  "id": "sky-school-earliest-sunset-eu-central",
+  "series": "sky-school",
+  "createdAt": "2026-12-04T17:09:54.747Z",
+  "stage": "published",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "hashes": {
+    "plan": "ffd957bbe0eed325",
+    "factcheckedPlan": "ffd957bbe0eed325",
+    "narration": "cdbc986c7b5dc4b4",
+    "video": "26052b1faff1d2739e3e1974e839b8b93727d2b3fe37201466856bd7e10892dc"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-04T18:33:37.574Z",
+      "videoSha256": "26052b1faff1d2739e3e1974e839b8b93727d2b3fe37201466856bd7e10892dc",
+      "note": "Approved under autoApprove on the owner's instruction (2026-12-04, chat); fact-check and QA reviews passed"
+    }
+  ]
+}

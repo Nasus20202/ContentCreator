@@ -34,6 +34,6 @@
 
 - **Stale-output protection:** each stage stores the hash of its inputs; later stages refuse to run if the plan or narration changed (`plan.json changed after it was validated`, `Narration changed since the voice was generated`, …).
 - **Approval pinning:** approval stores the video sha256; publishing refuses a video that differs from the approved one.
-- **Actors:** reviews require `--actor claude|human`; approval requires `human` unless `autoApprove` is explicitly enabled in `channel.config.json`.
+- **Actors:** reviews require `--actor claude|human`; approval requires `human` unless `autoApprove` is explicitly enabled in `channel.config.json` (enabled by the owner on 2026-12-04; Claude approvals are recorded with `actor: claude`).
 - **Regressions are visible:** moving an episode back a stage is logged as `stage.regress`.
 - **Git:** every log line carries the commit sha the pipeline ran on; commit records after each session.

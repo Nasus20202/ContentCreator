@@ -1,0 +1,801 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "9d409e8e7621d6fb",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 3.696,
+      "sentences": [
+        {
+          "text": "Tonight, one spacecraft at Mercury is due to become two.",
+          "start": 0.15,
+          "end": 3.416,
+          "words": [
+            {
+              "w": "Tonight,",
+              "start": 0.15,
+              "end": 0.702
+            },
+            {
+              "w": "one",
+              "start": 0.702,
+              "end": 0.932
+            },
+            {
+              "w": "spacecraft",
+              "start": 0.932,
+              "end": 1.484
+            },
+            {
+              "w": "at",
+              "start": 1.484,
+              "end": 1.668
+            },
+            {
+              "w": "Mercury",
+              "start": 1.668,
+              "end": 2.082
+            },
+            {
+              "w": "is",
+              "start": 2.082,
+              "end": 2.266
+            },
+            {
+              "w": "due",
+              "start": 2.266,
+              "end": 2.496
+            },
+            {
+              "w": "to",
+              "start": 2.496,
+              "end": 2.68
+            },
+            {
+              "w": "become",
+              "start": 2.68,
+              "end": 3.048
+            },
+            {
+              "w": "two.",
+              "start": 3.048,
+              "end": 3.416
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "stack",
+      "audioFile": "voice/stack.wav",
+      "duration": 9.892,
+      "sentences": [
+        {
+          "text": "BepiColombo, from the European and Japanese space agencies, has flown as one stack for eight years.",
+          "start": 0.15,
+          "end": 6.183,
+          "words": [
+            {
+              "w": "BepiColombo,",
+              "start": 0.15,
+              "end": 0.941
+            },
+            {
+              "w": "from",
+              "start": 0.941,
+              "end": 1.238
+            },
+            {
+              "w": "the",
+              "start": 1.238,
+              "end": 1.485
+            },
+            {
+              "w": "European",
+              "start": 1.485,
+              "end": 1.98
+            },
+            {
+              "w": "and",
+              "start": 1.98,
+              "end": 2.227
+            },
+            {
+              "w": "Japanese",
+              "start": 2.227,
+              "end": 2.721
+            },
+            {
+              "w": "space",
+              "start": 2.721,
+              "end": 3.068
+            },
+            {
+              "w": "agencies,",
+              "start": 3.068,
+              "end": 3.71
+            },
+            {
+              "w": "has",
+              "start": 3.71,
+              "end": 3.958
+            },
+            {
+              "w": "flown",
+              "start": 3.958,
+              "end": 4.304
+            },
+            {
+              "w": "as",
+              "start": 4.304,
+              "end": 4.502
+            },
+            {
+              "w": "one",
+              "start": 4.502,
+              "end": 4.749
+            },
+            {
+              "w": "stack",
+              "start": 4.749,
+              "end": 5.095
+            },
+            {
+              "w": "for",
+              "start": 5.095,
+              "end": 5.342
+            },
+            {
+              "w": "eight",
+              "start": 5.342,
+              "end": 5.688
+            },
+            {
+              "w": "years.",
+              "start": 5.688,
+              "end": 6.183
+            }
+          ]
+        },
+        {
+          "text": "On November twenty-first, it entered orbit around Mercury.",
+          "start": 6.463,
+          "end": 9.612,
+          "words": [
+            {
+              "w": "On",
+              "start": 6.463,
+              "end": 6.643
+            },
+            {
+              "w": "November",
+              "start": 6.643,
+              "end": 7.093
+            },
+            {
+              "w": "twenty-first,",
+              "start": 7.093,
+              "end": 7.812
+            },
+            {
+              "w": "it",
+              "start": 7.812,
+              "end": 7.992
+            },
+            {
+              "w": "entered",
+              "start": 7.992,
+              "end": 8.397
+            },
+            {
+              "w": "orbit",
+              "start": 8.397,
+              "end": 8.712
+            },
+            {
+              "w": "around",
+              "start": 8.712,
+              "end": 9.072
+            },
+            {
+              "w": "Mercury.",
+              "start": 9.072,
+              "end": 9.612
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "how",
+      "audioFile": "voice/how.wav",
+      "duration": 14.583,
+      "sentences": [
+        {
+          "text": "Late tonight, Central European Time, the links between Europe's orbiter and Japan's Mio are due to disconnect.",
+          "start": 0.15,
+          "end": 6.429,
+          "words": [
+            {
+              "w": "Late",
+              "start": 0.15,
+              "end": 0.431
+            },
+            {
+              "w": "tonight,",
+              "start": 0.431,
+              "end": 0.994
+            },
+            {
+              "w": "Central",
+              "start": 0.994,
+              "end": 1.415
+            },
+            {
+              "w": "European",
+              "start": 1.415,
+              "end": 1.884
+            },
+            {
+              "w": "Time,",
+              "start": 1.884,
+              "end": 2.306
+            },
+            {
+              "w": "the",
+              "start": 2.306,
+              "end": 2.54
+            },
+            {
+              "w": "links",
+              "start": 2.54,
+              "end": 2.868
+            },
+            {
+              "w": "between",
+              "start": 2.868,
+              "end": 3.29
+            },
+            {
+              "w": "Europe's",
+              "start": 3.29,
+              "end": 3.758
+            },
+            {
+              "w": "orbiter",
+              "start": 3.758,
+              "end": 4.18
+            },
+            {
+              "w": "and",
+              "start": 4.18,
+              "end": 4.414
+            },
+            {
+              "w": "Japan's",
+              "start": 4.414,
+              "end": 4.836
+            },
+            {
+              "w": "Mio",
+              "start": 4.836,
+              "end": 5.07
+            },
+            {
+              "w": "are",
+              "start": 5.07,
+              "end": 5.305
+            },
+            {
+              "w": "due",
+              "start": 5.305,
+              "end": 5.539
+            },
+            {
+              "w": "to",
+              "start": 5.539,
+              "end": 5.726
+            },
+            {
+              "w": "disconnect.",
+              "start": 5.726,
+              "end": 6.429
+            }
+          ]
+        },
+        {
+          "text": "A blade cuts the wires holding them together, and a spring pushes them apart.",
+          "start": 6.709,
+          "end": 10.94,
+          "words": [
+            {
+              "w": "A",
+              "start": 6.709,
+              "end": 6.842
+            },
+            {
+              "w": "blade",
+              "start": 6.842,
+              "end": 7.15
+            },
+            {
+              "w": "cuts",
+              "start": 7.15,
+              "end": 7.415
+            },
+            {
+              "w": "the",
+              "start": 7.415,
+              "end": 7.635
+            },
+            {
+              "w": "wires",
+              "start": 7.635,
+              "end": 7.943
+            },
+            {
+              "w": "holding",
+              "start": 7.943,
+              "end": 8.34
+            },
+            {
+              "w": "them",
+              "start": 8.34,
+              "end": 8.605
+            },
+            {
+              "w": "together,",
+              "start": 8.605,
+              "end": 9.177
+            },
+            {
+              "w": "and",
+              "start": 9.177,
+              "end": 9.398
+            },
+            {
+              "w": "a",
+              "start": 9.398,
+              "end": 9.53
+            },
+            {
+              "w": "spring",
+              "start": 9.53,
+              "end": 9.883
+            },
+            {
+              "w": "pushes",
+              "start": 9.883,
+              "end": 10.235
+            },
+            {
+              "w": "them",
+              "start": 10.235,
+              "end": 10.5
+            },
+            {
+              "w": "apart.",
+              "start": 10.5,
+              "end": 10.94
+            }
+          ]
+        },
+        {
+          "text": "All automatic, two hundred million kilometres from Earth.",
+          "start": 11.22,
+          "end": 14.303,
+          "words": [
+            {
+              "w": "All",
+              "start": 11.22,
+              "end": 11.441
+            },
+            {
+              "w": "automatic,",
+              "start": 11.441,
+              "end": 12.057
+            },
+            {
+              "w": "two",
+              "start": 12.057,
+              "end": 12.277
+            },
+            {
+              "w": "hundred",
+              "start": 12.277,
+              "end": 12.674
+            },
+            {
+              "w": "million",
+              "start": 12.674,
+              "end": 13.07
+            },
+            {
+              "w": "kilometres",
+              "start": 13.07,
+              "end": 13.598
+            },
+            {
+              "w": "from",
+              "start": 13.598,
+              "end": 13.863
+            },
+            {
+              "w": "Earth.",
+              "start": 13.863,
+              "end": 14.303
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "first",
+      "audioFile": "voice/first.wav",
+      "duration": 9.031,
+      "sentences": [
+        {
+          "text": "If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at once.",
+          "start": 0.15,
+          "end": 5.69,
+          "words": [
+            {
+              "w": "If",
+              "start": 0.15,
+              "end": 0.339
+            },
+            {
+              "w": "it",
+              "start": 0.339,
+              "end": 0.529
+            },
+            {
+              "w": "works,",
+              "start": 0.529,
+              "end": 1.002
+            },
+            {
+              "w": "BepiColombo",
+              "start": 1.002,
+              "end": 1.618
+            },
+            {
+              "w": "becomes",
+              "start": 1.618,
+              "end": 2.044
+            },
+            {
+              "w": "the",
+              "start": 2.044,
+              "end": 2.281
+            },
+            {
+              "w": "first",
+              "start": 2.281,
+              "end": 2.612
+            },
+            {
+              "w": "mission",
+              "start": 2.612,
+              "end": 3.038
+            },
+            {
+              "w": "to",
+              "start": 3.038,
+              "end": 3.228
+            },
+            {
+              "w": "orbit",
+              "start": 3.228,
+              "end": 3.559
+            },
+            {
+              "w": "Mercury",
+              "start": 3.559,
+              "end": 3.985
+            },
+            {
+              "w": "with",
+              "start": 3.985,
+              "end": 4.269
+            },
+            {
+              "w": "two",
+              "start": 4.269,
+              "end": 4.506
+            },
+            {
+              "w": "spacecraft",
+              "start": 4.506,
+              "end": 5.074
+            },
+            {
+              "w": "at",
+              "start": 5.074,
+              "end": 5.264
+            },
+            {
+              "w": "once.",
+              "start": 5.264,
+              "end": 5.69
+            }
+          ]
+        },
+        {
+          "text": "Mio will spin to stay stable, a first at Mercury.",
+          "start": 5.97,
+          "end": 8.751,
+          "words": [
+            {
+              "w": "Mio",
+              "start": 5.97,
+              "end": 6.187
+            },
+            {
+              "w": "will",
+              "start": 6.187,
+              "end": 6.448
+            },
+            {
+              "w": "spin",
+              "start": 6.448,
+              "end": 6.709
+            },
+            {
+              "w": "to",
+              "start": 6.709,
+              "end": 6.882
+            },
+            {
+              "w": "stay",
+              "start": 6.882,
+              "end": 7.143
+            },
+            {
+              "w": "stable,",
+              "start": 7.143,
+              "end": 7.621
+            },
+            {
+              "w": "a",
+              "start": 7.621,
+              "end": 7.752
+            },
+            {
+              "w": "first",
+              "start": 7.752,
+              "end": 8.056
+            },
+            {
+              "w": "at",
+              "start": 8.056,
+              "end": 8.23
+            },
+            {
+              "w": "Mercury.",
+              "start": 8.23,
+              "end": 8.751
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "next",
+      "audioFile": "voice/next.wav",
+      "duration": 10.929,
+      "sentences": [
+        {
+          "text": "Success isn't confirmed yet.",
+          "start": 0.15,
+          "end": 1.757,
+          "words": [
+            {
+              "w": "Success",
+              "start": 0.15,
+              "end": 0.563
+            },
+            {
+              "w": "isn't",
+              "start": 0.563,
+              "end": 0.885
+            },
+            {
+              "w": "confirmed",
+              "start": 0.885,
+              "end": 1.39
+            },
+            {
+              "w": "yet.",
+              "start": 1.39,
+              "end": 1.757
+            }
+          ]
+        },
+        {
+          "text": "Europe's space agency plans to confirm their status after ten a.m. on December tenth.",
+          "start": 2.037,
+          "end": 7.27,
+          "words": [
+            {
+              "w": "Europe's",
+              "start": 2.037,
+              "end": 2.545
+            },
+            {
+              "w": "space",
+              "start": 2.545,
+              "end": 2.901
+            },
+            {
+              "w": "agency",
+              "start": 2.901,
+              "end": 3.307
+            },
+            {
+              "w": "plans",
+              "start": 3.307,
+              "end": 3.663
+            },
+            {
+              "w": "to",
+              "start": 3.663,
+              "end": 3.866
+            },
+            {
+              "w": "confirm",
+              "start": 3.866,
+              "end": 4.323
+            },
+            {
+              "w": "their",
+              "start": 4.323,
+              "end": 4.679
+            },
+            {
+              "w": "status",
+              "start": 4.679,
+              "end": 5.085
+            },
+            {
+              "w": "after",
+              "start": 5.085,
+              "end": 5.441
+            },
+            {
+              "w": "ten",
+              "start": 5.441,
+              "end": 5.695
+            },
+            {
+              "w": "a.m.",
+              "start": 5.695,
+              "end": 6.051
+            },
+            {
+              "w": "on",
+              "start": 6.051,
+              "end": 6.254
+            },
+            {
+              "w": "December",
+              "start": 6.254,
+              "end": 6.762
+            },
+            {
+              "w": "tenth.",
+              "start": 6.762,
+              "end": 7.27
+            }
+          ]
+        },
+        {
+          "text": "Science is set to begin in April 2027.",
+          "start": 7.55,
+          "end": 10.649,
+          "words": [
+            {
+              "w": "Science",
+              "start": 7.55,
+              "end": 8.119
+            },
+            {
+              "w": "is",
+              "start": 8.119,
+              "end": 8.372
+            },
+            {
+              "w": "set",
+              "start": 8.372,
+              "end": 8.689
+            },
+            {
+              "w": "to",
+              "start": 8.689,
+              "end": 8.942
+            },
+            {
+              "w": "begin",
+              "start": 8.942,
+              "end": 9.384
+            },
+            {
+              "w": "in",
+              "start": 9.384,
+              "end": 9.637
+            },
+            {
+              "w": "April",
+              "start": 9.637,
+              "end": 10.08
+            },
+            {
+              "w": "2027.",
+              "start": 10.08,
+              "end": 10.649
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.228,
+      "sentences": [
+        {
+          "text": "Good luck, BepiColombo.",
+          "start": 0.15,
+          "end": 1.496,
+          "words": [
+            {
+              "w": "Good",
+              "start": 0.15,
+              "end": 0.41
+            },
+            {
+              "w": "luck,",
+              "start": 0.41,
+              "end": 0.801
+            },
+            {
+              "w": "BepiColombo.",
+              "start": 0.801,
+              "end": 1.496
+            }
+          ]
+        },
+        {
+          "text": "Follow for the result.",
+          "start": 1.776,
+          "end": 2.948,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.776,
+              "end": 2.099
+            },
+            {
+              "w": "for",
+              "start": 2.099,
+              "end": 2.301
+            },
+            {
+              "w": "the",
+              "start": 2.301,
+              "end": 2.503
+            },
+            {
+              "w": "result.",
+              "start": 2.503,
+              "end": 2.948
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

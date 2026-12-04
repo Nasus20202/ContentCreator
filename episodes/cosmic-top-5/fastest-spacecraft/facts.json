@@ -1,0 +1,334 @@
+{
+  "facts": [
+    {
+      "id": "parker",
+      "statement": "NASA: on 24 Dec 2024 Parker Solar Probe flew 3.8 million miles (about 6.1 million km) above the Sun's surface at about 430,000 mph (692,000 km/h), faster than any human-made object has ever moved.",
+      "values": [
+        430000,
+        692000,
+        3.8,
+        6.1,
+        2024
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/science-research/heliophysics/nasas-parker-solar-probe-makes-history-with-closest-pass-to-sun",
+        "title": "NASA's Parker Solar Probe Makes History With Closest Pass to Sun",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "parker-fastest",
+      "statement": "Parker Solar Probe is the fastest spacecraft in history; closest to the Sun it reaches speeds up to 430,000 mph (692,000 kph).",
+      "values": [
+        430000,
+        692000
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe",
+        "title": "10 Things to Know About Parker Solar Probe",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "helios2",
+      "statement": "The heliocentric (relative to the Sun) speed record before Parker Solar Probe was 153,454 mph (about 247,000 km/h, 68.6 km/s), set by Helios 2 in April 1976; Parker was expected to break it on 29 Oct 2018.",
+      "values": [
+        153454,
+        247000,
+        68.6,
+        1976,
+        2018
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nasa.gov/solar-system/parker-solar-probe-breaks-record-becomes-closest-spacecraft-to-sun",
+        "title": "Parker Solar Probe Breaks Record, Becomes Closest Spacecraft to Sun",
+        "publisher": "NASA",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "helios1",
+      "statement": "Helios 1 passed within 47 million km of the Sun at a speed of 238,000 kph (148,000 mph) on 15 March 1975.",
+      "values": [
+        238000,
+        148000,
+        47,
+        1975
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/mission/helios-1/",
+        "title": "Helios 1",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "helios2-perihelion",
+      "statement": "Helios 2 (launched 15 Jan 1976, a German-US mission) reached perihelion on 17 April 1976 at 0.29 AU (43.432 million km) from the Sun.",
+      "values": [
+        1976,
+        0.29,
+        43.432
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/mission/helios-2/",
+        "title": "Helios 2",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "record-years",
+      "statement": "Helios 2 set the record in 1976 and Parker Solar Probe broke it in 2018: the record stood for 42 years.",
+      "values": [
+        42,
+        1976,
+        2018
+      ],
+      "source": {
+        "type": "computed",
+        "method": "2018 - 1976",
+        "inputs": {
+          "helios2_record_year": 1976,
+          "parker_broke_year": 2018
+        }
+      }
+    },
+    {
+      "id": "juno",
+      "statement": "Juno's top speed relative to the Sun so far was 69.03 km/s (about 248,500 km/h), on 16 May 2023 near Jupiter at a Jupiter close pass (perijove), about 0.4 km/s more than Helios 2's 68.6 km/s record.",
+      "values": [
+        69,
+        69.03,
+        248500,
+        249000,
+        2023,
+        0.4
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons heliocentric state vectors, max speed scan",
+        "inputs": {
+          "service": "JPL Horizons API (ssd.jpl.nasa.gov/api/horizons.api)",
+          "center": "500@10 (Sun centre)",
+          "table": "VECTORS, speed = |VX,VY,VZ|",
+          "units": "KM-S",
+          "accessed": "2026-12-04",
+          "target": "Juno (-61), source Juno_merged",
+          "scan": "2016-07-04..2026-11-01, 10 min steps, refined to 1 min around 2023 perijoves",
+          "max_km_s": 69.033,
+          "at_utc": "2023-05-16 07:19",
+          "sun_distance_km": 741240659
+        }
+      }
+    },
+    {
+      "id": "solo",
+      "statement": "Solar Orbiter's top speed relative to the Sun so far is 68.12 km/s (about 245,000 km/h), reached at its 0.29 AU perihelia (e.g. 30 Sep 2024); its predicted 6 Feb 2027 perihelion is 68.63 km/s.",
+      "values": [
+        68.1,
+        68.12,
+        245000,
+        0.29,
+        2024,
+        2027,
+        68.63
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons heliocentric state vectors, max speed scan",
+        "inputs": {
+          "service": "JPL Horizons API (ssd.jpl.nasa.gov/api/horizons.api)",
+          "center": "500@10 (Sun centre)",
+          "table": "VECTORS, speed = |VX,VY,VZ|",
+          "units": "KM-S",
+          "accessed": "2026-12-04",
+          "target": "Solar Orbiter (-144), source SOLO_ESA",
+          "scan": "2020-03-01..2026-11-20, 1 d steps, refined to 10 min around 30 Sep 2024",
+          "max_km_s": 68.124,
+          "at_utc": "2024-09-30 20:00",
+          "predicted_2027_02_06_km_s": 68.634
+        }
+      }
+    },
+    {
+      "id": "parker-hz",
+      "statement": "Parker Solar Probe's speed relative to the Sun at its 24 Dec 2024 perihelion was 190.77 km/s (about 687,000 km/h, about 690,000 km/h); NASA quotes about 692,000 km/h.",
+      "values": [
+        190.8,
+        191,
+        687000,
+        690000,
+        2024
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons heliocentric state vectors, max speed scan",
+        "inputs": {
+          "service": "JPL Horizons API (ssd.jpl.nasa.gov/api/horizons.api)",
+          "center": "500@10 (Sun centre)",
+          "table": "VECTORS, speed = |VX,VY,VZ|",
+          "units": "KM-S",
+          "accessed": "2026-12-04",
+          "target": "Parker Solar Probe (-96), source psp_merged",
+          "scan": "2024-12-24 10:00..13:00, 1 min steps",
+          "max_km_s": 190.77,
+          "at_utc": "2024-12-24 11:42",
+          "sun_distance_km": 6862560
+        }
+      }
+    },
+    {
+      "id": "others-below",
+      "statement": "Other candidates peak lower relative to the Sun: MESSENGER 62.98 km/s (Oct 2008), BepiColombo 62.81 km/s (Jul 2022), Voyager 1 37.1 km/s at Jupiter, Cassini 34.1 km/s, Ulysses 41.1 km/s.",
+      "values": [
+        62.98,
+        62.81,
+        37.1,
+        34.1,
+        41.1
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons heliocentric state vectors, max speed scans",
+        "inputs": {
+          "service": "JPL Horizons API (ssd.jpl.nasa.gov/api/horizons.api)",
+          "center": "500@10 (Sun centre)",
+          "table": "VECTORS, speed = |VX,VY,VZ|",
+          "units": "KM-S",
+          "accessed": "2026-12-04",
+          "MESSENGER (-236)": "2004-08..2015-04, max 62.98 on 2008-10-15",
+          "BepiColombo MPO (-121)": "2018-10..2026-12, max 62.81 on 2022-07-06",
+          "Voyager 1 (-31)": "1979 Jupiter flyby 37.10",
+          "Cassini (-82)": "2004 SOI 34.07",
+          "Ulysses (-55)": "1990-2009 max 41.09"
+        }
+      }
+    },
+    {
+      "id": "comparison",
+      "statement": "Parker's about 690,000 km/h is almost 3 times (about 2.8x) Juno's 248,500 km/h, the next fastest.",
+      "values": [
+        3,
+        2.8,
+        690000,
+        248500
+      ],
+      "source": {
+        "type": "computed",
+        "method": "ratio",
+        "inputs": {
+          "parker_km_h": 687000,
+          "juno_km_h": 248500,
+          "ratio": 2.76,
+          "nasa_parker_km_h": 692000,
+          "ratio_nasa": 2.78
+        }
+      }
+    },
+    {
+      "id": "ranking",
+      "statement": "Ranked by top speed relative to the Sun reached so far (as of Dec 2026): 1 Parker Solar Probe, 2 Juno, 3 Helios 2, 4 Solar Orbiter, 5 Helios 1.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": {
+        "type": "computed",
+        "method": "sort peak heliocentric speeds descending (km/s)",
+        "inputs": {
+          "1": "Parker 190.77 (Horizons)",
+          "2": "Juno 69.03 (Horizons)",
+          "3": "Helios 2 68.60 (NASA, 153,454 mph)",
+          "4": "Solar Orbiter 68.12 (Horizons)",
+          "5": "Helios 1 66.11 (NASA, 238,000 kph)"
+        }
+      }
+    },
+    {
+      "id": "solo-esa",
+      "statement": "Solar Orbiter is an ESA mission with strong NASA participation, launched February 2020, studying the Sun up close; at closest approach it is about 42 million km from the Sun.",
+      "values": [
+        2020,
+        42
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet",
+        "title": "Solar Orbiter factsheet",
+        "publisher": "ESA",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "spread",
+      "statement": "Numbers two to five (Juno 248,500, Helios 2 247,000, Solar Orbiter 245,000, Helios 1 238,000 km/h) lie within about 10,500 km/h of each other, about 10,000 km/h.",
+      "values": [
+        10500,
+        10000
+      ],
+      "source": {
+        "type": "computed",
+        "method": "248500 - 238000",
+        "inputs": {
+          "juno_km_h": 248500,
+          "helios1_km_h": 238000
+        }
+      }
+    },
+    {
+      "id": "juno-kmh-rounded",
+      "statement": "Juno's 69.03 km/s is about 248,500 km/h; Helios 2's 68.6 km/s is about 247,000 km/h; Solar Orbiter's 68.12 km/s is about 245,000 km/h.",
+      "values": [
+        248500,
+        247000,
+        245000
+      ],
+      "source": {
+        "type": "computed",
+        "method": "km/s x 3600",
+        "inputs": {
+          "juno": 248519,
+          "helios2": 246960,
+          "solo": 245247
+        }
+      }
+    },
+    {
+      "id": "solo-poles",
+      "statement": "Solar Orbiter is taking the first images of the Sun's poles from high latitudes.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Solar_Orbiter/Solar_Orbiter_factsheet",
+        "title": "Solar Orbiter factsheet",
+        "publisher": "ESA",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "parker-venus",
+      "statement": "Parker Solar Probe used Venus gravity assists that slowed it down (unlike most gravity assists) so that it could swing closer to the Sun; seven Venus gravity assists in all.",
+      "values": [
+        7
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/parker-solar-probe/10-things-to-know-about-parker-solar-probe",
+        "title": "10 Things to Know About Parker Solar Probe",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-04"
+      }
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "5eb29bfbba1da3ac",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 5.839,
+      "sentences": [
+        {
+          "text": "This map of our sky was built from more than two billion stars.",
+          "start": 0.15,
+          "end": 3.346,
+          "words": [
+            {
+              "w": "This",
+              "start": 0.15,
+              "end": 0.393
+            },
+            {
+              "w": "map",
+              "start": 0.393,
+              "end": 0.595
+            },
+            {
+              "w": "of",
+              "start": 0.595,
+              "end": 0.757
+            },
+            {
+              "w": "our",
+              "start": 0.757,
+              "end": 0.959
+            },
+            {
+              "w": "sky",
+              "start": 0.959,
+              "end": 1.161
+            },
+            {
+              "w": "was",
+              "start": 1.161,
+              "end": 1.364
+            },
+            {
+              "w": "built",
+              "start": 1.364,
+              "end": 1.647
+            },
+            {
+              "w": "from",
+              "start": 1.647,
+              "end": 1.89
+            },
+            {
+              "w": "more",
+              "start": 1.89,
+              "end": 2.132
+            },
+            {
+              "w": "than",
+              "start": 2.132,
+              "end": 2.375
+            },
+            {
+              "w": "two",
+              "start": 2.375,
+              "end": 2.577
+            },
+            {
+              "w": "billion",
+              "start": 2.577,
+              "end": 2.941
+            },
+            {
+              "w": "stars.",
+              "start": 2.941,
+              "end": 3.346
+            }
+          ]
+        },
+        {
+          "text": "And there's another galaxy hiding in it.",
+          "start": 3.626,
+          "end": 5.559,
+          "words": [
+            {
+              "w": "And",
+              "start": 3.626,
+              "end": 3.819
+            },
+            {
+              "w": "there's",
+              "start": 3.819,
+              "end": 4.167
+            },
+            {
+              "w": "another",
+              "start": 4.167,
+              "end": 4.515
+            },
+            {
+              "w": "galaxy",
+              "start": 4.515,
+              "end": 4.824
+            },
+            {
+              "w": "hiding",
+              "start": 4.824,
+              "end": 5.134
+            },
+            {
+              "w": "in",
+              "start": 5.134,
+              "end": 5.288
+            },
+            {
+              "w": "it.",
+              "start": 5.288,
+              "end": 5.559
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "how",
+      "audioFile": "voice/how.wav",
+      "duration": 11.179,
+      "sentences": [
+        {
+          "text": "Here's the whole sky. ESA's Gaia spacecraft gathered this data from 2014 to 2020.",
+          "start": 0.15,
+          "end": 6.185,
+          "words": [
+            {
+              "w": "Here's",
+              "start": 0.15,
+              "end": 0.633
+            },
+            {
+              "w": "the",
+              "start": 0.633,
+              "end": 0.935
+            },
+            {
+              "w": "whole",
+              "start": 0.935,
+              "end": 1.357
+            },
+            {
+              "w": "sky.",
+              "start": 1.357,
+              "end": 1.84
+            },
+            {
+              "w": "ESA's",
+              "start": 1.84,
+              "end": 2.262
+            },
+            {
+              "w": "Gaia",
+              "start": 2.262,
+              "end": 2.624
+            },
+            {
+              "w": "spacecraft",
+              "start": 2.624,
+              "end": 3.348
+            },
+            {
+              "w": "gathered",
+              "start": 3.348,
+              "end": 3.952
+            },
+            {
+              "w": "this",
+              "start": 3.952,
+              "end": 4.314
+            },
+            {
+              "w": "data",
+              "start": 4.314,
+              "end": 4.676
+            },
+            {
+              "w": "from",
+              "start": 4.676,
+              "end": 5.038
+            },
+            {
+              "w": "2014",
+              "start": 5.038,
+              "end": 5.4
+            },
+            {
+              "w": "to",
+              "start": 5.4,
+              "end": 5.642
+            },
+            {
+              "w": "2020.",
+              "start": 5.642,
+              "end": 6.185
+            }
+          ]
+        },
+        {
+          "text": "It's not a photo: the colours come from Gaia's measurements of red and blue light.",
+          "start": 6.465,
+          "end": 10.899,
+          "words": [
+            {
+              "w": "It's",
+              "start": 6.465,
+              "end": 6.726
+            },
+            {
+              "w": "not",
+              "start": 6.726,
+              "end": 6.943
+            },
+            {
+              "w": "a",
+              "start": 6.943,
+              "end": 7.073
+            },
+            {
+              "w": "photo:",
+              "start": 7.073,
+              "end": 7.508
+            },
+            {
+              "w": "the",
+              "start": 7.508,
+              "end": 7.725
+            },
+            {
+              "w": "colours",
+              "start": 7.725,
+              "end": 8.117
+            },
+            {
+              "w": "come",
+              "start": 8.117,
+              "end": 8.378
+            },
+            {
+              "w": "from",
+              "start": 8.378,
+              "end": 8.638
+            },
+            {
+              "w": "Gaia's",
+              "start": 8.638,
+              "end": 8.986
+            },
+            {
+              "w": "measurements",
+              "start": 8.986,
+              "end": 9.595
+            },
+            {
+              "w": "of",
+              "start": 9.595,
+              "end": 9.769
+            },
+            {
+              "w": "red",
+              "start": 9.769,
+              "end": 9.986
+            },
+            {
+              "w": "and",
+              "start": 9.986,
+              "end": 10.203
+            },
+            {
+              "w": "blue",
+              "start": 10.203,
+              "end": 10.464
+            },
+            {
+              "w": "light.",
+              "start": 10.464,
+              "end": 10.899
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "find",
+      "audioFile": "voice/find.wav",
+      "duration": 7.431,
+      "sentences": [
+        {
+          "text": "Now look below the bright band of the Milky Way.",
+          "start": 0.15,
+          "end": 2.451,
+          "words": [
+            {
+              "w": "Now",
+              "start": 0.15,
+              "end": 0.339
+            },
+            {
+              "w": "look",
+              "start": 0.339,
+              "end": 0.565
+            },
+            {
+              "w": "below",
+              "start": 0.565,
+              "end": 0.829
+            },
+            {
+              "w": "the",
+              "start": 0.829,
+              "end": 1.018
+            },
+            {
+              "w": "bright",
+              "start": 1.018,
+              "end": 1.32
+            },
+            {
+              "w": "band",
+              "start": 1.32,
+              "end": 1.546
+            },
+            {
+              "w": "of",
+              "start": 1.546,
+              "end": 1.697
+            },
+            {
+              "w": "the",
+              "start": 1.697,
+              "end": 1.885
+            },
+            {
+              "w": "Milky",
+              "start": 1.885,
+              "end": 2.15
+            },
+            {
+              "w": "Way.",
+              "start": 2.15,
+              "end": 2.451
+            }
+          ]
+        },
+        {
+          "text": "That glowing smudge is the Large Magellanic Cloud, a whole other galaxy.",
+          "start": 2.731,
+          "end": 7.151,
+          "words": [
+            {
+              "w": "That",
+              "start": 2.731,
+              "end": 3.029
+            },
+            {
+              "w": "glowing",
+              "start": 3.029,
+              "end": 3.476
+            },
+            {
+              "w": "smudge",
+              "start": 3.476,
+              "end": 3.874
+            },
+            {
+              "w": "is",
+              "start": 3.874,
+              "end": 4.072
+            },
+            {
+              "w": "the",
+              "start": 4.072,
+              "end": 4.321
+            },
+            {
+              "w": "Large",
+              "start": 4.321,
+              "end": 4.668
+            },
+            {
+              "w": "Magellanic",
+              "start": 4.668,
+              "end": 5.264
+            },
+            {
+              "w": "Cloud,",
+              "start": 5.264,
+              "end": 5.761
+            },
+            {
+              "w": "a",
+              "start": 5.761,
+              "end": 5.91
+            },
+            {
+              "w": "whole",
+              "start": 5.91,
+              "end": 6.257
+            },
+            {
+              "w": "other",
+              "start": 6.257,
+              "end": 6.605
+            },
+            {
+              "w": "galaxy.",
+              "start": 6.605,
+              "end": 7.151
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "close",
+      "audioFile": "voice/close.wav",
+      "duration": 5.39,
+      "sentences": [
+        {
+          "text": "With this release, Gaia made the first direct 3D map of another galaxy: this one.",
+          "start": 0.15,
+          "end": 5.11,
+          "words": [
+            {
+              "w": "With",
+              "start": 0.15,
+              "end": 0.439
+            },
+            {
+              "w": "this",
+              "start": 0.439,
+              "end": 0.728
+            },
+            {
+              "w": "release,",
+              "start": 0.728,
+              "end": 1.306
+            },
+            {
+              "w": "Gaia",
+              "start": 1.306,
+              "end": 1.595
+            },
+            {
+              "w": "made",
+              "start": 1.595,
+              "end": 1.884
+            },
+            {
+              "w": "the",
+              "start": 1.884,
+              "end": 2.124
+            },
+            {
+              "w": "first",
+              "start": 2.124,
+              "end": 2.462
+            },
+            {
+              "w": "direct",
+              "start": 2.462,
+              "end": 2.847
+            },
+            {
+              "w": "3D",
+              "start": 2.847,
+              "end": 3.039
+            },
+            {
+              "w": "map",
+              "start": 3.039,
+              "end": 3.28
+            },
+            {
+              "w": "of",
+              "start": 3.28,
+              "end": 3.473
+            },
+            {
+              "w": "another",
+              "start": 3.473,
+              "end": 3.906
+            },
+            {
+              "w": "galaxy:",
+              "start": 3.906,
+              "end": 4.436
+            },
+            {
+              "w": "this",
+              "start": 4.436,
+              "end": 4.725
+            },
+            {
+              "w": "one.",
+              "start": 4.725,
+              "end": 5.11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scale",
+      "audioFile": "voice/scale.wav",
+      "duration": 6.741,
+      "sentences": [
+        {
+          "text": "It's about a hundred and fifty thousand light-years away.",
+          "start": 0.15,
+          "end": 2.757,
+          "words": [
+            {
+              "w": "It's",
+              "start": 0.15,
+              "end": 0.38
+            },
+            {
+              "w": "about",
+              "start": 0.38,
+              "end": 0.648
+            },
+            {
+              "w": "a",
+              "start": 0.648,
+              "end": 0.763
+            },
+            {
+              "w": "hundred",
+              "start": 0.763,
+              "end": 1.108
+            },
+            {
+              "w": "and",
+              "start": 1.108,
+              "end": 1.3
+            },
+            {
+              "w": "fifty",
+              "start": 1.3,
+              "end": 1.568
+            },
+            {
+              "w": "thousand",
+              "start": 1.568,
+              "end": 1.952
+            },
+            {
+              "w": "light-years",
+              "start": 1.952,
+              "end": 2.412
+            },
+            {
+              "w": "away.",
+              "start": 2.412,
+              "end": 2.757
+            }
+          ]
+        },
+        {
+          "text": "So its light set off when humans were still living in the Stone Age.",
+          "start": 3.037,
+          "end": 6.461,
+          "words": [
+            {
+              "w": "So",
+              "start": 3.037,
+              "end": 3.198
+            },
+            {
+              "w": "its",
+              "start": 3.198,
+              "end": 3.399
+            },
+            {
+              "w": "light",
+              "start": 3.399,
+              "end": 3.681
+            },
+            {
+              "w": "set",
+              "start": 3.681,
+              "end": 3.883
+            },
+            {
+              "w": "off",
+              "start": 3.883,
+              "end": 4.084
+            },
+            {
+              "w": "when",
+              "start": 4.084,
+              "end": 4.326
+            },
+            {
+              "w": "humans",
+              "start": 4.326,
+              "end": 4.648
+            },
+            {
+              "w": "were",
+              "start": 4.648,
+              "end": 4.89
+            },
+            {
+              "w": "still",
+              "start": 4.89,
+              "end": 5.172
+            },
+            {
+              "w": "living",
+              "start": 5.172,
+              "end": 5.494
+            },
+            {
+              "w": "in",
+              "start": 5.494,
+              "end": 5.656
+            },
+            {
+              "w": "the",
+              "start": 5.656,
+              "end": 5.857
+            },
+            {
+              "w": "Stone",
+              "start": 5.857,
+              "end": 6.139
+            },
+            {
+              "w": "Age.",
+              "start": 6.139,
+              "end": 6.461
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.348,
+      "sentences": [
+        {
+          "text": "One picture, one detail.",
+          "start": 0.15,
+          "end": 1.616,
+          "words": [
+            {
+              "w": "One",
+              "start": 0.15,
+              "end": 0.372
+            },
+            {
+              "w": "picture,",
+              "start": 0.372,
+              "end": 0.905
+            },
+            {
+              "w": "one",
+              "start": 0.905,
+              "end": 1.127
+            },
+            {
+              "w": "detail.",
+              "start": 1.127,
+              "end": 1.616
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next one.",
+          "start": 1.896,
+          "end": 3.068,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.896,
+              "end": 2.189
+            },
+            {
+              "w": "for",
+              "start": 2.189,
+              "end": 2.372
+            },
+            {
+              "w": "the",
+              "start": 2.372,
+              "end": 2.555
+            },
+            {
+              "w": "next",
+              "start": 2.555,
+              "end": 2.775
+            },
+            {
+              "w": "one.",
+              "start": 2.775,
+              "end": 3.068
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

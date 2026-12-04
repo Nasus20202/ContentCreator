@@ -37,7 +37,7 @@
       "timeZone": "Australia/Sydney"
     }
   ],
-  "autoApprove": false,
+  "autoApprove": true,
   "publishing": {
     "defaultMode": "draft",
     "aiDisclosure": false,

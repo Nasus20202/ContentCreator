@@ -1,0 +1,148 @@
+{
+  "assets": [
+    {
+      "id": "img-sun",
+      "kind": "image",
+      "file": "assets/img-sun.jpg",
+      "sha256": "96ae2d0582944a62e850186333bfe2936b3ae63feab9b2e3fa2e1ef1379e82b9",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002035/GSFC_20171208_Archive_e002035~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002035",
+        "title": "Full disk view of the sun June 21, 2010",
+        "credit": "NASA / GSFC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:01.351Z"
+    },
+    {
+      "id": "img-helios1",
+      "kind": "image",
+      "file": "assets/img-helios1.jpg",
+      "sha256": "94d9182bce597c1876eeb789714ba02db529eed65ebb10812ff6a1da329cf201",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Titan_3E_Centaur_with_Helios_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Titan_3E_Centaur_with_Helios_1.jpg",
+        "title": "Titan 3E Centaur with Helios 1.jpg",
+        "credit": "unknown author / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:02.719Z"
+    },
+    {
+      "id": "img-solo",
+      "kind": "image",
+      "file": "assets/img-solo.jpg",
+      "sha256": "7ece2eb23d14d0194c511a7ff5a47c79e4722865142c8bbc3cc9a1f57e9d37d1",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/KSC-20200120-PH-JBS01_0089/KSC-20200120-PH-JBS01_0089~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/KSC-20200120-PH-JBS01_0089",
+        "title": "Solar Orbiter Encapsulation at Astrotech",
+        "credit": "NASA / KSC / Ben Smegelsky",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:05.153Z"
+    },
+    {
+      "id": "img-helios2",
+      "kind": "image",
+      "file": "assets/img-helios2.jpg",
+      "sha256": "ab288a01242b16a25ab7b29d029d8ac33fea7070748edeef46e2e7c31405f1cf",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Helios_B_launch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Helios_B_launch.jpg",
+        "title": "Helios B launch.jpg",
+        "credit": "San Diego Air & Space Museum / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:07.457Z"
+    },
+    {
+      "id": "img-juno",
+      "kind": "image",
+      "file": "assets/img-juno.jpg",
+      "sha256": "aa2f3013916ddde8a35bd7dc430ad8f585dc90b724972e7ed69d77e1bc0d066a",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA13921/PIA13921~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA13921",
+        "title": "Juno Spacecraft Passes the Test",
+        "credit": "NASA / JPL / JPL-Caltech / Lockheed Martin",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:11.408Z"
+    },
+    {
+      "id": "img-parker-launch",
+      "kind": "image",
+      "file": "assets/img-parker-launch.jpg",
+      "sha256": "25c919dd6d0e6399423e20a20087b8a03571a1046c5afbf37ebcbba2ed433120",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/NHQ201808120017/NHQ201808120017~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/NHQ201808120017",
+        "title": "Parker Solar Probe Launch",
+        "credit": "NASA / HQ / Bill Ingalls",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:14.034Z"
+    },
+    {
+      "id": "img-parker-shield",
+      "kind": "image",
+      "file": "assets/img-parker-shield.jpg",
+      "sha256": "ebd96482266a6b94854cf3b6f8710ab25a4ef843ca83439d098d2f7e4b394ae6",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/KSC-20180627-PH_GEB01_0043/KSC-20180627-PH_GEB01_0043~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/KSC-20180627-PH_GEB01_0043",
+        "title": "Parker Solar Probe Heat Shield Installation",
+        "credit": "NASA / KSC / Glenn Benson",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:20:17.027Z"
+    },
+    {
+      "id": "img-helios1-pad",
+      "kind": "image",
+      "file": "assets/img-helios1-pad.jpg",
+      "sha256": "94d9182bce597c1876eeb789714ba02db529eed65ebb10812ff6a1da329cf201",
+      "source": {
+        "provider": "web",
+        "url": "https://commons.wikimedia.org/wiki/File:Titan_3E_Centaur_with_Helios_1.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Titan_3E_Centaur_with_Helios_1.jpg",
+        "title": "Titan/Centaur-2 on Complex 41 before launching Helios-A (Helios 1), December 1974 (KSC-74P-0298)",
+        "credit": "NASA / KSC",
+        "license": "Public domain (NASA KSC photo KSC-74P-0298, per Wikimedia Commons)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:21:52.756Z"
+    },
+    {
+      "id": "img-helios-craft",
+      "kind": "image",
+      "file": "assets/img-helios-craft.jpg",
+      "sha256": "5ee24df97b63199e8a91375b650c6f75e42e3c4439963396e4df50325d01c705",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/mission/helios-2/",
+        "pageUrl": "https://science.nasa.gov/mission/helios-2/",
+        "title": "Helios spacecraft before launch (photo on NASA's Helios 1 and Helios 2 mission pages)",
+        "credit": "NASA",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-04T17:21:53.519Z"
+    }
+  ]
+}

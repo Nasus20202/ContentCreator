@@ -1,0 +1,660 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "4e3f9a23bb60e6a3",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 5.339,
+      "sentences": [
+        {
+          "text": "The five fastest spacecraft ever built.",
+          "start": 0.15,
+          "end": 2.381,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.382
+            },
+            {
+              "w": "five",
+              "start": 0.382,
+              "end": 0.661
+            },
+            {
+              "w": "fastest",
+              "start": 0.661,
+              "end": 1.08
+            },
+            {
+              "w": "spacecraft",
+              "start": 1.08,
+              "end": 1.637
+            },
+            {
+              "w": "ever",
+              "start": 1.637,
+              "end": 1.916
+            },
+            {
+              "w": "built.",
+              "start": 1.916,
+              "end": 2.381
+            }
+          ]
+        },
+        {
+          "text": "Ranked by top speed, relative to the Sun.",
+          "start": 2.661,
+          "end": 5.059,
+          "words": [
+            {
+              "w": "Ranked",
+              "start": 2.661,
+              "end": 3.016
+            },
+            {
+              "w": "by",
+              "start": 3.016,
+              "end": 3.194
+            },
+            {
+              "w": "top",
+              "start": 3.194,
+              "end": 3.416
+            },
+            {
+              "w": "speed,",
+              "start": 3.416,
+              "end": 3.86
+            },
+            {
+              "w": "relative",
+              "start": 3.86,
+              "end": 4.304
+            },
+            {
+              "w": "to",
+              "start": 4.304,
+              "end": 4.481
+            },
+            {
+              "w": "the",
+              "start": 4.481,
+              "end": 4.703
+            },
+            {
+              "w": "Sun.",
+              "start": 4.703,
+              "end": 5.059
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n5",
+      "audioFile": "voice/n5.wav",
+      "duration": 4.931,
+      "sentences": [
+        {
+          "text": "Number five: Helios 1, at 238,000 kilometres an hour.",
+          "start": 0.15,
+          "end": 4.651,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.68
+            },
+            {
+              "w": "five:",
+              "start": 0.68,
+              "end": 1.275
+            },
+            {
+              "w": "Helios",
+              "start": 1.275,
+              "end": 1.805
+            },
+            {
+              "w": "1,",
+              "start": 1.805,
+              "end": 2.202
+            },
+            {
+              "w": "at",
+              "start": 2.202,
+              "end": 2.467
+            },
+            {
+              "w": "238,000",
+              "start": 2.467,
+              "end": 2.996
+            },
+            {
+              "w": "kilometres",
+              "start": 2.996,
+              "end": 3.791
+            },
+            {
+              "w": "an",
+              "start": 3.791,
+              "end": 4.056
+            },
+            {
+              "w": "hour.",
+              "start": 4.056,
+              "end": 4.651
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n4",
+      "audioFile": "voice/n4.wav",
+      "duration": 4.459,
+      "sentences": [
+        {
+          "text": "Number four: Europe's Solar Orbiter, about 245,000.",
+          "start": 0.15,
+          "end": 4.179,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.654
+            },
+            {
+              "w": "four:",
+              "start": 0.654,
+              "end": 1.22
+            },
+            {
+              "w": "Europe's",
+              "start": 1.22,
+              "end": 1.85
+            },
+            {
+              "w": "Solar",
+              "start": 1.85,
+              "end": 2.29
+            },
+            {
+              "w": "Orbiter,",
+              "start": 2.29,
+              "end": 3.045
+            },
+            {
+              "w": "about",
+              "start": 3.045,
+              "end": 3.486
+            },
+            {
+              "w": "245,000.",
+              "start": 3.486,
+              "end": 4.179
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n3",
+      "audioFile": "voice/n3.wav",
+      "duration": 7.371,
+      "sentences": [
+        {
+          "text": "Number three: Helios 2, at 247,000.",
+          "start": 0.15,
+          "end": 3.605,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.738
+            },
+            {
+              "w": "three:",
+              "start": 0.738,
+              "end": 1.473
+            },
+            {
+              "w": "Helios",
+              "start": 1.473,
+              "end": 2.061
+            },
+            {
+              "w": "2,",
+              "start": 2.061,
+              "end": 2.502
+            },
+            {
+              "w": "at",
+              "start": 2.502,
+              "end": 2.796
+            },
+            {
+              "w": "247,000.",
+              "start": 2.796,
+              "end": 3.605
+            }
+          ]
+        },
+        {
+          "text": "Its 1976 record stood for 42 years.",
+          "start": 3.885,
+          "end": 7.091,
+          "words": [
+            {
+              "w": "Its",
+              "start": 3.885,
+              "end": 4.241
+            },
+            {
+              "w": "1976",
+              "start": 4.241,
+              "end": 4.669
+            },
+            {
+              "w": "record",
+              "start": 4.669,
+              "end": 5.239
+            },
+            {
+              "w": "stood",
+              "start": 5.239,
+              "end": 5.737
+            },
+            {
+              "w": "for",
+              "start": 5.737,
+              "end": 6.094
+            },
+            {
+              "w": "42",
+              "start": 6.094,
+              "end": 6.379
+            },
+            {
+              "w": "years.",
+              "start": 6.379,
+              "end": 7.091
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n2",
+      "audioFile": "voice/n2.wav",
+      "duration": 6.85,
+      "sentences": [
+        {
+          "text": "Number two: Juno, about 248,500, swinging past Jupiter in 2023.",
+          "start": 0.15,
+          "end": 6.57,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.784
+            },
+            {
+              "w": "two:",
+              "start": 0.784,
+              "end": 1.418
+            },
+            {
+              "w": "Juno,",
+              "start": 1.418,
+              "end": 2.131
+            },
+            {
+              "w": "about",
+              "start": 2.131,
+              "end": 2.686
+            },
+            {
+              "w": "248,500,",
+              "start": 2.686,
+              "end": 3.558
+            },
+            {
+              "w": "swinging",
+              "start": 3.558,
+              "end": 4.35
+            },
+            {
+              "w": "past",
+              "start": 4.35,
+              "end": 4.826
+            },
+            {
+              "w": "Jupiter",
+              "start": 4.826,
+              "end": 5.539
+            },
+            {
+              "w": "in",
+              "start": 5.539,
+              "end": 5.856
+            },
+            {
+              "w": "2023.",
+              "start": 5.856,
+              "end": 6.57
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n1",
+      "audioFile": "voice/n1.wav",
+      "duration": 9.356,
+      "sentences": [
+        {
+          "text": "And number one: Parker Solar Probe, at 692,000 kilometres an hour.",
+          "start": 0.15,
+          "end": 5.204,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.454
+            },
+            {
+              "w": "number",
+              "start": 0.454,
+              "end": 0.942
+            },
+            {
+              "w": "one:",
+              "start": 0.942,
+              "end": 1.429
+            },
+            {
+              "w": "Parker",
+              "start": 1.429,
+              "end": 1.916
+            },
+            {
+              "w": "Solar",
+              "start": 1.916,
+              "end": 2.342
+            },
+            {
+              "w": "Probe,",
+              "start": 2.342,
+              "end": 2.951
+            },
+            {
+              "w": "at",
+              "start": 2.951,
+              "end": 3.195
+            },
+            {
+              "w": "692,000",
+              "start": 3.195,
+              "end": 3.682
+            },
+            {
+              "w": "kilometres",
+              "start": 3.682,
+              "end": 4.413
+            },
+            {
+              "w": "an",
+              "start": 4.413,
+              "end": 4.656
+            },
+            {
+              "w": "hour.",
+              "start": 4.656,
+              "end": 5.204
+            }
+          ]
+        },
+        {
+          "text": "It dives to 6.1 million kilometres from the Sun's surface.",
+          "start": 5.484,
+          "end": 9.076,
+          "words": [
+            {
+              "w": "It",
+              "start": 5.484,
+              "end": 5.689
+            },
+            {
+              "w": "dives",
+              "start": 5.689,
+              "end": 6.049
+            },
+            {
+              "w": "to",
+              "start": 6.049,
+              "end": 6.254
+            },
+            {
+              "w": "6.1",
+              "start": 6.254,
+              "end": 6.459
+            },
+            {
+              "w": "million",
+              "start": 6.459,
+              "end": 6.921
+            },
+            {
+              "w": "kilometres",
+              "start": 6.921,
+              "end": 7.536
+            },
+            {
+              "w": "from",
+              "start": 7.536,
+              "end": 7.844
+            },
+            {
+              "w": "the",
+              "start": 7.844,
+              "end": 8.101
+            },
+            {
+              "w": "Sun's",
+              "start": 8.101,
+              "end": 8.46
+            },
+            {
+              "w": "surface.",
+              "start": 8.46,
+              "end": 9.076
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "gap",
+      "audioFile": "voice/gap.wav",
+      "duration": 6.775,
+      "sentences": [
+        {
+          "text": "Two to five are within about 10,000 kilometres an hour of each other.",
+          "start": 0.15,
+          "end": 4.284,
+          "words": [
+            {
+              "w": "Two",
+              "start": 0.15,
+              "end": 0.396
+            },
+            {
+              "w": "to",
+              "start": 0.396,
+              "end": 0.593
+            },
+            {
+              "w": "five",
+              "start": 0.593,
+              "end": 0.888
+            },
+            {
+              "w": "are",
+              "start": 0.888,
+              "end": 1.134
+            },
+            {
+              "w": "within",
+              "start": 1.134,
+              "end": 1.528
+            },
+            {
+              "w": "about",
+              "start": 1.528,
+              "end": 1.873
+            },
+            {
+              "w": "10,000",
+              "start": 1.873,
+              "end": 2.217
+            },
+            {
+              "w": "kilometres",
+              "start": 2.217,
+              "end": 2.808
+            },
+            {
+              "w": "an",
+              "start": 2.808,
+              "end": 3.005
+            },
+            {
+              "w": "hour",
+              "start": 3.005,
+              "end": 3.3
+            },
+            {
+              "w": "of",
+              "start": 3.3,
+              "end": 3.497
+            },
+            {
+              "w": "each",
+              "start": 3.497,
+              "end": 3.792
+            },
+            {
+              "w": "other.",
+              "start": 3.792,
+              "end": 4.284
+            }
+          ]
+        },
+        {
+          "text": "Parker is almost three times faster.",
+          "start": 4.564,
+          "end": 6.495,
+          "words": [
+            {
+              "w": "Parker",
+              "start": 4.564,
+              "end": 4.908
+            },
+            {
+              "w": "is",
+              "start": 4.908,
+              "end": 5.079
+            },
+            {
+              "w": "almost",
+              "start": 5.079,
+              "end": 5.422
+            },
+            {
+              "w": "three",
+              "start": 5.422,
+              "end": 5.722
+            },
+            {
+              "w": "times",
+              "start": 5.722,
+              "end": 6.023
+            },
+            {
+              "w": "faster.",
+              "start": 6.023,
+              "end": 6.495
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.027,
+      "sentences": [
+        {
+          "text": "That's the countdown.",
+          "start": 0.15,
+          "end": 1.183,
+          "words": [
+            {
+              "w": "That's",
+              "start": 0.15,
+              "end": 0.456
+            },
+            {
+              "w": "the",
+              "start": 0.456,
+              "end": 0.647
+            },
+            {
+              "w": "countdown.",
+              "start": 0.647,
+              "end": 1.183
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next five.",
+          "start": 1.463,
+          "end": 2.747,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.463,
+              "end": 1.774
+            },
+            {
+              "w": "for",
+              "start": 1.774,
+              "end": 1.968
+            },
+            {
+              "w": "the",
+              "start": 1.968,
+              "end": 2.163
+            },
+            {
+              "w": "next",
+              "start": 2.163,
+              "end": 2.396
+            },
+            {
+              "w": "five.",
+              "start": 2.396,
+              "end": 2.747
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

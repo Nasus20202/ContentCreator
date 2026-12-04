@@ -1,0 +1,376 @@
+{
+  "checkedAt": "2026-12-04T17:11:10.614Z",
+  "planHash": "45825d4c3ef739e7",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "Tonight, one spacecraft at Mercury is due to become two.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Mission Control One becomes two",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "stack",
+        "where": "narration[0]",
+        "text": "BepiColombo, from the European and Japanese space agencies, has flown as one stack for eight years.",
+        "number": 8,
+        "raw": "eight",
+        "matchedFact": "stacked"
+      },
+      {
+        "sceneId": "stack",
+        "where": "narration[1]",
+        "text": "On November twenty-first, it entered orbit around Mercury.",
+        "number": 21,
+        "raw": "twenty-first",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "stack",
+        "where": "chips[0]",
+        "text": "ONE STACK · 8 YEARS",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "stacked"
+      },
+      {
+        "sceneId": "stack",
+        "where": "chips[1]",
+        "text": "IN MERCURY ORBIT SINCE 21 NOV",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "how",
+        "where": "narration[2]",
+        "text": "All automatic, two hundred million kilometres from Earth.",
+        "number": 200000000,
+        "raw": "two hundred million",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "how",
+        "where": "chips[0]",
+        "text": "GO / NO-GO CALL · 21:17 CET",
+        "number": 21,
+        "raw": "21:17",
+        "matchedFact": "go-decision"
+      },
+      {
+        "sceneId": "how",
+        "where": "chips[0]",
+        "text": "GO / NO-GO CALL · 21:17 CET",
+        "number": 17,
+        "raw": "21:17",
+        "matchedFact": "go-decision"
+      },
+      {
+        "sceneId": "how",
+        "where": "chips[1]",
+        "text": "200 MILLION KM FROM EARTH",
+        "number": 200,
+        "raw": "200",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "first",
+        "where": "narration[0]",
+        "text": "If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at once.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "first",
+        "where": "factCard",
+        "text": "2 orbiters around Mercury at the same time: a first",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "next",
+        "where": "narration[1]",
+        "text": "Europe's space agency plans to confirm their status after ten a.m. on December tenth.",
+        "number": 10,
+        "raw": "ten",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "next",
+        "where": "narration[1]",
+        "text": "Europe's space agency plans to confirm their status after ten a.m. on December tenth.",
+        "number": 10,
+        "raw": "tenth",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "next",
+        "where": "narration[2]",
+        "text": "Science is set to begin in April 2027.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[0]",
+        "text": "STATUS UPDATE · 10 DEC, 10:00 CET",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[0]",
+        "text": "STATUS UPDATE · 10 DEC, 10:00 CET",
+        "number": 10,
+        "raw": "10:00",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[0]",
+        "text": "STATUS UPDATE · 10 DEC, 10:00 CET",
+        "number": 0,
+        "raw": "10:00",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[1]",
+        "text": "SCIENCE FROM APRIL 2027",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Tonight, BepiColombo is due to split into two orbiters at Mercury 🛰️",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "eight",
+        "matchedFact": "photo-north"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21:17",
+        "matchedFact": "go-decision"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 17,
+        "raw": "21:17",
+        "matchedFact": "go-decision"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 200,
+        "raw": "200",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 10,
+        "raw": "10:00",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 0,
+        "raw": "10:00",
+        "matchedFact": "confirm"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "separation"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3.0",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "photo-north"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2025,
+        "raw": "2025",
+        "matchedFact": "photo-north"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "photo-closest"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2024,
+        "raw": "2024",
+        "matchedFact": "photo-closest"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3.0",
+        "matchedFact": "orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+        "number": 2017,
+        "raw": "2017",
+        "matchedFact": "photo-stack"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-04T17:11:36.310Z",
+    "verdict": "pass",
+    "notes": "Re-review after a visuals-only change (hook/next/how image zoom and focus moved so the bright boom stays out of the caption band). Narration, chips, card, post copy and facts are identical to the previously reviewed plan; all checks from the earlier review still hold. PUBLISH-TIME ASSUMPTION unchanged: published Wed 9 Dec 2026 17:00 UTC (18:00 CET), before the 21:17 CET go/no-go call and the planned autonomous separation ~2.5 h later; outcome unknown, so wording stays scheduled/conditional ('is due to', 'If it works', 'Success isn't confirmed yet'); redo if the slot slips past 10 Dec 10:00 CET or ESA announces a no-go/delay."
+  }
+}

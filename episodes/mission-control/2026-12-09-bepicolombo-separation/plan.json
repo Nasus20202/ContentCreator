@@ -1,0 +1,230 @@
+{
+  "episodeId": "mission-control-2026-12-09-bepicolombo-separation",
+  "series": "mission-control",
+  "title": "Mission Control · BepiColombo orbiters separate at Mercury",
+  "badge": "Mission Control · BepiColombo",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Tonight, one spacecraft at Mercury is due to become two."
+      ],
+      "factIds": [
+        "separation",
+        "japan-date",
+        "photo-north"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "mercury-north",
+        "zoom": [
+          1.2,
+          1.28
+        ],
+        "focus": [
+          0.62,
+          1.0
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "Mission Control",
+        "title": "One becomes two",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "stack",
+      "narration": [
+        "BepiColombo, from the European and Japanese space agencies, has flown as one stack for eight years.",
+        "On November twenty-first, it entered orbit around Mercury."
+      ],
+      "factIds": [
+        "stacked",
+        "orbit",
+        "photo-stack"
+      ],
+      "chips": [
+        {
+          "text": "ONE STACK · 8 YEARS",
+          "from": 0.3,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "IN MERCURY ORBIT SINCE 21 NOV",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "stack",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "how",
+      "narration": [
+        "Late tonight, Central European Time, the links between Europe's orbiter and Japan's Mio are due to disconnect.",
+        "A blade cuts the wires holding them together, and a spring pushes them apart.",
+        "All automatic, two hundred million kilometres from Earth."
+      ],
+      "factIds": [
+        "separation",
+        "mechanism",
+        "go-decision",
+        "distance",
+        "photo-closest"
+      ],
+      "chips": [
+        {
+          "text": "GO / NO-GO CALL · 21:17 CET",
+          "from": 0.3,
+          "to": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "200 MILLION KM FROM EARTH",
+          "from": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "mercury-close",
+        "zoom": [
+          1.0,
+          1.12
+        ],
+        "focus": [
+          0.25,
+          0.3
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "first",
+      "narration": [
+        "If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at once.",
+        "Mio will spin to stay stable, a first at Mercury."
+      ],
+      "factIds": [
+        "separation",
+        "mio-first"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "2 orbiters",
+        "label": "around Mercury at the same time: a first",
+        "sourceLine": "ESA · JAXA"
+      }
+    },
+    {
+      "id": "next",
+      "narration": [
+        "Success isn't confirmed yet.",
+        "Europe's space agency plans to confirm their status after ten a.m. on December tenth.",
+        "Science is set to begin in April 2027."
+      ],
+      "factIds": [
+        "confirm",
+        "next",
+        "photo-north"
+      ],
+      "chips": [
+        {
+          "text": "STATUS UPDATE · 10 DEC, 10:00 CET",
+          "from": 0.3,
+          "to": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "SCIENCE FROM APRIL 2027",
+          "from": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "mercury-north",
+        "zoom": [
+          1.3,
+          1.4
+        ],
+        "focus": [
+          0.7,
+          1.0
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Good luck, BepiColombo.",
+        "Follow for the result."
+      ],
+      "factIds": [
+        "confirm"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Mission Control",
+        "cta": "FOLLOW\nFOR THE\nRESULT",
+        "footnote": "Source: ESA · JAXA · BepiColombo"
+      }
+    }
+  ],
+  "post": {
+    "title": "Tonight, BepiColombo is due to split into two orbiters at Mercury 🛰️",
+    "description": "On the night of 9 December 2026 (European time; 10 December in Japan), the ESA/JAXA BepiColombo mission is due to separate its two science orbiters, ESA's Mercury Planetary Orbiter and JAXA's Mio, in orbit around Mercury. They have flown as one stacked spacecraft for eight years and entered Mercury orbit on 21 November 2026. Mission control at ESOC in Darmstadt announces the go/no-go decision at 21:17 CET; if go, the spacecraft separate autonomously about two and a half hours later: the power and data links disconnect, a blade cuts the wires holding them together and a spring pushes them apart, 200 million km from Earth. If it works, BepiColombo becomes the first mission to orbit Mercury with two spacecraft at the same time, and Mio the first spin-stabilised spacecraft to orbit Mercury. Success is not confirmed until telemetry and health checks are complete; ESA plans to confirm the status after 10:00 CET on 10 December. Science operations are set to begin in April 2027.\n\nSources:\nESA, BepiColombo orbiters to separate on 9–10 December: https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december\nESA, BepiColombo safely in Mercury orbit despite unexpected challenge: https://www.esa.int/articles/about-us/directorates/operations/bepicolombo-safely-in-mercury-orbit-despite-unexpected-challenge\n\nImages: ESA/BepiColombo/MTM, CC BY-SA 3.0 IGO (Mercury photos from BepiColombo's monitoring cameras, 8 January 2025 and 4 September 2024 flybys); ESA–C. Carreau, CC BY-SA 3.0 IGO (BepiColombo stack in ESA's test centre, 2017). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#esa",
+      "#jaxa",
+      "#spaceexploration",
+      "#science",
+      "#bepicolombo",
+      "#mercury"
+    ]
+  }
+}

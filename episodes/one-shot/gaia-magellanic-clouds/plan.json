@@ -1,0 +1,185 @@
+{
+  "episodeId": "one-shot-gaia-magellanic-clouds",
+  "series": "one-shot",
+  "title": "One Shot · Gaia's sky and the Large Magellanic Cloud",
+  "badge": "One Shot · Gaia's whole sky",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "This map of our sky was built from more than two billion stars.",
+        "And there's another galaxy hiding in it."
+      ],
+      "factIds": [
+        "sky-map",
+        "lmc"
+      ],
+      "chips": [],
+      "title": {
+        "kicker": "One Shot",
+        "title": "Spot the other galaxy",
+        "from": 0.1,
+        "to": 2.8
+      },
+      "template": "image",
+      "params": {
+        "assetId": "gaia-south",
+        "zoom": [
+          1,
+          1.06
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "how",
+      "narration": [
+        "Here's the whole sky. ESA's Gaia spacecraft gathered this data from 2014 to 2020.",
+        "It's not a photo: the colours come from Gaia's measurements of red and blue light."
+      ],
+      "factIds": [
+        "sky-map",
+        "dr4",
+        "not-photo"
+      ],
+      "chips": [
+        {
+          "text": "ESA GAIA · DATA RELEASE 4 · DEC 2026",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "gaia-sky",
+        "zoom": [
+          1,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "find",
+      "narration": [
+        "Now look below the bright band of the Milky Way.",
+        "That glowing smudge is the Large Magellanic Cloud, a whole other galaxy."
+      ],
+      "factIds": [
+        "milky-way-band",
+        "sky-map",
+        "lmc"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "gaia-south",
+        "zoom": [
+          1,
+          1.8
+        ],
+        "focus": [
+          0.498,
+          0.546
+        ],
+        "fit": "cover",
+        "marker": {
+          "label": "Another galaxy",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "close",
+      "narration": [
+        "With this release, Gaia made the first direct 3D map of another galaxy: this one."
+      ],
+      "factIds": [
+        "lmc",
+        "dr4"
+      ],
+      "chips": [
+        {
+          "text": "FIRST DIRECT 3D MAP OF ANOTHER GALAXY",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "gaia-lmc",
+        "zoom": [
+          1.05,
+          1.25
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "scale",
+      "narration": [
+        "It's about a hundred and fifty thousand light-years away.",
+        "So its light set off when humans were still living in the Stone Age."
+      ],
+      "factIds": [
+        "lmc",
+        "lmc-light"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "150,000",
+        "label": "light-years to the Large Magellanic Cloud",
+        "sourceLine": "ESA / Gaia DPAC"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "One picture, one detail.",
+        "Follow for the next one."
+      ],
+      "factIds": [],
+      "template": "outro",
+      "params": {
+        "kicker": "One Shot",
+        "cta": "FOLLOW\nFOR ONE PHOTO\nA WEEK",
+        "footnote": "Images: ESA/Gaia/DPAC (Gaia data visualisations)"
+      }
+    }
+  ],
+  "post": {
+    "title": "There's another galaxy hiding in this map of the whole sky 🌌",
+    "description": "This is the whole sky as mapped by ESA's Gaia spacecraft, built from the light of more than two billion stars and released on 2 December 2026 in Gaia Data Release 4. The bright band is our own Milky Way seen edge-on. Below it sits the Large Magellanic Cloud: a separate galaxy, about 150,000 light-years away. Gaia DR4 gives the first direct 3D map of another galaxy, this one, from the distances to its stars. That light set out around 150,000 years ago, when humans were living in the Palaeolithic (Old Stone Age). The map is not a photograph: it is a visualisation of Gaia's data, with colours from its red and blue light measurements.\n\nSources:\nESA, The Milky Way in full colour from Gaia's Data Release 4: https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4\nESA Cosmos, Gaia DR4: Milky Way: https://www.cosmos.esa.int/web/gaia/dr4-milky-way\nESA Cosmos, Gaia DR4: Neighbouring galaxies: https://www.cosmos.esa.int/web/gaia/dr4-neighbouring-galaxies\nESA, Gaia unveils two-billion-star map of our galaxy and beyond: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\n\nImages: ESA/Gaia/DPAC, CC BY-SA 3.0 IGO (https://creativecommons.org/licenses/by-sa/3.0/igo/); cropped and resized. Sky map acknowledgements: Sandro Moreira, Andre Moitinho (University of Lisbon / LIP), Gaia Archive Visualisation Service (GAVS). LMC view: G. Jevardat, GaiaStars renderer. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#esa",
+      "#gaia",
+      "#milkyway",
+      "#galaxies"
+    ]
+  }
+}

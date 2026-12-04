@@ -1,0 +1,368 @@
+{
+  "checkedAt": "2026-12-04T17:21:51.731Z",
+  "planHash": "ffd957bbe0eed325",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "In central Europe, this winter's earliest sunset was Saturday, at 3:58 p.m.",
+        "number": 3,
+        "raw": "3:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "In central Europe, this winter's earliest sunset was Saturday, at 3:58 p.m.",
+        "number": 58,
+        "raw": "3:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "But the shortest day is Monday the twenty-first.",
+        "number": 21,
+        "raw": "twenty-first",
+        "matchedFact": "shortest-day"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "EARLIEST SUNSET · SAT 12 DEC · 15:58",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "EARLIEST SUNSET · SAT 12 DEC · 15:58",
+        "number": 15,
+        "raw": "15:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "EARLIEST SUNSET · SAT 12 DEC · 15:58",
+        "number": 58,
+        "raw": "15:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[1]",
+        "text": "SHORTEST DAY · MON 21 DEC",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "shortest-day"
+      },
+      {
+        "sceneId": "mornings",
+        "where": "narration[0]",
+        "text": "And the latest sunrise is after it, on New Year's Eve, at 7:58 a.m.",
+        "number": 7,
+        "raw": "7:58",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "mornings",
+        "where": "narration[0]",
+        "text": "And the latest sunrise is after it, on New Year's Eve, at 7:58 a.m.",
+        "number": 58,
+        "raw": "7:58",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "mornings",
+        "where": "chips[0]",
+        "text": "LATEST SUNRISE · THU 31 DEC · 07:58",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "mornings",
+        "where": "chips[0]",
+        "text": "LATEST SUNRISE · THU 31 DEC · 07:58",
+        "number": 7,
+        "raw": "07:58",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "mornings",
+        "where": "chips[0]",
+        "text": "LATEST SUNRISE · THU 31 DEC · 07:58",
+        "number": 58,
+        "raw": "07:58",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "why",
+        "where": "narration[0]",
+        "text": "By the Sun, a day is not always twenty-four hours.",
+        "number": 24,
+        "raw": "twenty four",
+        "matchedFact": "eot-mechanism"
+      },
+      {
+        "sceneId": "drift",
+        "where": "narration[0]",
+        "text": "In December each solar day runs long: the Sun is due south at 11:49 on the first, but 12:03 on the thirty-first.",
+        "number": 11,
+        "raw": "11:49",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "drift",
+        "where": "narration[0]",
+        "text": "In December each solar day runs long: the Sun is due south at 11:49 on the first, but 12:03 on the thirty-first.",
+        "number": 49,
+        "raw": "11:49",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "drift",
+        "where": "narration[0]",
+        "text": "In December each solar day runs long: the Sun is due south at 11:49 on the first, but 12:03 on the thirty-first.",
+        "number": 12,
+        "raw": "12:03",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "drift",
+        "where": "narration[0]",
+        "text": "In December each solar day runs long: the Sun is due south at 11:49 on the first, but 12:03 on the thirty-first.",
+        "number": 31,
+        "raw": "thirty-first",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "drift",
+        "where": "factCard",
+        "text": "+14 min solar noon, 1 Dec → 31 Dec",
+        "number": 14,
+        "raw": "+14",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "drift",
+        "where": "factCard",
+        "text": "+14 min solar noon, 1 Dec → 31 Dec",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "drift",
+        "where": "factCard",
+        "text": "+14 min solar noon, 1 Dec → 31 Dec",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "balance",
+        "where": "narration[0]",
+        "text": "Until the twelfth, the shrinking afternoon wins, and sunsets get earlier.",
+        "number": 12,
+        "raw": "twelfth",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "balance",
+        "where": "heading",
+        "text": "12 → 13 Dec, in seconds",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "balance",
+        "where": "heading",
+        "text": "12 → 13 Dec, in seconds",
+        "number": 13,
+        "raw": "13",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "balance",
+        "where": "bars[0]",
+        "text": "−26 s afternoon gets shorter",
+        "number": 26,
+        "raw": "26",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "balance",
+        "where": "bars[1]",
+        "text": "+28 s noon moves later",
+        "number": 28,
+        "raw": "+28",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "balance",
+        "where": "note",
+        "text": "Sunset: 2 s later. Drawn to scale.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 15,
+        "raw": "15:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 58,
+        "raw": "15:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "shortest-day"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 7,
+        "raw": "07:58",
+        "matchedFact": "shortest-day"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 58,
+        "raw": "07:58",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 24,
+        "raw": "24",
+        "matchedFact": "eot-mechanism"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11:49",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 49,
+        "raw": "11:49",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 12,
+        "raw": "12:03",
+        "matchedFact": "solar-noon-drift"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "12:03",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "latest-sunrise"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "earliest-sunset"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 13,
+        "raw": "13",
+        "matchedFact": "dusk-sky-12-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 26,
+        "raw": "26",
+        "matchedFact": "balance-12-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In central Europe this winter's earliest sunset was on Sat 12 Dec at 15:58 CET, but the shortest day is Mon 21 Dec, and the latest sunrise is on Thu 31 Dec at 07:58. The reason is the equation of time: in December a solar day is longer than 24 hours, so solar noon drifts later, from 11:49 on 1 Dec to 12:03 on 31 Dec. From 12 to 13 Dec the afternoon shrinks by 26 seconds but noon moves 28 seconds later, so sunsets already get later before the solstice.\n\nTimes computed for central Europe (50°N, 15°E, CET) with astronomy-engine. Photo: analemma by Giuseppe Donatiello (CC0, Wikimedia Commons). Equation of time: timeanddate.com. Narration uses a synthetic voice.",
+        "number": 28,
+        "raw": "28",
+        "matchedFact": "solar-noon-drift"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-04T17:22:07.762Z",
+    "verdict": "pass",
+    "notes": "Verified every sentence, chip, card, bar and the post against facts. Weekdays: Sat 12 Dec, Mon 21 Dec, Thu 31 Dec 2026 correct; times in CET (UTC+1) for 50N 15E: earliest sunset 15:58:01 (3:58 p.m.), latest sunrise 07:58:30 (7:58 a.m.; 1 Jan is 1 s earlier, effectively a tie, so 'on New Year's Eve' is honest to the second), solar noon 11:49 (1 Dec) -> 12:03 (31 Dec) = +14 min. 'Was Saturday' is past tense, correct for the Mon 14 Dec 17:00 UTC slot only. Turnaround: 12->13 Dec afternoon -26 s vs noon +28 s => sunset +2 s (bars + note match). 'More than a week before the shortest day': sunsets later from 13 Dec, 8 days before 21 Dec. Mechanism wording ('solar day runs long in December', tilt + elliptical orbit make the Sun run fast or slow) matches timeanddate equation-of-time article; analemma description matches NASA APOD 2002-07-09. Avoided 'the Sun runs slow in December' because early December the Sun is still ahead of mean time; the correct claim is the day length > 24 h. Location stated in hook and outro. Hook sky drawn for 16:40 CET 12 Dec (Sun 6.5 deg below horizon, crescent Moon low SSW) = the dusk after that earliest sunset; sunrise scene drawn for 07:30 CET 31 Dec, looking SE toward sunrise azimuth 126 deg."
+  }
+}

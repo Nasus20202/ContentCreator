@@ -1,0 +1,253 @@
+{
+  "facts": [
+    {
+      "id": "gps-orbit",
+      "statement": "GPS satellites fly in medium Earth orbit at an altitude of approximately 20,200 km; each circles the Earth twice a day.",
+      "values": [
+        20200,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://archive.gps.gov/systems/gps/space",
+        "title": "GPS.gov: Space Segment",
+        "publisher": "U.S. GPS.gov (National Coordination Office for Space-Based PNT)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "earth-data",
+      "statement": "Earth's GM is 398,600 km3/s2 (0.39860 x 10^6) and its volumetric mean radius is 6,371 km.",
+      "values": [
+        398600,
+        6371
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "title": "Earth Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "light-speed",
+      "statement": "The speed of light in vacuum is exactly 299,792,458 m/s.",
+      "values": [
+        299792458
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://physics.nist.gov/cgi-bin/cuu/Value?c",
+        "title": "CODATA Value: speed of light in vacuum",
+        "publisher": "NIST",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "nist-height",
+      "statement": "Time passes faster at higher elevations (weaker gravity); NIST measured it with two aluminium-ion atomic clocks for a height difference of 33 centimetres (about a foot), and also showed moving clocks run slower.",
+      "values": [
+        33
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
+        "title": "NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale",
+        "publisher": "NIST",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "ashby-offset",
+      "statement": "A GPS satellite clock in orbit beats too fast by a net 4.4647e-10 (fractional), mainly from gravitational blueshift; to compensate, its 10.23 MHz clock is set lower in frequency on the ground before it is placed in orbit. Without relativistic corrections the system would not work.",
+      "values": [
+        4.4647,
+        10.23
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://link.springer.com/article/10.12942/lrr-2003-1",
+        "title": "Relativity in the Global Positioning System (Ashby, Living Rev. Relativ. 6, 1, 2003)",
+        "publisher": "Living Reviews in Relativity (Springer)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "gps-speed",
+      "statement": "A GPS satellite on a circular orbit 20,200 km up (radius 26,571 km) moves at about 3.87 km/s, about 13,900 km/h, roughly fourteen thousand km/h.",
+      "values": [
+        3.87,
+        13900,
+        14000,
+        13943
+      ],
+      "source": {
+        "type": "computed",
+        "method": "v = sqrt(GM / r), r = 6371 km + 20200 km",
+        "inputs": {
+          "GM_km3_s2": 398600.4418,
+          "r_km": 26571,
+          "v_km_s": 3.873,
+          "v_kmh": 13943
+        }
+      }
+    },
+    {
+      "id": "gravity-gain",
+      "statement": "Weaker gravity at GPS altitude makes a satellite clock gain about 45.8 microseconds per day relative to a clock on the ground (about 46).",
+      "values": [
+        45.8,
+        46,
+        45.79
+      ],
+      "source": {
+        "type": "computed",
+        "method": "(GM/(a c^2) + Phi0/c^2) * 86400 s; geoid potential Phi0/c^2 = -6.96927e-10 (Ashby 2003), a = 26,571 km; spherical Earth, circular orbit",
+        "inputs": {
+          "GM_m3_s2": 398600441800000,
+          "a_m": 26571000,
+          "c_m_s": 299792458,
+          "Phi0_over_c2": -6.96927e-10,
+          "gain_us_per_day": 45.79
+        }
+      }
+    },
+    {
+      "id": "speed-loss",
+      "statement": "The satellite's orbital speed makes its clock lose about 7.2 microseconds per day (about 7).",
+      "values": [
+        7.2,
+        7,
+        7.21
+      ],
+      "source": {
+        "type": "computed",
+        "method": "v^2/(2 c^2) * 86400 s with v^2 = GM/a (circular orbit)",
+        "inputs": {
+          "GM_m3_s2": 398600441800000,
+          "a_m": 26571000,
+          "c_m_s": 299792458,
+          "loss_us_per_day": 7.21
+        }
+      }
+    },
+    {
+      "id": "net-gain",
+      "statement": "Net, an uncorrected GPS satellite clock runs about 38.6 microseconds per day fast (45.8 gained minus 7.2 lost), matching Ashby's net offset of 4.4647e-10.",
+      "values": [
+        38.6,
+        38.58,
+        45.8,
+        7.2
+      ],
+      "source": {
+        "type": "computed",
+        "method": "45.79 - 7.21 us/day; check: 4.4647e-10 * 86400 s = 38.58 us",
+        "inputs": {
+          "gain_us": 45.79,
+          "loss_us": 7.21,
+          "net_us": 38.58,
+          "ashby_fraction": 4.4647e-10
+        }
+      }
+    },
+    {
+      "id": "range-drift",
+      "statement": "Light travels about 11.6 km in 38.6 microseconds, so uncorrected satellite clocks would add about 11 km of ranging error every day (roughly eleven kilometres).",
+      "values": [
+        11.6,
+        11,
+        38.6
+      ],
+      "source": {
+        "type": "computed",
+        "method": "c * 38.58e-6 s",
+        "inputs": {
+          "c_m_s": 299792458,
+          "dt_s": 0.00003858,
+          "distance_km": 11.57
+        }
+      }
+    },
+    {
+      "id": "photo-everest",
+      "statement": "NASA photo iss069e003192 (13 April 2023), taken from the International Space Station, shows the Himalayas with Mount Everest at the centre.",
+      "values": [
+        2023,
+        13
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/iss069e003192",
+        "title": "The Himalayas and Mount Everest in Nepal",
+        "publisher": "NASA / JSC",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "photo-gps-iii",
+      "statement": "Photo: GPS III SV-01 in Lockheed Martin's GPS III processing facility after core mate; the satellite is now part of the on-orbit GPS constellation.",
+      "values": [
+        3,
+        1
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://commons.wikimedia.org/wiki/File:GPS_III.jpg",
+        "title": "GPS III.jpg (Lockheed Martin for the U.S. Space Force, public domain)",
+        "publisher": "Wikimedia Commons",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "photo-navstar",
+      "statement": "NASA photo 9304431 (29 March 1993): a Delta II on Complex 17A at Cape Canaveral, ready to launch the 19th NAVSTAR GPS satellite.",
+      "values": [
+        1993,
+        19,
+        17
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/9304431",
+        "title": "Launch Vehicles (Delta II / NAVSTAR GPS)",
+        "publisher": "NASA / MSFC",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "ashby-ref",
+      "statement": "Reference: Neil Ashby, 'Relativity in the Global Positioning System', Living Reviews in Relativity volume 6, article 1, published 28 January 2003.",
+      "values": [
+        2003,
+        6,
+        1,
+        28
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://link.springer.com/article/10.12942/lrr-2003-1",
+        "title": "Relativity in the Global Positioning System",
+        "publisher": "Living Reviews in Relativity (Springer)",
+        "accessed": "2026-12-04"
+      }
+    },
+    {
+      "id": "nist-ref",
+      "statement": "NIST announced the aluminium-clock relativity measurements on 23 September 2010 (Chou et al., Science, 24 September 2010).",
+      "values": [
+        2010,
+        23,
+        24
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal-scale",
+        "title": "NIST Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale",
+        "publisher": "NIST",
+        "accessed": "2026-12-04"
+      }
+    }
+  ]
+}
