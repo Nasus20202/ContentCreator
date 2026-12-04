@@ -234,8 +234,8 @@ importers:
         specifier: ^0.187.0
         version: 0.187.0
       tonal:
-        specifier: 6.19.0
-        version: 6.19.0
+        specifier: 6.19.1
+        version: 6.19.1
       tone:
         specifier: 15.1.22
         version: 15.1.22
@@ -1573,8 +1573,8 @@ packages:
   '@tonaljs/voicing-dictionary@5.1.17':
     resolution: {integrity: sha512-fCE+6sfC8kzFVwo7OXy5d4g1He7DosWzXA4AUxZ8APzsMjF3Hnnz7JbDu1oJEounBtW59xVvwQXmiXQT+JZryQ==}
 
-  '@tonaljs/voicing@5.4.4':
-    resolution: {integrity: sha512-/z5TdfDzQX+Kwl1JzdIgz2VyEizaB2VLbBMd+QtWJtUHoQLnZCnxlku1GBXARzQCrsH8V7RszA8bsMqoOaimsQ==}
+  '@tonaljs/voicing@5.4.5':
+    resolution: {integrity: sha512-I24Flajt3Bi/9BcVVxrU80+f+CsnDfGJ4aebs3aBd6giryxhFFuUe+SDUe1ZwDWB3Kq0MV3XMeuVvFdcidjx1g==}
 
   '@tweenjs/tween.js@23.1.3':
     resolution: {integrity: sha512-vJmvvwFxYuGnF2axRtPYocag6Clbb5YS7kLL+SO/TeVFzHqDIWrNKYtcsPMibjDx9O+bu+psAy9NKfWklassUA==}
@@ -2930,8 +2930,8 @@ packages:
     resolution: {integrity: sha512-/OaKK0xYrs3DmxRYqL/yDc+FxFUVYhDlXMhRmv3z915w2HF1tnN1omB354j8VUGO/hbRzyD6Y3sA7v7GS/ceog==}
     engines: {node: '>=4'}
 
-  tonal@6.19.0:
-    resolution: {integrity: sha512-rSheLaWMZtU9E6B4ZSkZ8I/KBrMXO+HJo4b5QbFQFJBJWv0qoLVsLZKD9DCrU9nS4St4nxqt67Z0RU6cXNNzLQ==}
+  tonal@6.19.1:
+    resolution: {integrity: sha512-7m0uXVoXMVpb+LiKZABHixte/h4+n3G499c9FPxeCGGI2rzQrX6raL1tnPKbpQ/4QivGTSViLk2u67ynUMqzNw==}
 
   tone@15.1.22:
     resolution: {integrity: sha512-TCScAGD4sLsama5DjvTUXlLDXSqPealhL64nsdV1hhr6frPWve0DeSo63AKnSJwgfg55fhvxj0iPPRwPN5o0ag==}
@@ -4445,7 +4445,7 @@ snapshots:
       '@tonaljs/note': 4.14.1
       '@tonaljs/voice-leading': 5.2.5
 
-  '@tonaljs/voicing@5.4.4':
+  '@tonaljs/voicing@5.4.5':
     dependencies:
       '@tonaljs/chord': 6.8.1
       '@tonaljs/interval': 5.2.1
@@ -5819,7 +5819,7 @@ snapshots:
 
   to-fast-properties@2.0.0: {}
 
-  tonal@6.19.0:
+  tonal@6.19.1:
     dependencies:
       '@tonaljs/abc-notation': 4.9.8
       '@tonaljs/array': 4.8.10
@@ -5845,7 +5845,7 @@ snapshots:
       '@tonaljs/time': 1.0.1
       '@tonaljs/time-signature': 4.10.4
       '@tonaljs/voice-leading': 5.2.5
-      '@tonaljs/voicing': 5.4.4
+      '@tonaljs/voicing': 5.4.5
       '@tonaljs/voicing-dictionary': 5.1.17
 
   tone@15.1.22:
