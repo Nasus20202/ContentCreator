@@ -156,6 +156,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-th
 | tiktok | deleted | 6af610c72ef1f0c84e5cd371 |  |
 | instagram | deleted | 6af8ced5e86a5789a6d0f624 |  |
 
+### 2026-12-04T16:37:30.866Z · buffer · schedule for 2026-12-11T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-04T16:59:17.386Z · buffer · schedule for 2026-12-11T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-14-eu-central-aa3ca3bd.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b12f168485b034801b0a3e5 |  |
+| tiktok | submitted | 6b12f1682676ba864e8a14c0 |  |
+| instagram | submitted | 6b12f1694fcf717f6d20d4c7 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -295,3 +313,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-th
 | 2026-11-14 21:12:53 | claude | published | stage.advance | 47c29b3 |
 | 2026-11-15 00:33:41 | claude | publish | publish.unschedule | 7613fe4 |
 | 2026-11-15 08:41:27 | claude | published | episode.rename | 0d80a88 |
+| 2026-12-04 16:37:30 | claude | publish | publish.dry-run | a12fde3 |
+| 2026-12-04 16:59:21 | claude | publish | publish.submit | a12fde3 |
+| 2026-12-04 16:59:21 | claude | published | stage.advance | a12fde3 |

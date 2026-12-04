@@ -10,16 +10,15 @@ _Nothing waiting on approval._
 
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
-- Full from 27 Nov to 6 Dec on all three platforms, 17:00 UTC (state in the episode records). Planet Ages (27 Nov),
-  Voyager light-day, Light travel and Proxima travel are the original approved renders (old long credit, cover taken at
-  1.0 s).
-- [ ] **Schedule Geminids radiant on Mon 7 Dec** once a slot frees up (after the 27 Nov post, 17:00 UTC).
-- [ ] **Approved, waiting for the 10-day window:** Sky This Week Dec 14 (Fri 11 Dec), Sky Tonight Geminids (Sun 13 Dec
-      15:00 UTC), Sky This Week Dec 21 (Fri 18 Dec), Sky This Week Jan 4 (Fri 1 Jan), Mars opposition (Mon 15 Feb).
-      Their videos are in the assets repo (cloned at `../ContentCreator-assets`), except Mars opposition, which needs a
-      re-render and new approval. Publish older renders with `--cover-at 1`.
-- [ ] **Produce videos for 8 Dec onward** (weekday rotation in the series files). There is no Sky This Week for
-      7–13 Dec (thin week, Light travel runs on 4 Dec instead).
+- Scheduled on all three platforms (17:00 UTC unless noted): 4–6 Dec, Geminids radiant (Mon 7 Dec), Sky This Week
+  Dec 14 (Fri 11 Dec), Sky Tonight Geminids (Sun 13 Dec, 15:00 UTC). The last three are the original renders, published
+  with `--cover-at 1` (2026-12-04).
+- [ ] **Gaps 8, 9, 10, 12 and 14 Dec:** episodes in production (2026-12-04): Cosmic Top 5 fastest spacecraft (Tue 8),
+      Mission Control BepiColombo separation (Wed 9), Weird Physics GPS/gravity clocks (Thu 10), One Shot Hera/Dimorphos
+      (Sat 12), Sky School (Mon 14). Owner approval → schedule.
+- [ ] **Approved, waiting for the 10-day window:** Sky This Week Dec 21 (Fri 18 Dec), Sky This Week Jan 4 (Fri 1 Jan),
+      Mars opposition (Mon 15 Feb, needs a re-render and new approval). Publish older renders with `--cover-at 1`.
+- [ ] **Produce videos for 15 Dec onward** (weekday rotation in the series files).
 - [ ] **Record metrics** for the posts that have gone out (`cc metrics add`).
 
 ## Instagram
