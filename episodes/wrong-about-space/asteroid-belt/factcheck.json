@@ -1,0 +1,224 @@
+{
+  "checkedAt": "2026-12-07T19:48:32.780Z",
+  "planHash": "34a20e4e1232f8db",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "why",
+        "where": "narration[1]",
+        "text": "The belt holds over a million asteroids bigger than a kilometre.",
+        "number": 1000000,
+        "raw": "a million",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "why",
+        "where": "chips[0]",
+        "text": "OVER 1 MILLION BIGGER THAN 1 KM",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "why",
+        "where": "chips[0]",
+        "text": "OVER 1 MILLION BIGGER THAN 1 KM",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "space",
+        "where": "narration[1]",
+        "text": "On average, the gap between them is over three times the distance from Earth to the Moon.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "spacing"
+      },
+      {
+        "sceneId": "space",
+        "where": "bars[0]",
+        "text": "384,400 km Earth to the Moon",
+        "number": 384400,
+        "raw": "384400",
+        "matchedFact": "moon-distance"
+      },
+      {
+        "sceneId": "space",
+        "where": "bars[1]",
+        "text": "over 3× Asteroid to asteroid",
+        "number": 3,
+        "raw": "3×",
+        "matchedFact": "spacing"
+      },
+      {
+        "sceneId": "space",
+        "where": "note",
+        "text": "Average, per NASA/JPL: over three times",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "spacing"
+      },
+      {
+        "sceneId": "odds",
+        "where": "narration[0]",
+        "text": "A spacecraft's chance of hitting one by accident is less than one in a billion.",
+        "number": 1,
+        "raw": "one",
+        "matchedFact": "odds"
+      },
+      {
+        "sceneId": "odds",
+        "where": "narration[0]",
+        "text": "A spacecraft's chance of hitting one by accident is less than one in a billion.",
+        "number": 1000000000,
+        "raw": "a billion",
+        "matchedFact": "odds"
+      },
+      {
+        "sceneId": "odds",
+        "where": "factCard",
+        "text": "<1 in 1B chance of a spacecraft hitting an asteroid by accident",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "odds"
+      },
+      {
+        "sceneId": "pioneer",
+        "where": "narration[0]",
+        "text": "Pioneer 10 was first to find out.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "pioneer",
+        "where": "narration[1]",
+        "text": "It crossed the belt in 1972 and 1973 and came out unharmed.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "pioneer",
+        "where": "narration[1]",
+        "text": "It crossed the belt in 1972 and 1973 and came out unharmed.",
+        "number": 1973,
+        "raw": "1973",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "pioneer",
+        "where": "chips[0]",
+        "text": "PIONEER 10 · 1972–1973",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "pioneer",
+        "where": "chips[0]",
+        "text": "PIONEER 10 · 1972–1973",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "pioneer",
+        "where": "chips[0]",
+        "text": "PIONEER 10 · 1972–1973",
+        "number": 1973,
+        "raw": "1973",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1.1,
+        "raw": "1.1",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1.9,
+        "raw": "1.9",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "spacing"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "one",
+        "matchedFact": "count"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1000000000,
+        "raw": "a billion",
+        "matchedFact": "odds"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 1973,
+        "raw": "1973",
+        "matchedFact": "pioneer"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "pioneer"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:48:33.585Z",
+    "verdict": "pass",
+    "notes": "Re-review after visual fixes (image crops, crater card replaced by a captioned photo, shorter title card); narration unchanged and still matches the cited sources."
+  }
+}

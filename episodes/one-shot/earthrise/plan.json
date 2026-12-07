@@ -1,0 +1,225 @@
+{
+  "episodeId": "one-shot-earthrise",
+  "series": "one-shot",
+  "title": "One Shot · Earthrise",
+  "badge": "One Shot · Earthrise",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "This photo almost didn't happen."
+      ],
+      "factIds": [
+        "unseen",
+        "photo"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "earthrise-tall",
+        "zoom": [
+          1,
+          1.08
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "One Shot",
+        "title": "Earthrise",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "who",
+      "narration": [
+        "Christmas Eve, 1968.",
+        "Apollo 8 carries the first humans ever to orbit the Moon."
+      ],
+      "factIds": [
+        "photo"
+      ],
+      "chips": [
+        {
+          "text": "APOLLO 8 · 24 DECEMBER 1968",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "earthrise-tall",
+        "zoom": [
+          1.1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "unseen",
+      "narration": [
+        "Earth had already risen like this on their three earlier orbits.",
+        "Nobody saw it."
+      ],
+      "factIds": [
+        "unseen"
+      ],
+      "chips": [
+        {
+          "text": "3 EARTHRISES, UNSEEN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "earthrise-tall",
+        "zoom": [
+          1.12,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "turn",
+      "narration": [
+        "On the fourth, the commander happened to be turning the spacecraft, and there it was.",
+        "Bill Anders called for colour film, fast, and got the shot."
+      ],
+      "factIds": [
+        "unseen",
+        "colour",
+        "photo"
+      ],
+      "chips": [
+        {
+          "text": "4TH ORBIT",
+          "from": 0.2,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "PHOTO: BILL ANDERS",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "earthrise-tall",
+        "zoom": [
+          1,
+          1.5
+        ],
+        "focus": [
+          0.5,
+          0.35
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "small",
+      "narration": [
+        "That small blue shape holds everyone else who was alive."
+      ],
+      "factIds": [
+        "photo"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "earthrise-close",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "crater",
+      "narration": [
+        "In 2018, a lunar crater was named Anders' Earthrise."
+      ],
+      "factIds": [
+        "crater"
+      ],
+      "chips": [
+        {
+          "text": "2018: CRATER ANDERS' EARTHRISE",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "earthrise-tall",
+        "zoom": [
+          1.15,
+          1.08
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for one real space photo a week."
+      ],
+      "factIds": [
+        "photo"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "One Shot",
+        "cta": "FOLLOW\nFOR MORE\nREAL PHOTOS",
+        "footnote": "Photo: Apollo 8 · NASA"
+      }
+    }
+  ],
+  "post": {
+    "title": "Earthrise: the photo that almost didn't happen 🌍🌘",
+    "description": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#nasa",
+      "#astrophotography",
+      "#apollo"
+    ]
+  }
+}

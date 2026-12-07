@@ -1,0 +1,20 @@
+{
+  "id": "one-shot-earthrise",
+  "series": "one-shot",
+  "createdAt": "2026-12-07T19:35:37.347Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "81d009ba940a39a4",
+    "factcheckedPlan": "81d009ba940a39a4",
+    "narration": "d2a529c0a4ab6246",
+    "video": "fbf01db90b8236230c2701158b3ef82875d1903945d1ce1894495ef52385d3fc"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:51:47.641Z",
+      "videoSha256": "fbf01db90b8236230c2701158b3ef82875d1903945d1ce1894495ef52385d3fc"
+    }
+  ]
+}

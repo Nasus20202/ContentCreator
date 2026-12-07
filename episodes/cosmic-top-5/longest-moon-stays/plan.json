@@ -1,0 +1,250 @@
+{
+  "episodeId": "cosmic-top-5-longest-moon-stays",
+  "series": "cosmic-top-5",
+  "title": "Cosmic Top 5 · Longest Moon stays",
+  "badge": "Cosmic Top 5 · Moon stays",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.08
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "The five longest stays on the Moon.",
+        "Apollo 11 didn't make the list."
+      ],
+      "factIds": [
+        "ranking",
+        "a11"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "a16",
+        "zoom": [
+          1,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Cosmic Top 5",
+        "title": "Moon stays",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "n5",
+      "narration": [
+        "Number five: Apollo 12, with 31 hours on the surface."
+      ],
+      "factIds": [
+        "a12",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#5 · APOLLO 12 · 31 H 31 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "a12",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n4",
+      "narration": [
+        "Number four: Apollo 14, with 33 hours."
+      ],
+      "factIds": [
+        "a14",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#4 · APOLLO 14 · 33 H 30 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "a14",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n3",
+      "narration": [
+        "Number three: Apollo 15, at 67 hours.",
+        "It was the first to bring a car: the lunar rover."
+      ],
+      "factIds": [
+        "a15",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#3 · APOLLO 15 · 66 H 55 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "a15",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n2",
+      "narration": [
+        "Number two: Apollo 16, at 71 hours."
+      ],
+      "factIds": [
+        "a16",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#2 · APOLLO 16 · 71 H 2 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "a16",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n1",
+      "narration": [
+        "And number one: Apollo 17, almost 75 hours.",
+        "It left on December 14th, 1972, and was the last Apollo landing."
+      ],
+      "factIds": [
+        "a17",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#1 · APOLLO 17 · 74 H 59 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "a17",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "eleven",
+      "narration": [
+        "Apollo 11, the first landing, stayed just 21 hours."
+      ],
+      "factIds": [
+        "a11",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "APOLLO 11 · 21 H 36 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "a11",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for the next five."
+      ],
+      "factIds": [
+        "ranking"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Cosmic Top 5",
+        "cta": "FOLLOW\nFOR THE\nNEXT FIVE",
+        "footnote": "Times from NASA, Apollo by the Numbers (SP-4029)"
+      }
+    }
+  ],
+  "post": {
+    "title": "The 5 longest stays on the Moon (Apollo 11 isn't one) 🌕",
+    "description": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#top5",
+      "#apollo",
+      "#moon"
+    ]
+  }
+}

@@ -1,0 +1,632 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "fb189ce1b43cca23",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 3.038,
+      "sentences": [
+        {
+          "text": "The asteroid belt is not a crowded minefield.",
+          "start": 0.15,
+          "end": 2.758,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.383
+            },
+            {
+              "w": "asteroid",
+              "start": 0.383,
+              "end": 0.849
+            },
+            {
+              "w": "belt",
+              "start": 0.849,
+              "end": 1.128
+            },
+            {
+              "w": "is",
+              "start": 1.128,
+              "end": 1.314
+            },
+            {
+              "w": "not",
+              "start": 1.314,
+              "end": 1.547
+            },
+            {
+              "w": "a",
+              "start": 1.547,
+              "end": 1.687
+            },
+            {
+              "w": "crowded",
+              "start": 1.687,
+              "end": 2.106
+            },
+            {
+              "w": "minefield.",
+              "start": 2.106,
+              "end": 2.758
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 5.538,
+      "sentences": [
+        {
+          "text": "It's easy to picture one.",
+          "start": 0.15,
+          "end": 1.499,
+          "words": [
+            {
+              "w": "It's",
+              "start": 0.15,
+              "end": 0.395
+            },
+            {
+              "w": "easy",
+              "start": 0.395,
+              "end": 0.64
+            },
+            {
+              "w": "to",
+              "start": 0.64,
+              "end": 0.804
+            },
+            {
+              "w": "picture",
+              "start": 0.804,
+              "end": 1.172
+            },
+            {
+              "w": "one.",
+              "start": 1.172,
+              "end": 1.499
+            }
+          ]
+        },
+        {
+          "text": "The belt holds over a million asteroids bigger than a kilometre.",
+          "start": 1.779,
+          "end": 5.258,
+          "words": [
+            {
+              "w": "The",
+              "start": 1.779,
+              "end": 2.002
+            },
+            {
+              "w": "belt",
+              "start": 2.002,
+              "end": 2.269
+            },
+            {
+              "w": "holds",
+              "start": 2.269,
+              "end": 2.582
+            },
+            {
+              "w": "over",
+              "start": 2.582,
+              "end": 2.849
+            },
+            {
+              "w": "a",
+              "start": 2.849,
+              "end": 2.983
+            },
+            {
+              "w": "million",
+              "start": 2.983,
+              "end": 3.385
+            },
+            {
+              "w": "asteroids",
+              "start": 3.385,
+              "end": 3.875
+            },
+            {
+              "w": "bigger",
+              "start": 3.875,
+              "end": 4.232
+            },
+            {
+              "w": "than",
+              "start": 4.232,
+              "end": 4.5
+            },
+            {
+              "w": "a",
+              "start": 4.5,
+              "end": 4.634
+            },
+            {
+              "w": "kilometre.",
+              "start": 4.634,
+              "end": 5.258
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "space",
+      "audioFile": "voice/space.wav",
+      "duration": 7.476,
+      "sentences": [
+        {
+          "text": "But the space they're spread through is enormous.",
+          "start": 0.15,
+          "end": 2.337,
+          "words": [
+            {
+              "w": "But",
+              "start": 0.15,
+              "end": 0.332
+            },
+            {
+              "w": "the",
+              "start": 0.332,
+              "end": 0.515
+            },
+            {
+              "w": "space",
+              "start": 0.515,
+              "end": 0.77
+            },
+            {
+              "w": "they're",
+              "start": 0.77,
+              "end": 1.098
+            },
+            {
+              "w": "spread",
+              "start": 1.098,
+              "end": 1.39
+            },
+            {
+              "w": "through",
+              "start": 1.39,
+              "end": 1.718
+            },
+            {
+              "w": "is",
+              "start": 1.718,
+              "end": 1.863
+            },
+            {
+              "w": "enormous.",
+              "start": 1.863,
+              "end": 2.337
+            }
+          ]
+        },
+        {
+          "text": "On average, the gap between them is over three times the distance from Earth to the Moon.",
+          "start": 2.617,
+          "end": 7.196,
+          "words": [
+            {
+              "w": "On",
+              "start": 2.617,
+              "end": 2.782
+            },
+            {
+              "w": "average,",
+              "start": 2.782,
+              "end": 3.277
+            },
+            {
+              "w": "the",
+              "start": 3.277,
+              "end": 3.484
+            },
+            {
+              "w": "gap",
+              "start": 3.484,
+              "end": 3.69
+            },
+            {
+              "w": "between",
+              "start": 3.69,
+              "end": 4.061
+            },
+            {
+              "w": "them",
+              "start": 4.061,
+              "end": 4.309
+            },
+            {
+              "w": "is",
+              "start": 4.309,
+              "end": 4.474
+            },
+            {
+              "w": "over",
+              "start": 4.474,
+              "end": 4.721
+            },
+            {
+              "w": "three",
+              "start": 4.721,
+              "end": 5.01
+            },
+            {
+              "w": "times",
+              "start": 5.01,
+              "end": 5.299
+            },
+            {
+              "w": "the",
+              "start": 5.299,
+              "end": 5.505
+            },
+            {
+              "w": "distance",
+              "start": 5.505,
+              "end": 5.918
+            },
+            {
+              "w": "from",
+              "start": 5.918,
+              "end": 6.165
+            },
+            {
+              "w": "Earth",
+              "start": 6.165,
+              "end": 6.454
+            },
+            {
+              "w": "to",
+              "start": 6.454,
+              "end": 6.619
+            },
+            {
+              "w": "the",
+              "start": 6.619,
+              "end": 6.825
+            },
+            {
+              "w": "Moon.",
+              "start": 6.825,
+              "end": 7.196
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "see",
+      "audioFile": "voice/see.wav",
+      "duration": 2.713,
+      "sentences": [
+        {
+          "text": "Stand on one, and you'd likely see no other.",
+          "start": 0.15,
+          "end": 2.433,
+          "words": [
+            {
+              "w": "Stand",
+              "start": 0.15,
+              "end": 0.426
+            },
+            {
+              "w": "on",
+              "start": 0.426,
+              "end": 0.583
+            },
+            {
+              "w": "one,",
+              "start": 0.583,
+              "end": 0.898
+            },
+            {
+              "w": "and",
+              "start": 0.898,
+              "end": 1.095
+            },
+            {
+              "w": "you'd",
+              "start": 1.095,
+              "end": 1.37
+            },
+            {
+              "w": "likely",
+              "start": 1.37,
+              "end": 1.685
+            },
+            {
+              "w": "see",
+              "start": 1.685,
+              "end": 1.882
+            },
+            {
+              "w": "no",
+              "start": 1.882,
+              "end": 2.04
+            },
+            {
+              "w": "other.",
+              "start": 2.04,
+              "end": 2.433
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "odds",
+      "audioFile": "voice/odds.wav",
+      "duration": 4.621,
+      "sentences": [
+        {
+          "text": "A spacecraft's chance of hitting one by accident is less than one in a billion.",
+          "start": 0.15,
+          "end": 4.341,
+          "words": [
+            {
+              "w": "A",
+              "start": 0.15,
+              "end": 0.28
+            },
+            {
+              "w": "spacecraft's",
+              "start": 0.28,
+              "end": 0.884
+            },
+            {
+              "w": "chance",
+              "start": 0.884,
+              "end": 1.23
+            },
+            {
+              "w": "of",
+              "start": 1.23,
+              "end": 1.403
+            },
+            {
+              "w": "hitting",
+              "start": 1.403,
+              "end": 1.792
+            },
+            {
+              "w": "one",
+              "start": 1.792,
+              "end": 2.008
+            },
+            {
+              "w": "by",
+              "start": 2.008,
+              "end": 2.181
+            },
+            {
+              "w": "accident",
+              "start": 2.181,
+              "end": 2.613
+            },
+            {
+              "w": "is",
+              "start": 2.613,
+              "end": 2.786
+            },
+            {
+              "w": "less",
+              "start": 2.786,
+              "end": 3.045
+            },
+            {
+              "w": "than",
+              "start": 3.045,
+              "end": 3.304
+            },
+            {
+              "w": "one",
+              "start": 3.304,
+              "end": 3.52
+            },
+            {
+              "w": "in",
+              "start": 3.52,
+              "end": 3.693
+            },
+            {
+              "w": "a",
+              "start": 3.693,
+              "end": 3.822
+            },
+            {
+              "w": "billion.",
+              "start": 3.822,
+              "end": 4.341
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "pioneer",
+      "audioFile": "voice/pioneer.wav",
+      "duration": 7.421,
+      "sentences": [
+        {
+          "text": "Pioneer 10 was first to find out.",
+          "start": 0.15,
+          "end": 2.129,
+          "words": [
+            {
+              "w": "Pioneer",
+              "start": 0.15,
+              "end": 0.564
+            },
+            {
+              "w": "10",
+              "start": 0.564,
+              "end": 0.748
+            },
+            {
+              "w": "was",
+              "start": 0.748,
+              "end": 0.978
+            },
+            {
+              "w": "first",
+              "start": 0.978,
+              "end": 1.3
+            },
+            {
+              "w": "to",
+              "start": 1.3,
+              "end": 1.484
+            },
+            {
+              "w": "find",
+              "start": 1.484,
+              "end": 1.761
+            },
+            {
+              "w": "out.",
+              "start": 1.761,
+              "end": 2.129
+            }
+          ]
+        },
+        {
+          "text": "It crossed the belt in 1972 and 1973 and came out unharmed.",
+          "start": 2.409,
+          "end": 7.141,
+          "words": [
+            {
+              "w": "It",
+              "start": 2.409,
+              "end": 2.664
+            },
+            {
+              "w": "crossed",
+              "start": 2.664,
+              "end": 3.24
+            },
+            {
+              "w": "the",
+              "start": 3.24,
+              "end": 3.56
+            },
+            {
+              "w": "belt",
+              "start": 3.56,
+              "end": 3.944
+            },
+            {
+              "w": "in",
+              "start": 3.944,
+              "end": 4.199
+            },
+            {
+              "w": "1972",
+              "start": 4.199,
+              "end": 4.583
+            },
+            {
+              "w": "and",
+              "start": 4.583,
+              "end": 4.903
+            },
+            {
+              "w": "1973",
+              "start": 4.903,
+              "end": 5.287
+            },
+            {
+              "w": "and",
+              "start": 5.287,
+              "end": 5.606
+            },
+            {
+              "w": "came",
+              "start": 5.606,
+              "end": 5.99
+            },
+            {
+              "w": "out",
+              "start": 5.99,
+              "end": 6.31
+            },
+            {
+              "w": "unharmed.",
+              "start": 6.31,
+              "end": 7.141
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 2.695,
+      "sentences": [
+        {
+          "text": "Follow for more things we get wrong about space.",
+          "start": 0.15,
+          "end": 2.415,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.452
+            },
+            {
+              "w": "for",
+              "start": 0.452,
+              "end": 0.641
+            },
+            {
+              "w": "more",
+              "start": 0.641,
+              "end": 0.867
+            },
+            {
+              "w": "things",
+              "start": 0.867,
+              "end": 1.169
+            },
+            {
+              "w": "we",
+              "start": 1.169,
+              "end": 1.32
+            },
+            {
+              "w": "get",
+              "start": 1.32,
+              "end": 1.509
+            },
+            {
+              "w": "wrong",
+              "start": 1.509,
+              "end": 1.773
+            },
+            {
+              "w": "about",
+              "start": 1.773,
+              "end": 2.038
+            },
+            {
+              "w": "space.",
+              "start": 2.038,
+              "end": 2.415
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

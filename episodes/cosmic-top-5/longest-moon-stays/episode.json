@@ -1,0 +1,20 @@
+{
+  "id": "cosmic-top-5-longest-moon-stays",
+  "series": "cosmic-top-5",
+  "createdAt": "2026-12-07T19:35:39.672Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "62ea289d0014b25d",
+    "factcheckedPlan": "62ea289d0014b25d",
+    "narration": "9f339d03958d0314",
+    "video": "79888e764874b88ce63113d8226fbdba886e0ce4f2d0f53294fb97f5e9a03fb6"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:51:52.645Z",
+      "videoSha256": "79888e764874b88ce63113d8226fbdba886e0ce4f2d0f53294fb97f5e9a03fb6"
+    }
+  ]
+}

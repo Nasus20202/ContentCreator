@@ -1,0 +1,27 @@
+{
+  "id": "sky-school-solstice-shadow-eu-central",
+  "series": "sky-school",
+  "createdAt": "2026-12-07T19:35:38.901Z",
+  "stage": "approved",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "hashes": {
+    "plan": "97a1d0d3abe2b6e0",
+    "factcheckedPlan": "97a1d0d3abe2b6e0",
+    "narration": "0ce3e1e9c89590a0",
+    "video": "20b66cf3539b46ee498f08843accb5cdd5da14744e98ce9a20945ac2a40f689e"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:51:50.956Z",
+      "videoSha256": "20b66cf3539b46ee498f08843accb5cdd5da14744e98ce9a20945ac2a40f689e"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "facts": [
+    {
+      "id": "a11",
+      "statement": "Apollo 11's lunar module was on the surface for 21 hours 36 minutes.",
+      "values": [
+        11,
+        21,
+        36,
+        1969
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+        "title": "Apollo by the Numbers (NASA SP-4029)",
+        "publisher": "NASA History Division",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "a12",
+      "statement": "Apollo 12's lunar module was on the surface for 31 hours 31 minutes.",
+      "values": [
+        12,
+        31
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+        "title": "Apollo by the Numbers (NASA SP-4029)",
+        "publisher": "NASA History Division",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "a14",
+      "statement": "Apollo 14's lunar module was on the surface for 33 hours 30 minutes.",
+      "values": [
+        14,
+        33,
+        30
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+        "title": "Apollo by the Numbers (NASA SP-4029)",
+        "publisher": "NASA History Division",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "a15",
+      "statement": "Apollo 15's lunar module was on the surface for 66 hours 55 minutes; it was the first mission to use the lunar rover.",
+      "values": [
+        15,
+        66,
+        67,
+        55
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+        "title": "Apollo by the Numbers (NASA SP-4029)",
+        "publisher": "NASA History Division",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "a16",
+      "statement": "Apollo 16's lunar module was on the surface for 71 hours 2 minutes.",
+      "values": [
+        16,
+        71,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+        "title": "Apollo by the Numbers (NASA SP-4029)",
+        "publisher": "NASA History Division",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "a17",
+      "statement": "Apollo 17's lunar module was on the surface for 74 hours 59 minutes, landing on 11 December 1972 and lifting off on 14 December; it was the last Apollo landing.",
+      "values": [
+        17,
+        74,
+        75,
+        59,
+        11,
+        14,
+        1972
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+        "title": "Apollo by the Numbers (NASA SP-4029)",
+        "publisher": "NASA History Division",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "ranking",
+      "statement": "Six Apollo missions landed (11, 12, 14, 15, 16, 17). Ranked by time on the surface the top five are 17, 16, 15, 14, 12; Apollo 11 comes sixth, last.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": {
+        "type": "computed",
+        "method": "sort surface stay times",
+        "inputs": {
+          "hours": {
+            "11": 21.6,
+            "12": 31.5,
+            "14": 33.5,
+            "15": 66.9,
+            "16": 71,
+            "17": 75
+          }
+        }
+      }
+    }
+  ]
+}

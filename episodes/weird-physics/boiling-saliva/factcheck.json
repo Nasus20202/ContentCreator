@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-12-07T19:38:06.251Z",
+  "planHash": "0157122fe8d8fa3e",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "Nineteen kilometres up, the spit on your tongue boils.",
+        "number": 19,
+        "raw": "nineteen",
+        "matchedFact": "line"
+      },
+      {
+        "sceneId": "why",
+        "where": "narration[0]",
+        "text": "At sea level, water boils at 100 degrees.",
+        "number": 100,
+        "raw": "100",
+        "matchedFact": "body-temp"
+      },
+      {
+        "sceneId": "why",
+        "where": "factCard",
+        "text": "100 °C where water boils at sea level pressure",
+        "number": 100,
+        "raw": "100",
+        "matchedFact": "body-temp"
+      },
+      {
+        "sceneId": "line",
+        "where": "narration[0]",
+        "text": "At about 19 kilometres, the pressure is so low that water boils at body temperature.",
+        "number": 19,
+        "raw": "19",
+        "matchedFact": "line"
+      },
+      {
+        "sceneId": "line",
+        "where": "bars[0]",
+        "text": "100 °C Sea level",
+        "number": 100,
+        "raw": "100",
+        "matchedFact": "body-temp"
+      },
+      {
+        "sceneId": "line",
+        "where": "bars[1]",
+        "text": "37 °C About 19 km up",
+        "number": 37,
+        "raw": "37",
+        "matchedFact": "body-temp"
+      },
+      {
+        "sceneId": "line",
+        "where": "bars[1]",
+        "text": "37 °C About 19 km up",
+        "number": 19,
+        "raw": "19",
+        "matchedFact": "line"
+      },
+      {
+        "sceneId": "test",
+        "where": "narration[0]",
+        "text": "In 1965, a NASA test subject in a leaking spacesuit stayed conscious about 14 seconds.",
+        "number": 1965,
+        "raw": "1965",
+        "matchedFact": "test"
+      },
+      {
+        "sceneId": "test",
+        "where": "narration[0]",
+        "text": "In 1965, a NASA test subject in a leaking spacesuit stayed conscious about 14 seconds.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "test"
+      },
+      {
+        "sceneId": "test",
+        "where": "chips[1]",
+        "text": "1965: HE WAS REPRESSURISED IN TIME",
+        "number": 1965,
+        "raw": "1965",
+        "matchedFact": "test"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "19 km up, your saliva boils at body temperature 🌡️",
+        "number": 19,
+        "raw": "19",
+        "matchedFact": "line"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.",
+        "number": 100,
+        "raw": "100",
+        "matchedFact": "body-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.",
+        "number": 19,
+        "raw": "19",
+        "matchedFact": "line"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.",
+        "number": 37,
+        "raw": "37",
+        "matchedFact": "body-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.",
+        "number": 1965,
+        "raw": "1965",
+        "matchedFact": "test"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "test"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:38:07.029Z",
+    "verdict": "pass",
+    "notes": "Checked NASA Dressing for Altitude (Armstrong line ~63,000 ft/19 km, saliva and tears, blood does not boil) and the NASA lesson text on the 1965 test (about 14 s, tongue boiling, regained consciousness on repressurisation)."
+  }
+}

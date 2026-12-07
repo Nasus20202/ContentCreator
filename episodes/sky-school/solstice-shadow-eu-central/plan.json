@@ -1,0 +1,249 @@
+{
+  "episodeId": "sky-school-solstice-shadow-eu-central",
+  "series": "sky-school",
+  "title": "Sky School · Your longest shadow",
+  "badge": "Sky School · Solstice",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "At noon today, your shadow was the longest of the year."
+      ],
+      "factIds": [
+        "shadow",
+        "noon-dec",
+        "solstice"
+      ],
+      "chips": [],
+      "template": "skyView",
+      "params": {
+        "time": "2026-12-21T15:15:00Z",
+        "bodies": [],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "azAlt": [
+                232,
+                14
+              ]
+            },
+            "fov": 100
+          },
+          {
+            "at": 6,
+            "target": {
+              "azAlt": [
+                228,
+                12
+              ]
+            },
+            "fov": 88
+          }
+        ],
+        "twilight": 1,
+        "constellationLines": 0.04
+      },
+      "title": {
+        "kicker": "Sky School",
+        "title": "Longest shadow",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "low",
+      "narration": [
+        "In central Europe, the midday Sun climbed only about 17 degrees.",
+        "In June, it reaches about 63."
+      ],
+      "factIds": [
+        "noon-dec",
+        "noon-jun"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Height of the noon Sun at 50°N",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "21 June",
+            "value": 63,
+            "display": "63°"
+          },
+          {
+            "label": "21 December",
+            "value": 17,
+            "display": "17°"
+          }
+        ],
+        "note": "Computed for 50°N, 15°E"
+      }
+    },
+    {
+      "id": "shadow",
+      "narration": [
+        "So a person 1.7 metres tall threw a shadow about 5.7 metres long.",
+        "In June, it's under a metre."
+      ],
+      "factIds": [
+        "shadow"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Noon shadow of a 1.7 m person",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "21 December",
+            "value": 570,
+            "display": "5.7 m"
+          },
+          {
+            "label": "21 June",
+            "value": 85,
+            "display": "0.85 m"
+          }
+        ],
+        "note": "Flat ground, computed for 50°N"
+      }
+    },
+    {
+      "id": "seven",
+      "narration": [
+        "That's about seven times longer."
+      ],
+      "factIds": [
+        "shadow"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "7×",
+        "label": "longer noon shadow in December than in June",
+        "sourceLine": "computed for 50°N"
+      }
+    },
+    {
+      "id": "day",
+      "narration": [
+        "The day is short too: 8 hours and 4 minutes of Sun, against 16 hours 22 in June."
+      ],
+      "factIds": [
+        "day-dec",
+        "day-jun"
+      ],
+      "chips": [
+        {
+          "text": "SUN UP 8 H 4 MIN · JUNE 16 H 22 MIN",
+          "from": 0.2
+        }
+      ],
+      "template": "skyView",
+      "params": {
+        "time": "2026-12-21T15:45:00Z",
+        "bodies": [],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "azAlt": [
+                236,
+                16
+              ]
+            },
+            "fov": 90
+          },
+          {
+            "at": 6,
+            "target": {
+              "azAlt": [
+                240,
+                18
+              ]
+            },
+            "fov": 80
+          }
+        ],
+        "twilight": 1,
+        "constellationLines": 0.04
+      }
+    },
+    {
+      "id": "moment",
+      "narration": [
+        "The exact solstice is tonight at 9:50, central European time.",
+        "From then, the noon Sun starts climbing again."
+      ],
+      "factIds": [
+        "solstice",
+        "solstice-pm",
+        "noon-dec"
+      ],
+      "chips": [
+        {
+          "text": "SOLSTICE · 21 DEC · 21:50 CET",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "earth",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more of the sky, worked out."
+      ],
+      "factIds": [
+        "solstice",
+        "photo-earth"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Sky School",
+        "cta": "FOLLOW\nFOR MORE\nSKY SCHOOL",
+        "footnote": "Computed for 50°N, 15°E · astronomy-engine · Earth photo: Apollo 17, NASA"
+      }
+    }
+  ],
+  "post": {
+    "title": "Today's noon shadow was the longest of the year ☀️",
+    "description": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#astronomy",
+      "#space",
+      "#science",
+      "#nightsky",
+      "#solstice",
+      "#wintersolstice"
+    ]
+  },
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  }
+}

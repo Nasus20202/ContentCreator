@@ -1,0 +1,20 @@
+{
+  "id": "wrong-about-space-asteroid-belt",
+  "series": "wrong-about-space",
+  "createdAt": "2026-12-07T19:35:38.137Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "34a20e4e1232f8db",
+    "factcheckedPlan": "34a20e4e1232f8db",
+    "narration": "fb189ce1b43cca23",
+    "video": "8b0d6659fd9d98fe7c6ff939c24ba04d07082126ac0e07a6001db6a9b291b5da"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:51:49.323Z",
+      "videoSha256": "8b0d6659fd9d98fe7c6ff939c24ba04d07082126ac0e07a6001db6a9b291b5da"
+    }
+  ]
+}

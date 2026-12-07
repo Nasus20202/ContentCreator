@@ -1,0 +1,607 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "0ce3e1e9c89590a0",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 3.33,
+      "sentences": [
+        {
+          "text": "At noon today, your shadow was the longest of the year.",
+          "start": 0.15,
+          "end": 3.05,
+          "words": [
+            {
+              "w": "At",
+              "start": 0.15,
+              "end": 0.313
+            },
+            {
+              "w": "noon",
+              "start": 0.313,
+              "end": 0.558
+            },
+            {
+              "w": "today,",
+              "start": 0.558,
+              "end": 0.967
+            },
+            {
+              "w": "your",
+              "start": 0.967,
+              "end": 1.212
+            },
+            {
+              "w": "shadow",
+              "start": 1.212,
+              "end": 1.539
+            },
+            {
+              "w": "was",
+              "start": 1.539,
+              "end": 1.743
+            },
+            {
+              "w": "the",
+              "start": 1.743,
+              "end": 1.947
+            },
+            {
+              "w": "longest",
+              "start": 1.947,
+              "end": 2.315
+            },
+            {
+              "w": "of",
+              "start": 2.315,
+              "end": 2.478
+            },
+            {
+              "w": "the",
+              "start": 2.478,
+              "end": 2.682
+            },
+            {
+              "w": "year.",
+              "start": 2.682,
+              "end": 3.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "low",
+      "audioFile": "voice/low.wav",
+      "duration": 6.794,
+      "sentences": [
+        {
+          "text": "In central Europe, the midday Sun climbed only about 17 degrees.",
+          "start": 0.15,
+          "end": 4.102,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.348
+            },
+            {
+              "w": "central",
+              "start": 0.348,
+              "end": 0.792
+            },
+            {
+              "w": "Europe,",
+              "start": 0.792,
+              "end": 1.336
+            },
+            {
+              "w": "the",
+              "start": 1.336,
+              "end": 1.583
+            },
+            {
+              "w": "midday",
+              "start": 1.583,
+              "end": 1.978
+            },
+            {
+              "w": "Sun",
+              "start": 1.978,
+              "end": 2.225
+            },
+            {
+              "w": "climbed",
+              "start": 2.225,
+              "end": 2.67
+            },
+            {
+              "w": "only",
+              "start": 2.67,
+              "end": 2.966
+            },
+            {
+              "w": "about",
+              "start": 2.966,
+              "end": 3.312
+            },
+            {
+              "w": "17",
+              "start": 3.312,
+              "end": 3.509
+            },
+            {
+              "w": "degrees.",
+              "start": 3.509,
+              "end": 4.102
+            }
+          ]
+        },
+        {
+          "text": "In June, it reaches about 63.",
+          "start": 4.382,
+          "end": 6.514,
+          "words": [
+            {
+              "w": "In",
+              "start": 4.382,
+              "end": 4.595
+            },
+            {
+              "w": "June,",
+              "start": 4.595,
+              "end": 5.075
+            },
+            {
+              "w": "it",
+              "start": 5.075,
+              "end": 5.288
+            },
+            {
+              "w": "reaches",
+              "start": 5.288,
+              "end": 5.768
+            },
+            {
+              "w": "about",
+              "start": 5.768,
+              "end": 6.141
+            },
+            {
+              "w": "63.",
+              "start": 6.141,
+              "end": 6.514
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "shadow",
+      "audioFile": "voice/shadow.wav",
+      "duration": 7.408,
+      "sentences": [
+        {
+          "text": "So a person 1.7 metres tall threw a shadow about 5.7 metres long.",
+          "start": 0.15,
+          "end": 5.341,
+          "words": [
+            {
+              "w": "So",
+              "start": 0.15,
+              "end": 0.413
+            },
+            {
+              "w": "a",
+              "start": 0.413,
+              "end": 0.61
+            },
+            {
+              "w": "person",
+              "start": 0.61,
+              "end": 1.136
+            },
+            {
+              "w": "1.7",
+              "start": 1.136,
+              "end": 1.399
+            },
+            {
+              "w": "metres",
+              "start": 1.399,
+              "end": 1.924
+            },
+            {
+              "w": "tall",
+              "start": 1.924,
+              "end": 2.319
+            },
+            {
+              "w": "threw",
+              "start": 2.319,
+              "end": 2.779
+            },
+            {
+              "w": "a",
+              "start": 2.779,
+              "end": 2.976
+            },
+            {
+              "w": "shadow",
+              "start": 2.976,
+              "end": 3.501
+            },
+            {
+              "w": "about",
+              "start": 3.501,
+              "end": 3.961
+            },
+            {
+              "w": "5.7",
+              "start": 3.961,
+              "end": 4.224
+            },
+            {
+              "w": "metres",
+              "start": 4.224,
+              "end": 4.75
+            },
+            {
+              "w": "long.",
+              "start": 4.75,
+              "end": 5.341
+            }
+          ]
+        },
+        {
+          "text": "In June, it's under a metre.",
+          "start": 5.621,
+          "end": 7.128,
+          "words": [
+            {
+              "w": "In",
+              "start": 5.621,
+              "end": 5.776
+            },
+            {
+              "w": "June,",
+              "start": 5.776,
+              "end": 6.124
+            },
+            {
+              "w": "it's",
+              "start": 6.124,
+              "end": 6.355
+            },
+            {
+              "w": "under",
+              "start": 6.355,
+              "end": 6.626
+            },
+            {
+              "w": "a",
+              "start": 6.626,
+              "end": 6.742
+            },
+            {
+              "w": "metre.",
+              "start": 6.742,
+              "end": 7.128
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "seven",
+      "audioFile": "voice/seven.wav",
+      "duration": 1.994,
+      "sentences": [
+        {
+          "text": "That's about seven times longer.",
+          "start": 0.15,
+          "end": 1.714,
+          "words": [
+            {
+              "w": "That's",
+              "start": 0.15,
+              "end": 0.463
+            },
+            {
+              "w": "about",
+              "start": 0.463,
+              "end": 0.736
+            },
+            {
+              "w": "seven",
+              "start": 0.736,
+              "end": 1.01
+            },
+            {
+              "w": "times",
+              "start": 1.01,
+              "end": 1.284
+            },
+            {
+              "w": "longer.",
+              "start": 1.284,
+              "end": 1.714
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "day",
+      "audioFile": "voice/day.wav",
+      "duration": 6.044,
+      "sentences": [
+        {
+          "text": "The day is short too: 8 hours and 4 minutes of Sun, against 16 hours 22 in June.",
+          "start": 0.15,
+          "end": 5.764,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.417
+            },
+            {
+              "w": "day",
+              "start": 0.417,
+              "end": 0.685
+            },
+            {
+              "w": "is",
+              "start": 0.685,
+              "end": 0.899
+            },
+            {
+              "w": "short",
+              "start": 0.899,
+              "end": 1.273
+            },
+            {
+              "w": "too:",
+              "start": 1.273,
+              "end": 1.701
+            },
+            {
+              "w": "8",
+              "start": 1.701,
+              "end": 1.861
+            },
+            {
+              "w": "hours",
+              "start": 1.861,
+              "end": 2.235
+            },
+            {
+              "w": "and",
+              "start": 2.235,
+              "end": 2.503
+            },
+            {
+              "w": "4",
+              "start": 2.503,
+              "end": 2.663
+            },
+            {
+              "w": "minutes",
+              "start": 2.663,
+              "end": 3.144
+            },
+            {
+              "w": "of",
+              "start": 3.144,
+              "end": 3.358
+            },
+            {
+              "w": "Sun,",
+              "start": 3.358,
+              "end": 3.786
+            },
+            {
+              "w": "against",
+              "start": 3.786,
+              "end": 4.267
+            },
+            {
+              "w": "16",
+              "start": 4.267,
+              "end": 4.481
+            },
+            {
+              "w": "hours",
+              "start": 4.481,
+              "end": 4.855
+            },
+            {
+              "w": "22",
+              "start": 4.855,
+              "end": 5.069
+            },
+            {
+              "w": "in",
+              "start": 5.069,
+              "end": 5.283
+            },
+            {
+              "w": "June.",
+              "start": 5.283,
+              "end": 5.764
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "moment",
+      "audioFile": "voice/moment.wav",
+      "duration": 7.166,
+      "sentences": [
+        {
+          "text": "The exact solstice is tonight at 9:50, central European time.",
+          "start": 0.15,
+          "end": 4.196,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.42
+            },
+            {
+              "w": "exact",
+              "start": 0.42,
+              "end": 0.797
+            },
+            {
+              "w": "solstice",
+              "start": 0.797,
+              "end": 1.337
+            },
+            {
+              "w": "is",
+              "start": 1.337,
+              "end": 1.553
+            },
+            {
+              "w": "tonight",
+              "start": 1.553,
+              "end": 2.038
+            },
+            {
+              "w": "at",
+              "start": 2.038,
+              "end": 2.254
+            },
+            {
+              "w": "9:50,",
+              "start": 2.254,
+              "end": 2.685
+            },
+            {
+              "w": "central",
+              "start": 2.685,
+              "end": 3.171
+            },
+            {
+              "w": "European",
+              "start": 3.171,
+              "end": 3.71
+            },
+            {
+              "w": "time.",
+              "start": 3.71,
+              "end": 4.196
+            }
+          ]
+        },
+        {
+          "text": "From then, the noon Sun starts climbing again.",
+          "start": 4.476,
+          "end": 6.886,
+          "words": [
+            {
+              "w": "From",
+              "start": 4.476,
+              "end": 4.721
+            },
+            {
+              "w": "then,",
+              "start": 4.721,
+              "end": 5.089
+            },
+            {
+              "w": "the",
+              "start": 5.089,
+              "end": 5.293
+            },
+            {
+              "w": "noon",
+              "start": 5.293,
+              "end": 5.538
+            },
+            {
+              "w": "Sun",
+              "start": 5.538,
+              "end": 5.742
+            },
+            {
+              "w": "starts",
+              "start": 5.742,
+              "end": 6.069
+            },
+            {
+              "w": "climbing",
+              "start": 6.069,
+              "end": 6.478
+            },
+            {
+              "w": "again.",
+              "start": 6.478,
+              "end": 6.886
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 2.45,
+      "sentences": [
+        {
+          "text": "Follow for more of the sky, worked out.",
+          "start": 0.15,
+          "end": 2.17,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.461
+            },
+            {
+              "w": "for",
+              "start": 0.461,
+              "end": 0.655
+            },
+            {
+              "w": "more",
+              "start": 0.655,
+              "end": 0.888
+            },
+            {
+              "w": "of",
+              "start": 0.888,
+              "end": 1.043
+            },
+            {
+              "w": "the",
+              "start": 1.043,
+              "end": 1.237
+            },
+            {
+              "w": "sky,",
+              "start": 1.237,
+              "end": 1.548
+            },
+            {
+              "w": "worked",
+              "start": 1.548,
+              "end": 1.859
+            },
+            {
+              "w": "out.",
+              "start": 1.859,
+              "end": 2.17
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "id": "er2",
+      "kind": "image",
+      "file": "assets/er2.jpg",
+      "sha256": "2d8c0521f826e54ad4f3f610eadbe5b81aed32904d48fd1c3fc792837abe00c3",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/AFRC2025-0071-415/AFRC2025-0071-415~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/AFRC2025-0071-415",
+        "title": "NASA ER-2 Flies Geological Mapping Mission",
+        "credit": "NASA / AFRC / Carla Thomas",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:20.583Z"
+    },
+    {
+      "id": "er2-ground",
+      "kind": "image",
+      "file": "assets/er2-ground.jpg",
+      "sha256": "180cb0b2404eeffbe40e5df1c3062f8112a6fbb0ae41abfc6defd3a87751e2e9",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/AFRC2025-0071-408/AFRC2025-0071-408~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/AFRC2025-0071-408",
+        "title": "NASA ER-2 Flies Geological Mapping Mission",
+        "credit": "NASA / AFRC / Genaro Vavuris",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:22.671Z"
+    },
+    {
+      "id": "chamber",
+      "kind": "image",
+      "file": "assets/chamber.jpg",
+      "sha256": "431ba61ad8db9841b028485807f9ea514676d7aaadc0981b5f3e3358b5576430",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/jsc2022e045239/jsc2022e045239~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/jsc2022e045239",
+        "title": "Vacuum Pressure Integrated Suit Test",
+        "credit": "NASA / JSC / Radislav Sinyak",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:24.862Z"
+    },
+    {
+      "id": "chamber-b",
+      "kind": "image",
+      "file": "assets/chamber-b.jpg",
+      "sha256": "84a7f2db49031d51b1a552970d2d54986092f11dd9c62c337f7d2569d55e28eb",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/jsc2022e045246/jsc2022e045246~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/jsc2022e045246",
+        "title": "Vacuum Pressure Integrated Suit Test",
+        "credit": "NASA / JSC / Radislav Sinyak",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:27.064Z"
+    }
+  ]
+}

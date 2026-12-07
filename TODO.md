@@ -18,6 +18,9 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
       is possible. The close-ups are soft (small source). Also watch the other two new videos (15 and 17 Dec) for
       motion, voice and music.
 
+- [ ] **Watch the five videos for 19–24 Dec** (Claude-approved 2026-12-07): motion, voice and music were not
+      checked, only stills. The solstice one says "at noon today", so it only works if it goes out on 21 Dec.
+
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
 - 15–17 Dec submitted 2026-12-07 (17:00 UTC), so the queue runs to 17 Dec.
@@ -27,7 +30,10 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 - [ ] **Fill 18 Dec onward** as slots free up. Next: Sky This Week Dec 21 goes on Fri 18 Dec (schedule from 8 Dec).
 - [ ] **Approved, waiting for the 10-day window:** Sky This Week Dec 21 (Fri 18 Dec), Sky This Week Jan 4 (Fri 1 Jan),
       Mars opposition (Mon 15 Feb, needs a re-render and new approval). Publish older renders with `--cover-at 1`.
-- [ ] **Produce videos for 19 Dec onward** (weekday rotation in the series files).
+- [ ] **Approved, not yet in Buffer** (schedule 17:00 UTC as slots free up): One Shot Earthrise (Sat 19 Dec), Wrong
+      About Space asteroid belt (Sun 20), Sky School solstice shadow (Mon 21, date-bound), Cosmic Top 5 Moon stays
+      (Tue 22), Weird Physics boiling saliva (Thu 24).
+- [ ] **Produce Mission Control for Wed 23 Dec** close to the date (news-bound), then videos from 25 Dec onward.
 - [ ] **Record metrics** for the posts that have gone out (`cc metrics add`).
 
 ## Instagram
@@ -42,11 +48,15 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Housekeeping
 
+- [ ] `cc status` shows Sky This Week Dec 21 and Jan 4 as "published", but both were unscheduled on 2026-11-15 and
+      are not in Buffer. Fix the stage after `publish unschedule`.
 - [ ] **Flight 15 footage** is SpaceX's (standard YouTube licence), used by owner decision (see the episode's
       decisions). If a CC-licensed clip appears on Wikimedia Commons, prefer it for future Starship episodes.
 
 ## Done
 
+- [x] 2026-12-07 Produced and Claude-approved the five videos for 19, 20, 21, 22 and 24 Dec (not scheduled: Buffer
+      was full).
 - [x] 2026-12-07 Produced, Claude-approved and scheduled Cosmic Top 5 slowest spins (15 Dec), Mission Control Hera
       crater (16 Dec) and Weird Physics brake-to-catch-up (17 Dec); queue filled to 17 Dec. The owner allowed any
       image licence (CLAUDE.md rule 5 updated, channel decision).

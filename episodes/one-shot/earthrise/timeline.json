@@ -1,0 +1,557 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "d2a529c0a4ab6246",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 1.95,
+      "sentences": [
+        {
+          "text": "This photo almost didn't happen.",
+          "start": 0.15,
+          "end": 1.67,
+          "words": [
+            {
+              "w": "This",
+              "start": 0.15,
+              "end": 0.378
+            },
+            {
+              "w": "photo",
+              "start": 0.378,
+              "end": 0.644
+            },
+            {
+              "w": "almost",
+              "start": 0.644,
+              "end": 0.948
+            },
+            {
+              "w": "didn't",
+              "start": 0.948,
+              "end": 1.252
+            },
+            {
+              "w": "happen.",
+              "start": 1.252,
+              "end": 1.67
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "who",
+      "audioFile": "voice/who.wav",
+      "duration": 5.949,
+      "sentences": [
+        {
+          "text": "Christmas Eve, 1968.",
+          "start": 0.15,
+          "end": 2.11,
+          "words": [
+            {
+              "w": "Christmas",
+              "start": 0.15,
+              "end": 0.92
+            },
+            {
+              "w": "Eve,",
+              "start": 0.92,
+              "end": 1.48
+            },
+            {
+              "w": "1968.",
+              "start": 1.48,
+              "end": 2.11
+            }
+          ]
+        },
+        {
+          "text": "Apollo 8 carries the first humans ever to orbit the Moon.",
+          "start": 2.39,
+          "end": 5.669,
+          "words": [
+            {
+              "w": "Apollo",
+              "start": 2.39,
+              "end": 2.76
+            },
+            {
+              "w": "8",
+              "start": 2.76,
+              "end": 2.898
+            },
+            {
+              "w": "carries",
+              "start": 2.898,
+              "end": 3.314
+            },
+            {
+              "w": "the",
+              "start": 3.314,
+              "end": 3.545
+            },
+            {
+              "w": "first",
+              "start": 3.545,
+              "end": 3.868
+            },
+            {
+              "w": "humans",
+              "start": 3.868,
+              "end": 4.238
+            },
+            {
+              "w": "ever",
+              "start": 4.238,
+              "end": 4.515
+            },
+            {
+              "w": "to",
+              "start": 4.515,
+              "end": 4.699
+            },
+            {
+              "w": "orbit",
+              "start": 4.699,
+              "end": 5.023
+            },
+            {
+              "w": "the",
+              "start": 5.023,
+              "end": 5.254
+            },
+            {
+              "w": "Moon.",
+              "start": 5.254,
+              "end": 5.669
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "unseen",
+      "audioFile": "voice/unseen.wav",
+      "duration": 4.77,
+      "sentences": [
+        {
+          "text": "Earth had already risen like this on their three earlier orbits.",
+          "start": 0.15,
+          "end": 3.279,
+          "words": [
+            {
+              "w": "Earth",
+              "start": 0.15,
+              "end": 0.431
+            },
+            {
+              "w": "had",
+              "start": 0.431,
+              "end": 0.631
+            },
+            {
+              "w": "already",
+              "start": 0.631,
+              "end": 0.992
+            },
+            {
+              "w": "risen",
+              "start": 0.992,
+              "end": 1.273
+            },
+            {
+              "w": "like",
+              "start": 1.273,
+              "end": 1.514
+            },
+            {
+              "w": "this",
+              "start": 1.514,
+              "end": 1.755
+            },
+            {
+              "w": "on",
+              "start": 1.755,
+              "end": 1.915
+            },
+            {
+              "w": "their",
+              "start": 1.915,
+              "end": 2.196
+            },
+            {
+              "w": "three",
+              "start": 2.196,
+              "end": 2.477
+            },
+            {
+              "w": "earlier",
+              "start": 2.477,
+              "end": 2.838
+            },
+            {
+              "w": "orbits.",
+              "start": 2.838,
+              "end": 3.279
+            }
+          ]
+        },
+        {
+          "text": "Nobody saw it.",
+          "start": 3.559,
+          "end": 4.49,
+          "words": [
+            {
+              "w": "Nobody",
+              "start": 3.559,
+              "end": 3.931
+            },
+            {
+              "w": "saw",
+              "start": 3.931,
+              "end": 4.164
+            },
+            {
+              "w": "it.",
+              "start": 4.164,
+              "end": 4.49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "turn",
+      "audioFile": "voice/turn.wav",
+      "duration": 7.855,
+      "sentences": [
+        {
+          "text": "On the fourth, the commander happened to be turning the spacecraft, and there it was.",
+          "start": 0.15,
+          "end": 4.086,
+          "words": [
+            {
+              "w": "On",
+              "start": 0.15,
+              "end": 0.297
+            },
+            {
+              "w": "the",
+              "start": 0.297,
+              "end": 0.481
+            },
+            {
+              "w": "fourth,",
+              "start": 0.481,
+              "end": 0.886
+            },
+            {
+              "w": "the",
+              "start": 0.886,
+              "end": 1.07
+            },
+            {
+              "w": "commander",
+              "start": 1.07,
+              "end": 1.474
+            },
+            {
+              "w": "happened",
+              "start": 1.474,
+              "end": 1.842
+            },
+            {
+              "w": "to",
+              "start": 1.842,
+              "end": 1.989
+            },
+            {
+              "w": "be",
+              "start": 1.989,
+              "end": 2.137
+            },
+            {
+              "w": "turning",
+              "start": 2.137,
+              "end": 2.468
+            },
+            {
+              "w": "the",
+              "start": 2.468,
+              "end": 2.652
+            },
+            {
+              "w": "spacecraft,",
+              "start": 2.652,
+              "end": 3.203
+            },
+            {
+              "w": "and",
+              "start": 3.203,
+              "end": 3.387
+            },
+            {
+              "w": "there",
+              "start": 3.387,
+              "end": 3.645
+            },
+            {
+              "w": "it",
+              "start": 3.645,
+              "end": 3.792
+            },
+            {
+              "w": "was.",
+              "start": 3.792,
+              "end": 4.086
+            }
+          ]
+        },
+        {
+          "text": "Bill Anders called for colour film, fast, and got the shot.",
+          "start": 4.366,
+          "end": 7.575,
+          "words": [
+            {
+              "w": "Bill",
+              "start": 4.366,
+              "end": 4.616
+            },
+            {
+              "w": "Anders",
+              "start": 4.616,
+              "end": 4.95
+            },
+            {
+              "w": "called",
+              "start": 4.95,
+              "end": 5.283
+            },
+            {
+              "w": "for",
+              "start": 5.283,
+              "end": 5.492
+            },
+            {
+              "w": "colour",
+              "start": 5.492,
+              "end": 5.825
+            },
+            {
+              "w": "film,",
+              "start": 5.825,
+              "end": 6.2
+            },
+            {
+              "w": "fast,",
+              "start": 6.2,
+              "end": 6.575
+            },
+            {
+              "w": "and",
+              "start": 6.575,
+              "end": 6.784
+            },
+            {
+              "w": "got",
+              "start": 6.784,
+              "end": 6.992
+            },
+            {
+              "w": "the",
+              "start": 6.992,
+              "end": 7.2
+            },
+            {
+              "w": "shot.",
+              "start": 7.2,
+              "end": 7.575
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "small",
+      "audioFile": "voice/small.wav",
+      "duration": 3.275,
+      "sentences": [
+        {
+          "text": "That small blue shape holds everyone else who was alive.",
+          "start": 0.15,
+          "end": 2.995,
+          "words": [
+            {
+              "w": "That",
+              "start": 0.15,
+              "end": 0.397
+            },
+            {
+              "w": "small",
+              "start": 0.397,
+              "end": 0.686
+            },
+            {
+              "w": "blue",
+              "start": 0.686,
+              "end": 0.933
+            },
+            {
+              "w": "shape",
+              "start": 0.933,
+              "end": 1.222
+            },
+            {
+              "w": "holds",
+              "start": 1.222,
+              "end": 1.511
+            },
+            {
+              "w": "everyone",
+              "start": 1.511,
+              "end": 1.923
+            },
+            {
+              "w": "else",
+              "start": 1.923,
+              "end": 2.17
+            },
+            {
+              "w": "who",
+              "start": 2.17,
+              "end": 2.376
+            },
+            {
+              "w": "was",
+              "start": 2.376,
+              "end": 2.583
+            },
+            {
+              "w": "alive.",
+              "start": 2.583,
+              "end": 2.995
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "crater",
+      "audioFile": "voice/crater.wav",
+      "duration": 4.004,
+      "sentences": [
+        {
+          "text": "In 2018, a lunar crater was named Anders' Earthrise.",
+          "start": 0.15,
+          "end": 3.724,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.367
+            },
+            {
+              "w": "2018,",
+              "start": 0.367,
+              "end": 0.854
+            },
+            {
+              "w": "a",
+              "start": 0.854,
+              "end": 1.016
+            },
+            {
+              "w": "lunar",
+              "start": 1.016,
+              "end": 1.396
+            },
+            {
+              "w": "crater",
+              "start": 1.396,
+              "end": 1.829
+            },
+            {
+              "w": "was",
+              "start": 1.829,
+              "end": 2.1
+            },
+            {
+              "w": "named",
+              "start": 2.1,
+              "end": 2.479
+            },
+            {
+              "w": "Anders'",
+              "start": 2.479,
+              "end": 2.966
+            },
+            {
+              "w": "Earthrise.",
+              "start": 2.966,
+              "end": 3.724
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 2.572,
+      "sentences": [
+        {
+          "text": "Follow for one real space photo a week.",
+          "start": 0.15,
+          "end": 2.292,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.493
+            },
+            {
+              "w": "for",
+              "start": 0.493,
+              "end": 0.707
+            },
+            {
+              "w": "one",
+              "start": 0.707,
+              "end": 0.921
+            },
+            {
+              "w": "real",
+              "start": 0.921,
+              "end": 1.178
+            },
+            {
+              "w": "space",
+              "start": 1.178,
+              "end": 1.478
+            },
+            {
+              "w": "photo",
+              "start": 1.478,
+              "end": 1.778
+            },
+            {
+              "w": "a",
+              "start": 1.778,
+              "end": 1.907
+            },
+            {
+              "w": "week.",
+              "start": 1.907,
+              "end": 2.292
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

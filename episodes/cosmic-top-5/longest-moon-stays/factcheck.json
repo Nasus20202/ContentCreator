@@ -1,0 +1,600 @@
+{
+  "checkedAt": "2026-12-07T19:49:26.470Z",
+  "planHash": "62ea289d0014b25d",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "The five longest stays on the Moon.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "Apollo 11 didn't make the list.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Cosmic Top 5 Moon stays",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Apollo 12, with 31 hours on the surface.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Apollo 12, with 31 hours on the surface.",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Apollo 12, with 31 hours on the surface.",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · APOLLO 12 · 31 H 31 MIN",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · APOLLO 12 · 31 H 31 MIN",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · APOLLO 12 · 31 H 31 MIN",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · APOLLO 12 · 31 H 31 MIN",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Apollo 14, with 33 hours.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Apollo 14, with 33 hours.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Apollo 14, with 33 hours.",
+        "number": 33,
+        "raw": "33",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · APOLLO 14 · 33 H 30 MIN",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · APOLLO 14 · 33 H 30 MIN",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · APOLLO 14 · 33 H 30 MIN",
+        "number": 33,
+        "raw": "33",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · APOLLO 14 · 33 H 30 MIN",
+        "number": 30,
+        "raw": "30",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Apollo 15, at 67 hours.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Apollo 15, at 67 hours.",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Apollo 15, at 67 hours.",
+        "number": 67,
+        "raw": "67",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · APOLLO 15 · 66 H 55 MIN",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · APOLLO 15 · 66 H 55 MIN",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · APOLLO 15 · 66 H 55 MIN",
+        "number": 66,
+        "raw": "66",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · APOLLO 15 · 66 H 55 MIN",
+        "number": 55,
+        "raw": "55",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: Apollo 16, at 71 hours.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: Apollo 16, at 71 hours.",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: Apollo 16, at 71 hours.",
+        "number": 71,
+        "raw": "71",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · APOLLO 16 · 71 H 2 MIN",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · APOLLO 16 · 71 H 2 MIN",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · APOLLO 16 · 71 H 2 MIN",
+        "number": 71,
+        "raw": "71",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · APOLLO 16 · 71 H 2 MIN",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[0]",
+        "text": "And number one: Apollo 17, almost 75 hours.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[0]",
+        "text": "And number one: Apollo 17, almost 75 hours.",
+        "number": 75,
+        "raw": "75",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[1]",
+        "text": "It left on December 14th, 1972, and was the last Apollo landing.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · APOLLO 17 · 74 H 59 MIN",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · APOLLO 17 · 74 H 59 MIN",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · APOLLO 17 · 74 H 59 MIN",
+        "number": 74,
+        "raw": "74",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · APOLLO 17 · 74 H 59 MIN",
+        "number": 59,
+        "raw": "59",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "eleven",
+        "where": "narration[0]",
+        "text": "Apollo 11, the first landing, stayed just 21 hours.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "eleven",
+        "where": "narration[0]",
+        "text": "Apollo 11, the first landing, stayed just 21 hours.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "eleven",
+        "where": "chips[0]",
+        "text": "APOLLO 11 · 21 H 36 MIN",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "eleven",
+        "where": "chips[0]",
+        "text": "APOLLO 11 · 21 H 36 MIN",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "eleven",
+        "where": "chips[0]",
+        "text": "APOLLO 11 · 21 H 36 MIN",
+        "number": 36,
+        "raw": "36",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "outro",
+        "where": "narration[0]",
+        "text": "Follow for the next five.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Times from NASA, Apollo by the Numbers (SP-4029)",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Times from NASA, Apollo by the Numbers (SP-4029)",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 longest stays on the Moon (Apollo 11 isn't one) 🌕",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 longest stays on the Moon (Apollo 11 isn't one) 🌕",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 31,
+        "raw": "31",
+        "matchedFact": "a12"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 33,
+        "raw": "33",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 30,
+        "raw": "30",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 66,
+        "raw": "66",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 55,
+        "raw": "55",
+        "matchedFact": "a15"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 71,
+        "raw": "71",
+        "matchedFact": "a16"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 74,
+        "raw": "74",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 59,
+        "raw": "59",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "a14"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "a17"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "a11"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time the lunar module spent on the surface:\n#5 Apollo 12: 31 h 31 min\n#4 Apollo 14: 33 h 30 min\n#3 Apollo 15: 66 h 55 min, first with a lunar rover\n#2 Apollo 16: 71 h 2 min\n#1 Apollo 17: 74 h 59 min, the last Apollo landing (left 14 December 1972)\nApollo 11 stayed 21 h 36 min.\n\nSource: NASA, Apollo by the Numbers: https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf\nImages: NASA / JSC. Narration uses a synthetic voice.",
+        "number": 36,
+        "raw": "36",
+        "matchedFact": "a11"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:49:27.291Z",
+    "verdict": "pass",
+    "notes": "Re-review after visual fixes (image crops, crater card replaced by a captioned photo, shorter title card); narration unchanged and still matches the cited sources."
+  }
+}

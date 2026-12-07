@@ -1,0 +1,206 @@
+{
+  "episodeId": "wrong-about-space-asteroid-belt",
+  "series": "wrong-about-space",
+  "title": "Wrong About Space · Asteroid belt",
+  "badge": "Wrong About Space · Asteroids",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "The asteroid belt is not a crowded minefield."
+      ],
+      "factIds": [
+        "spacing"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "gaspra-one",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Wrong About Space",
+        "title": "Mostly empty",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "It's easy to picture one.",
+        "The belt holds over a million asteroids bigger than a kilometre."
+      ],
+      "factIds": [
+        "count"
+      ],
+      "chips": [
+        {
+          "text": "OVER 1 MILLION BIGGER THAN 1 KM",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "vesta",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "space",
+      "narration": [
+        "But the space they're spread through is enormous.",
+        "On average, the gap between them is over three times the distance from Earth to the Moon."
+      ],
+      "factIds": [
+        "spacing",
+        "moon-distance"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Average gap between asteroids",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "Earth to the Moon",
+            "value": 384400,
+            "display": "384,400 km"
+          },
+          {
+            "label": "Asteroid to asteroid",
+            "value": 1153200,
+            "display": "over 3×"
+          }
+        ],
+        "note": "Average, per NASA/JPL: over three times"
+      }
+    },
+    {
+      "id": "see",
+      "narration": [
+        "Stand on one, and you'd likely see no other."
+      ],
+      "factIds": [
+        "spacing"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "gaspra-one",
+        "zoom": [
+          1.15,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "odds",
+      "narration": [
+        "A spacecraft's chance of hitting one by accident is less than one in a billion."
+      ],
+      "factIds": [
+        "odds"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "<1 in 1B",
+        "label": "chance of a spacecraft hitting an asteroid by accident",
+        "sourceLine": "NASA/JPL Night Sky Network"
+      }
+    },
+    {
+      "id": "pioneer",
+      "narration": [
+        "Pioneer 10 was first to find out.",
+        "It crossed the belt in 1972 and 1973 and came out unharmed."
+      ],
+      "factIds": [
+        "pioneer"
+      ],
+      "chips": [
+        {
+          "text": "PIONEER 10 · 1972–1973",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "vesta",
+        "zoom": [
+          1.2,
+          1.35
+        ],
+        "focus": [
+          0.5,
+          0.6
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more things we get wrong about space."
+      ],
+      "factIds": [
+        "spacing"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Wrong About Space",
+        "cta": "FOLLOW\nFOR MORE\nSPACE MYTHS",
+        "footnote": "Sources: NASA, NASA/JPL · asteroid photos: Galileo, Dawn"
+      }
+    }
+  ],
+  "post": {
+    "title": "The asteroid belt is mostly empty space ☄️",
+    "description": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#mythbusting",
+      "#asteroids"
+    ]
+  }
+}

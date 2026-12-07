@@ -1,0 +1,216 @@
+{
+  "episodeId": "weird-physics-boiling-saliva",
+  "series": "weird-physics",
+  "title": "Weird Physics · Boiling at body temperature",
+  "badge": "Weird Physics · Pressure",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Nineteen kilometres up, the spit on your tongue boils."
+      ],
+      "factIds": [
+        "line"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "er2",
+        "zoom": [
+          1.1,
+          1.25
+        ],
+        "focus": [
+          0.4,
+          0.5
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Weird Physics",
+        "title": "Boiling, not hot",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "At sea level, water boils at 100 degrees.",
+        "But boiling depends on the air pushing down on it.",
+        "Less air, lower boiling point."
+      ],
+      "factIds": [
+        "body-temp",
+        "line"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "100 °C",
+        "label": "where water boils at sea level pressure",
+        "sourceLine": "NASA"
+      }
+    },
+    {
+      "id": "line",
+      "narration": [
+        "At about 19 kilometres, the pressure is so low that water boils at body temperature.",
+        "This is called the Armstrong line."
+      ],
+      "factIds": [
+        "line",
+        "body-temp"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Boiling point of water",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "Sea level",
+            "value": 100,
+            "display": "100 °C"
+          },
+          {
+            "label": "About 19 km up",
+            "value": 37,
+            "display": "37 °C"
+          }
+        ],
+        "note": "Armstrong line · NASA"
+      }
+    },
+    {
+      "id": "blood",
+      "narration": [
+        "Your blood doesn't boil: your blood pressure holds it in.",
+        "Exposed water, like saliva and tears, does."
+      ],
+      "factIds": [
+        "blood",
+        "line"
+      ],
+      "chips": [
+        {
+          "text": "SALIVA AND TEARS, NOT BLOOD",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "er2-ground",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "test",
+      "narration": [
+        "In 1965, a NASA test subject in a leaking spacesuit stayed conscious about 14 seconds.",
+        "He later said he felt the water on his tongue start to boil."
+      ],
+      "factIds": [
+        "test",
+        "repressurised"
+      ],
+      "chips": [
+        {
+          "text": "A MODERN NASA SUIT-TEST CHAMBER",
+          "from": 0.2,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "1965: HE WAS REPRESSURISED IN TIME",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "chamber",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "suit",
+      "narration": [
+        "That's why pilots who fly that high wear pressure suits."
+      ],
+      "factIds": [
+        "suit"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "er2",
+        "zoom": [
+          1.25,
+          1.45
+        ],
+        "focus": [
+          0.35,
+          0.45
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more weird physics."
+      ],
+      "factIds": [
+        "line"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Weird Physics",
+        "cta": "FOLLOW\nFOR MORE\nWEIRD PHYSICS",
+        "footnote": "Source: NASA, Dressing for Altitude"
+      }
+    }
+  ],
+  "post": {
+    "title": "19 km up, your saliva boils at body temperature 🌡️",
+    "description": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#physics",
+      "#science",
+      "#space",
+      "#weirdphysics",
+      "#pressure"
+    ]
+  }
+}

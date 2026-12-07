@@ -1,0 +1,100 @@
+{
+  "assets": [
+    {
+      "id": "a11",
+      "kind": "image",
+      "file": "assets/a11.jpg",
+      "sha256": "a6a78891a62784d586595edb55d688c35330e1958967eaed8420d817ec227240",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as11-40-5903/as11-40-5903~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as11-40-5903",
+        "title": "Astronaut Edwin Aldrin walks on lunar surface near leg of Lunar Module",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:05.120Z"
+    },
+    {
+      "id": "a12",
+      "kind": "image",
+      "file": "assets/a12.jpg",
+      "sha256": "f65828e531cae483703d588069ee8ebe765ae37756d06c2c8bfbb7ae0f122ff0",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/AS12-48-7134/AS12-48-7134~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/AS12-48-7134",
+        "title": "Apollo 12 Mission image - Astronaut Alan L. Bean,lunar module pilot,and two U.S. spacecraft ",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:07.210Z"
+    },
+    {
+      "id": "a14",
+      "kind": "image",
+      "file": "assets/a14.jpg",
+      "sha256": "a8cf60cd4e934db829931960acf5ab97e89d7eaaf8cf04f6e85e85c9678d9227",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as14-66-9233/as14-66-9233~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as14-66-9233",
+        "title": "Apollo 14 Mission image - Astronaut Edgar D. Mitchell, lunar module pilot for the Apollo 14 lunar landing mission, stands by the deployed U.S. flag on the lunar surface during the early moments of the first extravehicular activity (EVA-1) of the mission. ",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:09.331Z"
+    },
+    {
+      "id": "a15",
+      "kind": "image",
+      "file": "assets/a15.jpg",
+      "sha256": "5daf1a5ac38243364cc3b94d5fca5aaf26c76e5654c2e13b7a871a9e05bbaa02",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as15-88-11866/as15-88-11866~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as15-88-11866",
+        "title": "Astronaut James Irwin gives salute beside U.S. flag during EVA",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:11.580Z"
+    },
+    {
+      "id": "a16",
+      "kind": "image",
+      "file": "assets/a16.jpg",
+      "sha256": "f69238d4b6a5b5714747c259835f3f6824416b040da6620853040f9df94fe518",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as16-113-18339/as16-113-18339~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as16-113-18339",
+        "title": "Astronaut John Young leaps from lunar surface to salute flag",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:13.307Z"
+    },
+    {
+      "id": "a17",
+      "kind": "image",
+      "file": "assets/a17.jpg",
+      "sha256": "5efbdbe115f00ad8a78542673736bd0d0abba0bc8987e64a4c5c2dbd3f98b935",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as17-147-22526/as17-147-22526~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as17-147-22526",
+        "title": "Astronaut Eugene Cernan drives the Lunar Roving Vehicle during first EVA",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:36:15.318Z"
+    }
+  ]
+}

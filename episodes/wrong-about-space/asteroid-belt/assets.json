@@ -1,0 +1,53 @@
+{
+  "assets": [
+    {
+      "id": "gaspra",
+      "kind": "image",
+      "file": "assets/gaspra.jpg",
+      "sha256": "ffca6c87e915fa9402403978dfeb7cad65d32a9401112ef3b984a6e54d718961",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA00125/PIA00125~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA00125",
+        "title": "Gaspra - True and Enhanced Color",
+        "credit": "NASA / JPL / USGS",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:35:51.097Z"
+    },
+    {
+      "id": "vesta",
+      "kind": "image",
+      "file": "assets/vesta.jpg",
+      "sha256": "0e5c918d36a3760a789ead3426130dca3d4e12d28454cd79fc1314002bd87efe",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA14894/PIA14894~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA14894",
+        "title": "Capturing the Surface of Asteroid Vesta",
+        "credit": "NASA / JPL / JPL-Caltech / UCLA / MPS / DLR / IDA",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:35:53.303Z"
+    },
+    {
+      "id": "gaspra-one",
+      "kind": "image",
+      "file": "assets/gaspra-one.jpg",
+      "sha256": "80796ad486c8009210deaa78f1647484aad487c67bd8adea3273332a6a3a2eee",
+      "source": {
+        "provider": "web",
+        "url": "https://images.nasa.gov/details/PIA00125",
+        "pageUrl": "https://images.nasa.gov/details/PIA00125",
+        "title": "Asteroid Gaspra (PIA00125)",
+        "credit": "NASA / JPL / USGS",
+        "license": "NASA media usage guidelines (public domain)",
+        "derivation": "left of the two views, cropped"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:47:39.956Z"
+    }
+  ]
+}

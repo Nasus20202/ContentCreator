@@ -1,0 +1,152 @@
+{
+  "checkedAt": "2026-12-07T19:50:37.276Z",
+  "planHash": "81d009ba940a39a4",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "who",
+        "where": "narration[0]",
+        "text": "Christmas Eve, 1968.",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "who",
+        "where": "narration[1]",
+        "text": "Apollo 8 carries the first humans ever to orbit the Moon.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "who",
+        "where": "chips[0]",
+        "text": "APOLLO 8 · 24 DECEMBER 1968",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "who",
+        "where": "chips[0]",
+        "text": "APOLLO 8 · 24 DECEMBER 1968",
+        "number": 24,
+        "raw": "24",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "who",
+        "where": "chips[0]",
+        "text": "APOLLO 8 · 24 DECEMBER 1968",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "unseen",
+        "where": "narration[0]",
+        "text": "Earth had already risen like this on their three earlier orbits.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "unseen"
+      },
+      {
+        "sceneId": "unseen",
+        "where": "chips[0]",
+        "text": "3 EARTHRISES, UNSEEN",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "unseen"
+      },
+      {
+        "sceneId": "turn",
+        "where": "narration[0]",
+        "text": "On the fourth, the commander happened to be turning the spacecraft, and there it was.",
+        "number": 4,
+        "raw": "fourth",
+        "matchedFact": "unseen"
+      },
+      {
+        "sceneId": "crater",
+        "where": "narration[0]",
+        "text": "In 2018, a lunar crater was named Anders' Earthrise.",
+        "number": 2018,
+        "raw": "2018",
+        "matchedFact": "crater"
+      },
+      {
+        "sceneId": "crater",
+        "where": "chips[0]",
+        "text": "2018: CRATER ANDERS' EARTHRISE",
+        "number": 2018,
+        "raw": "2018",
+        "matchedFact": "crater"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "One Shot FOLLOW\nFOR MORE\nREAL PHOTOS Photo: Apollo 8 · NASA",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+        "number": 24,
+        "raw": "24",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "photo"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "unseen"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "fourth",
+        "matchedFact": "unseen"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 24 December 1968, Apollo 8 carried the first humans to orbit the Moon. Earth had risen over the horizon on their three earlier orbits, unseen. On the fourth, the commander happened to be turning the spacecraft, the crew saw it, and Bill Anders grabbed colour film. In 2018 a lunar crater was named Anders' Earthrise.\n\nSources:\nNASA: https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/\nNASA: https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/\n\nImage: NASA / JSC (AS08-14-2383). Narration uses a synthetic voice.",
+        "number": 2018,
+        "raw": "2018",
+        "matchedFact": "crater"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:50:38.050Z",
+    "verdict": "pass",
+    "notes": "Framing change only; text unchanged."
+  }
+}

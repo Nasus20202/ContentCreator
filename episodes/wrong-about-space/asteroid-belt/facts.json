@@ -1,0 +1,81 @@
+{
+  "facts": [
+    {
+      "id": "spacing",
+      "statement": "Contrary to artists' impressions, the asteroid belt is very sparse: the average distance between asteroids is over three times the Earth-Moon distance; from one asteroid you would likely see no other.",
+      "values": [
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf",
+        "title": "Scale model of the Asteroid Belt",
+        "publisher": "NASA/JPL Night Sky Network",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "odds",
+      "statement": "It is calculated that a spacecraft has less than a one in a billion chance of accidentally running into an asteroid in the belt.",
+      "values": [
+        1
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf",
+        "title": "Scale model of the Asteroid Belt",
+        "publisher": "NASA/JPL Night Sky Network",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "moon-distance",
+      "statement": "The mean Earth-Moon distance is 384,400 km; three times that is about 1.15 million km, so the average spacing is over a million kilometres.",
+      "values": [
+        384400,
+        1,
+        3
+      ],
+      "source": {
+        "type": "computed",
+        "method": "3 x 384400 km",
+        "inputs": {
+          "earth_moon_km": 384400
+        }
+      }
+    },
+    {
+      "id": "count",
+      "statement": "The main belt is estimated to contain between 1.1 and 1.9 million asteroids larger than 1 km, and millions of smaller ones; the total mass of all asteroids is less than that of Earth's Moon.",
+      "values": [
+        1.1,
+        1.9,
+        1
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/solar-system/asteroids/facts/",
+        "title": "Asteroid Facts",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "pioneer",
+      "statement": "Pioneer 10 entered the asteroid belt on 15 July 1972 and emerged unscathed on 15 February 1973, the first spacecraft to cross it.",
+      "values": [
+        10,
+        15,
+        1972,
+        1973
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/",
+        "title": "50 Years Ago: Pioneer 10 Launches to Explore Jupiter",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    }
+  ]
+}

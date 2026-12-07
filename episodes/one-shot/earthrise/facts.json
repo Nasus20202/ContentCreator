@@ -1,0 +1,64 @@
+{
+  "facts": [
+    {
+      "id": "photo",
+      "statement": "On 24 December 1968 Apollo 8 astronauts Frank Borman, Jim Lovell and Bill Anders became the first humans to orbit the Moon and the first to witness Earthrise; Anders took the iconic colour photograph.",
+      "values": [
+        24,
+        1968,
+        8,
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/",
+        "title": "The Story Behind Apollo 8's Famous Earthrise Photo",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "unseen",
+      "statement": "It happened as Apollo 8 came around from the far side of the Moon for the fourth time. Earthrise had happened on the three previous orbits but was unseen; it was noticed only because of the timing of a rotation Commander Borman was making.",
+      "values": [
+        4,
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/",
+        "title": "The Story Behind Apollo 8's Famous Earthrise Photo",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "colour",
+      "statement": "The onboard recording has Anders exclaiming that the Earth is coming up and urgently asking Lovell for a roll of colour film.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/resource/the-story-behind-apollo-8s-famous-earthrise-photo/",
+        "title": "The Story Behind Apollo 8's Famous Earthrise Photo",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "crater",
+      "statement": "In 2018 the International Astronomical Union named a 25-mile (about 40 km) crater 'Anders' Earthrise' to commemorate the event.",
+      "values": [
+        2018,
+        25,
+        40
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/image-article/apollo-8-astronaut-bill-anders-captures-earthrise/",
+        "title": "Apollo 8 Astronaut Bill Anders Captures Earthrise",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    }
+  ]
+}

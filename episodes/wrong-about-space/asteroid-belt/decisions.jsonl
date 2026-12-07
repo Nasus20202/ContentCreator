@@ -1,0 +1,2 @@
+{"ts":"2026-12-07T19:37:52.892Z","actor":"claude","stage":"research","decision":"Asteroid belt is mostly empty, for Sun 20 Dec","rationale":"Common film myth with a sourced number","alternatives":["the Sun is yellow","you would explode in space"],"inputs":[]}
+{"ts":"2026-12-07T19:51:45.964Z","actor":"claude","stage":"qa","decision":"Show one view of Gaspra, not the two side by side","rationale":"Two copies read as two neighbouring asteroids, which contradicts the point","alternatives":["keep the two-view original"],"inputs":[]}

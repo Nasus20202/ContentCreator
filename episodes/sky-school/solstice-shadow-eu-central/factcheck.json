@@ -1,0 +1,392 @@
+{
+  "checkedAt": "2026-12-07T19:38:03.145Z",
+  "planHash": "97a1d0d3abe2b6e0",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "low",
+        "where": "narration[0]",
+        "text": "In central Europe, the midday Sun climbed only about 17 degrees.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "low",
+        "where": "narration[1]",
+        "text": "In June, it reaches about 63.",
+        "number": 63,
+        "raw": "63",
+        "matchedFact": "noon-jun"
+      },
+      {
+        "sceneId": "low",
+        "where": "bars[0]",
+        "text": "63° 21 June",
+        "number": 63,
+        "raw": "63°",
+        "matchedFact": "noon-jun"
+      },
+      {
+        "sceneId": "low",
+        "where": "bars[0]",
+        "text": "63° 21 June",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "low",
+        "where": "bars[1]",
+        "text": "17° 21 December",
+        "number": 17,
+        "raw": "17°",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "low",
+        "where": "bars[1]",
+        "text": "17° 21 December",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "narration[0]",
+        "text": "So a person 1.7 metres tall threw a shadow about 5.7 metres long.",
+        "number": 1.7,
+        "raw": "1.7",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "narration[0]",
+        "text": "So a person 1.7 metres tall threw a shadow about 5.7 metres long.",
+        "number": 5.7,
+        "raw": "5.7",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "heading",
+        "text": "Noon shadow of a 1.7 m person",
+        "number": 1.7,
+        "raw": "1.7",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "bars[0]",
+        "text": "5.7 m 21 December",
+        "number": 5.7,
+        "raw": "5.7",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "bars[0]",
+        "text": "5.7 m 21 December",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "bars[1]",
+        "text": "0.85 m 21 June",
+        "number": 0.85,
+        "raw": "0.85",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "shadow",
+        "where": "bars[1]",
+        "text": "0.85 m 21 June",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "seven",
+        "where": "narration[0]",
+        "text": "That's about seven times longer.",
+        "number": 7,
+        "raw": "seven",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "seven",
+        "where": "factCard",
+        "text": "7× longer noon shadow in December than in June",
+        "number": 7,
+        "raw": "7×",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "day",
+        "where": "narration[0]",
+        "text": "The day is short too: 8 hours and 4 minutes of Sun, against 16 hours 22 in June.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "day-dec"
+      },
+      {
+        "sceneId": "day",
+        "where": "narration[0]",
+        "text": "The day is short too: 8 hours and 4 minutes of Sun, against 16 hours 22 in June.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "day-dec"
+      },
+      {
+        "sceneId": "day",
+        "where": "narration[0]",
+        "text": "The day is short too: 8 hours and 4 minutes of Sun, against 16 hours 22 in June.",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "day-jun"
+      },
+      {
+        "sceneId": "day",
+        "where": "narration[0]",
+        "text": "The day is short too: 8 hours and 4 minutes of Sun, against 16 hours 22 in June.",
+        "number": 22,
+        "raw": "22",
+        "matchedFact": "day-jun"
+      },
+      {
+        "sceneId": "day",
+        "where": "chips[0]",
+        "text": "SUN UP 8 H 4 MIN · JUNE 16 H 22 MIN",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "day-dec"
+      },
+      {
+        "sceneId": "day",
+        "where": "chips[0]",
+        "text": "SUN UP 8 H 4 MIN · JUNE 16 H 22 MIN",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "day-dec"
+      },
+      {
+        "sceneId": "day",
+        "where": "chips[0]",
+        "text": "SUN UP 8 H 4 MIN · JUNE 16 H 22 MIN",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "day-jun"
+      },
+      {
+        "sceneId": "day",
+        "where": "chips[0]",
+        "text": "SUN UP 8 H 4 MIN · JUNE 16 H 22 MIN",
+        "number": 22,
+        "raw": "22",
+        "matchedFact": "day-jun"
+      },
+      {
+        "sceneId": "moment",
+        "where": "narration[0]",
+        "text": "The exact solstice is tonight at 9:50, central European time.",
+        "number": 9,
+        "raw": "9:50",
+        "matchedFact": "solstice-pm"
+      },
+      {
+        "sceneId": "moment",
+        "where": "narration[0]",
+        "text": "The exact solstice is tonight at 9:50, central European time.",
+        "number": 50,
+        "raw": "9:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "moment",
+        "where": "chips[0]",
+        "text": "SOLSTICE · 21 DEC · 21:50 CET",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "moment",
+        "where": "chips[0]",
+        "text": "SOLSTICE · 21 DEC · 21:50 CET",
+        "number": 21,
+        "raw": "21:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "moment",
+        "where": "chips[0]",
+        "text": "SOLSTICE · 21 DEC · 21:50 CET",
+        "number": 50,
+        "raw": "21:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Sky School FOLLOW\nFOR MORE\nSKY SCHOOL Computed for 50°N, 15°E · astronomy-engine · Earth photo: Apollo 17, NASA",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "photo-earth"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 17,
+        "raw": "17°",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 63,
+        "raw": "63°",
+        "matchedFact": "noon-jun"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 1.7,
+        "raw": "1.7",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 5.7,
+        "raw": "5.7",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 7,
+        "raw": "seven",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 0.85,
+        "raw": "0.85",
+        "matchedFact": "shadow"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "day-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "day-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "day-jun"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 22,
+        "raw": "22",
+        "matchedFact": "day-jun"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 50,
+        "raw": "21:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 20,
+        "raw": "20:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 50,
+        "raw": "20:50",
+        "matchedFact": "solstice"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "noon-dec"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "photo-earth"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:38:03.928Z",
+    "verdict": "pass",
+    "notes": "Recomputed with astronomy-engine for 50N 15E: noon altitude 16.6 vs 63.4, shadow 3.35x vs 0.50x height, day 8h04 vs 16h22, solstice 20:50 UTC. Noon is worded in the past tense for a 17:00 UTC publish on 21 Dec; solstice still ahead that evening."
+  }
+}

@@ -1,0 +1,586 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "9f339d03958d0314",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 4.227,
+      "sentences": [
+        {
+          "text": "The five longest stays on the Moon.",
+          "start": 0.15,
+          "end": 1.879,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.342
+            },
+            {
+              "w": "five",
+              "start": 0.342,
+              "end": 0.573
+            },
+            {
+              "w": "longest",
+              "start": 0.573,
+              "end": 0.919
+            },
+            {
+              "w": "stays",
+              "start": 0.919,
+              "end": 1.188
+            },
+            {
+              "w": "on",
+              "start": 1.188,
+              "end": 1.341
+            },
+            {
+              "w": "the",
+              "start": 1.341,
+              "end": 1.533
+            },
+            {
+              "w": "Moon.",
+              "start": 1.533,
+              "end": 1.879
+            }
+          ]
+        },
+        {
+          "text": "Apollo 11 didn't make the list.",
+          "start": 2.159,
+          "end": 3.947,
+          "words": [
+            {
+              "w": "Apollo",
+              "start": 2.159,
+              "end": 2.517
+            },
+            {
+              "w": "11",
+              "start": 2.517,
+              "end": 2.696
+            },
+            {
+              "w": "didn't",
+              "start": 2.696,
+              "end": 3.053
+            },
+            {
+              "w": "make",
+              "start": 3.053,
+              "end": 3.322
+            },
+            {
+              "w": "the",
+              "start": 3.322,
+              "end": 3.545
+            },
+            {
+              "w": "list.",
+              "start": 3.545,
+              "end": 3.947
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n5",
+      "audioFile": "voice/n5.wav",
+      "duration": 3.947,
+      "sentences": [
+        {
+          "text": "Number five: Apollo 12, with 31 hours on the surface.",
+          "start": 0.15,
+          "end": 3.667,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.552
+            },
+            {
+              "w": "five:",
+              "start": 0.552,
+              "end": 1.004
+            },
+            {
+              "w": "Apollo",
+              "start": 1.004,
+              "end": 1.406
+            },
+            {
+              "w": "12,",
+              "start": 1.406,
+              "end": 1.758
+            },
+            {
+              "w": "with",
+              "start": 1.758,
+              "end": 2.059
+            },
+            {
+              "w": "31",
+              "start": 2.059,
+              "end": 2.26
+            },
+            {
+              "w": "hours",
+              "start": 2.26,
+              "end": 2.612
+            },
+            {
+              "w": "on",
+              "start": 2.612,
+              "end": 2.813
+            },
+            {
+              "w": "the",
+              "start": 2.813,
+              "end": 3.064
+            },
+            {
+              "w": "surface.",
+              "start": 3.064,
+              "end": 3.667
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n4",
+      "audioFile": "voice/n4.wav",
+      "duration": 3.405,
+      "sentences": [
+        {
+          "text": "Number four: Apollo 14, with 33 hours.",
+          "start": 0.15,
+          "end": 3.125,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.608
+            },
+            {
+              "w": "four:",
+              "start": 0.608,
+              "end": 1.123
+            },
+            {
+              "w": "Apollo",
+              "start": 1.123,
+              "end": 1.581
+            },
+            {
+              "w": "14,",
+              "start": 1.581,
+              "end": 1.981
+            },
+            {
+              "w": "with",
+              "start": 1.981,
+              "end": 2.324
+            },
+            {
+              "w": "33",
+              "start": 2.324,
+              "end": 2.553
+            },
+            {
+              "w": "hours.",
+              "start": 2.553,
+              "end": 3.125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n3",
+      "audioFile": "voice/n3.wav",
+      "duration": 6.158,
+      "sentences": [
+        {
+          "text": "Number three: Apollo 15, at 67 hours.",
+          "start": 0.15,
+          "end": 3.208,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.63
+            },
+            {
+              "w": "three:",
+              "start": 0.63,
+              "end": 1.229
+            },
+            {
+              "w": "Apollo",
+              "start": 1.229,
+              "end": 1.709
+            },
+            {
+              "w": "15,",
+              "start": 1.709,
+              "end": 2.129
+            },
+            {
+              "w": "at",
+              "start": 2.129,
+              "end": 2.369
+            },
+            {
+              "w": "67",
+              "start": 2.369,
+              "end": 2.608
+            },
+            {
+              "w": "hours.",
+              "start": 2.608,
+              "end": 3.208
+            }
+          ]
+        },
+        {
+          "text": "It was the first to bring a car: the lunar rover.",
+          "start": 3.488,
+          "end": 5.878,
+          "words": [
+            {
+              "w": "It",
+              "start": 3.488,
+              "end": 3.635
+            },
+            {
+              "w": "was",
+              "start": 3.635,
+              "end": 3.819
+            },
+            {
+              "w": "the",
+              "start": 3.819,
+              "end": 4.003
+            },
+            {
+              "w": "first",
+              "start": 4.003,
+              "end": 4.26
+            },
+            {
+              "w": "to",
+              "start": 4.26,
+              "end": 4.407
+            },
+            {
+              "w": "bring",
+              "start": 4.407,
+              "end": 4.664
+            },
+            {
+              "w": "a",
+              "start": 4.664,
+              "end": 4.775
+            },
+            {
+              "w": "car:",
+              "start": 4.775,
+              "end": 5.069
+            },
+            {
+              "w": "the",
+              "start": 5.069,
+              "end": 5.253
+            },
+            {
+              "w": "lunar",
+              "start": 5.253,
+              "end": 5.51
+            },
+            {
+              "w": "rover.",
+              "start": 5.51,
+              "end": 5.878
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n2",
+      "audioFile": "voice/n2.wav",
+      "duration": 3.445,
+      "sentences": [
+        {
+          "text": "Number two: Apollo 16, at 71 hours.",
+          "start": 0.15,
+          "end": 3.165,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.642
+            },
+            {
+              "w": "two:",
+              "start": 0.642,
+              "end": 1.135
+            },
+            {
+              "w": "Apollo",
+              "start": 1.135,
+              "end": 1.627
+            },
+            {
+              "w": "16,",
+              "start": 1.627,
+              "end": 2.057
+            },
+            {
+              "w": "at",
+              "start": 2.057,
+              "end": 2.304
+            },
+            {
+              "w": "71",
+              "start": 2.304,
+              "end": 2.55
+            },
+            {
+              "w": "hours.",
+              "start": 2.55,
+              "end": 3.165
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n1",
+      "audioFile": "voice/n1.wav",
+      "duration": 9.074,
+      "sentences": [
+        {
+          "text": "And number one: Apollo 17, almost 75 hours.",
+          "start": 0.15,
+          "end": 3.717,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.457
+            },
+            {
+              "w": "number",
+              "start": 0.457,
+              "end": 0.949
+            },
+            {
+              "w": "one:",
+              "start": 0.949,
+              "end": 1.441
+            },
+            {
+              "w": "Apollo",
+              "start": 1.441,
+              "end": 1.933
+            },
+            {
+              "w": "17,",
+              "start": 1.933,
+              "end": 2.364
+            },
+            {
+              "w": "almost",
+              "start": 2.364,
+              "end": 2.856
+            },
+            {
+              "w": "75",
+              "start": 2.856,
+              "end": 3.102
+            },
+            {
+              "w": "hours.",
+              "start": 3.102,
+              "end": 3.717
+            }
+          ]
+        },
+        {
+          "text": "It left on December 14th, 1972, and was the last Apollo landing.",
+          "start": 3.997,
+          "end": 8.794,
+          "words": [
+            {
+              "w": "It",
+              "start": 3.997,
+              "end": 4.228
+            },
+            {
+              "w": "left",
+              "start": 4.228,
+              "end": 4.575
+            },
+            {
+              "w": "on",
+              "start": 4.575,
+              "end": 4.806
+            },
+            {
+              "w": "December",
+              "start": 4.806,
+              "end": 5.384
+            },
+            {
+              "w": "14th,",
+              "start": 5.384,
+              "end": 5.904
+            },
+            {
+              "w": "1972,",
+              "start": 5.904,
+              "end": 6.424
+            },
+            {
+              "w": "and",
+              "start": 6.424,
+              "end": 6.713
+            },
+            {
+              "w": "was",
+              "start": 6.713,
+              "end": 7.002
+            },
+            {
+              "w": "the",
+              "start": 7.002,
+              "end": 7.291
+            },
+            {
+              "w": "last",
+              "start": 7.291,
+              "end": 7.638
+            },
+            {
+              "w": "Apollo",
+              "start": 7.638,
+              "end": 8.1
+            },
+            {
+              "w": "landing.",
+              "start": 8.1,
+              "end": 8.794
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "eleven",
+      "audioFile": "voice/eleven.wav",
+      "duration": 3.845,
+      "sentences": [
+        {
+          "text": "Apollo 11, the first landing, stayed just 21 hours.",
+          "start": 0.15,
+          "end": 3.565,
+          "words": [
+            {
+              "w": "Apollo",
+              "start": 0.15,
+              "end": 0.558
+            },
+            {
+              "w": "11,",
+              "start": 0.558,
+              "end": 0.915
+            },
+            {
+              "w": "the",
+              "start": 0.915,
+              "end": 1.169
+            },
+            {
+              "w": "first",
+              "start": 1.169,
+              "end": 1.526
+            },
+            {
+              "w": "landing,",
+              "start": 1.526,
+              "end": 2.138
+            },
+            {
+              "w": "stayed",
+              "start": 2.138,
+              "end": 2.546
+            },
+            {
+              "w": "just",
+              "start": 2.546,
+              "end": 2.852
+            },
+            {
+              "w": "21",
+              "start": 2.852,
+              "end": 3.056
+            },
+            {
+              "w": "hours.",
+              "start": 3.056,
+              "end": 3.565
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 1.714,
+      "sentences": [
+        {
+          "text": "Follow for the next five.",
+          "start": 0.15,
+          "end": 1.434,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.461
+            },
+            {
+              "w": "for",
+              "start": 0.461,
+              "end": 0.656
+            },
+            {
+              "w": "the",
+              "start": 0.656,
+              "end": 0.85
+            },
+            {
+              "w": "next",
+              "start": 0.85,
+              "end": 1.084
+            },
+            {
+              "w": "five.",
+              "start": 1.084,
+              "end": 1.434
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

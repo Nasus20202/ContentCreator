@@ -1,0 +1,54 @@
+{
+  "assets": [
+    {
+      "id": "earthrise",
+      "kind": "image",
+      "file": "assets/earthrise.jpg",
+      "sha256": "3263385f29f5f511a4b9cb081d9fbf73e4dbf708ca2d99c823247b675e223ae9",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as08-14-2383/as08-14-2383~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as08-14-2383",
+        "title": "Apollo 8 Mission image, Earth over the horizon of the moon",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:35:45.353Z"
+    },
+    {
+      "id": "earthrise-tall",
+      "kind": "image",
+      "file": "assets/earthrise-tall.jpg",
+      "sha256": "e477a4d6b2a682360244b1d5f55bf861601d128e66ea86a79c4c51b078edec9f",
+      "source": {
+        "provider": "web",
+        "url": "https://images.nasa.gov/details/as08-14-2383",
+        "pageUrl": "https://images.nasa.gov/details/as08-14-2383",
+        "title": "Apollo 8 Earthrise (AS08-14-2383)",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (public domain)",
+        "derivation": "portrait crop"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:47:38.387Z"
+    },
+    {
+      "id": "earthrise-close",
+      "kind": "image",
+      "file": "assets/earthrise-close.jpg",
+      "sha256": "6425f3974c3d5e7fc107e77307770b1be0e42ac9e02a8943385acd23dd604805",
+      "source": {
+        "provider": "web",
+        "url": "https://images.nasa.gov/details/as08-14-2383",
+        "pageUrl": "https://images.nasa.gov/details/as08-14-2383",
+        "title": "Apollo 8 Earthrise (AS08-14-2383)",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (public domain)",
+        "derivation": "tight crop around Earth, Lanczos upscale and light sharpening"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:47:39.173Z"
+    }
+  ]
+}

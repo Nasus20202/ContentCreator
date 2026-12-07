@@ -1,0 +1,90 @@
+{
+  "facts": [
+    {
+      "id": "line",
+      "statement": "At about 63,000 feet (about 19 km), the Armstrong Line, atmospheric pressure (47 mm Hg, about 5-6 percent of sea level) equals the vapour pressure of water at body temperature, so unconfined water such as saliva and tears boils.",
+      "values": [
+        63000,
+        19,
+        47
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf",
+        "title": "Dressing for Altitude",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "blood",
+      "statement": "Contrary to myth, a living person's blood does not boil in a vacuum because blood pressure is high enough, although hypoxia and other threats quickly kill an unprotected human.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf",
+        "title": "Dressing for Altitude",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "test",
+      "statement": "In 1965 a test subject at NASA's Manned Spacecraft Center in a leaking spacesuit stayed conscious for about 14 seconds in a near vacuum; he later reported feeling the water on his tongue begin to boil.",
+      "values": [
+        1965,
+        14
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf",
+        "title": "Why Do We Really Need Pressure Suits?",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "body-temp",
+      "statement": "Normal body temperature is about 37 degrees C; at sea level water boils at 100 degrees C.",
+      "values": [
+        37,
+        100
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf",
+        "title": "Why Do We Really Need Pressure Suits?",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "suit",
+      "statement": "Above 50,000 feet humans must use pressure breathing and a partial or full pressure suit; high-altitude pilots wear such suits.",
+      "values": [
+        50000
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf",
+        "title": "Dressing for Altitude",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "repressurised",
+      "statement": "When the chamber was repressurised, the 1965 test subject regained consciousness.",
+      "values": [
+        1965
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf",
+        "title": "Why Do We Really Need Pressure Suits?",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    }
+  ]
+}

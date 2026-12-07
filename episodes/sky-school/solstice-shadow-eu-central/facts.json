@@ -1,0 +1,154 @@
+{
+  "facts": [
+    {
+      "id": "solstice",
+      "statement": "The December solstice of 2026 is on 21 December at 20:50 UTC (21:50 central European time).",
+      "values": [
+        21,
+        2026,
+        20,
+        50
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine rise/set and hour angle, 50N 15E",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "library": "astronomy-engine"
+        }
+      }
+    },
+    {
+      "id": "day-dec",
+      "statement": "On 21 December 2026 at 50N 15E the Sun is above the horizon for 8 hours 4 minutes (484 min).",
+      "values": [
+        21,
+        8,
+        4,
+        50
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine rise/set and hour angle, 50N 15E",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "library": "astronomy-engine"
+        }
+      }
+    },
+    {
+      "id": "day-jun",
+      "statement": "On 21 June 2026 at 50N 15E the Sun is above the horizon for 16 hours 22 minutes (982 min), about twice the December figure.",
+      "values": [
+        21,
+        16,
+        22,
+        50,
+        2
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine rise/set and hour angle, 50N 15E",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "library": "astronomy-engine"
+        }
+      }
+    },
+    {
+      "id": "noon-dec",
+      "statement": "At local noon on 21 December 2026 the Sun at 50N 15E stands about 17 degrees high (16.6); noon there falls close to 11:58 central European time.",
+      "values": [
+        17,
+        16.6,
+        50,
+        21
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine rise/set and hour angle, 50N 15E",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "library": "astronomy-engine"
+        }
+      }
+    },
+    {
+      "id": "noon-jun",
+      "statement": "At local noon on 21 June 2026 the Sun at 50N 15E stands about 63 degrees high (63.4).",
+      "values": [
+        63,
+        63.4,
+        50,
+        21
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine rise/set and hour angle, 50N 15E",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "library": "astronomy-engine"
+        }
+      }
+    },
+    {
+      "id": "shadow",
+      "statement": "On flat ground the noon shadow is 3.35 times your height on 21 December and 0.50 times your height on 21 June at 50N, so about seven times longer. For a person 1.7 m tall: about 5.7 m against 0.85 m.",
+      "values": [
+        3.35,
+        3,
+        0.5,
+        7,
+        1.7,
+        5.7,
+        0.85,
+        50
+      ],
+      "source": {
+        "type": "computed",
+        "method": "shadow = height / tan(altitude)",
+        "inputs": {
+          "alt_dec": 16.6,
+          "alt_jun": 63.4,
+          "height_m": 1.7
+        }
+      }
+    },
+    {
+      "id": "solstice-pm",
+      "statement": "21:50 central European time on 21 December is 9:50 in the evening.",
+      "values": [
+        9,
+        50
+      ],
+      "source": {
+        "type": "computed",
+        "method": "12-hour clock",
+        "inputs": {
+          "cet": "21:50"
+        }
+      }
+    },
+    {
+      "id": "photo-earth",
+      "statement": "The Earth photograph was taken by the Apollo 17 crew on 7 December 1972.",
+      "values": [
+        17,
+        7,
+        1972
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/as17-148-22727",
+        "title": "Apollo 17 view of Earth",
+        "publisher": "NASA",
+        "accessed": "2026-12-07"
+      }
+    }
+  ]
+}
