@@ -1,0 +1,184 @@
+{
+  "checkedAt": "2026-12-07T19:24:05.840Z",
+  "planHash": "376232f995430361",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "dart",
+        "where": "narration[0]",
+        "text": "In 2022, NASA's DART spacecraft crashed into Dimorphos on purpose.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "impact"
+      },
+      {
+        "sceneId": "dart",
+        "where": "narration[1]",
+        "text": "It cut the asteroid's orbit around its bigger partner by 33 minutes.",
+        "number": 33,
+        "raw": "33",
+        "matchedFact": "impact"
+      },
+      {
+        "sceneId": "dart",
+        "where": "chips[0]",
+        "text": "DART'S VIEW · SEPTEMBER 2022",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "impact"
+      },
+      {
+        "sceneId": "dart",
+        "where": "chips[1]",
+        "text": "ORBIT SHORTENED BY 33 MINUTES",
+        "number": 33,
+        "raw": "33",
+        "matchedFact": "impact"
+      },
+      {
+        "sceneId": "hera",
+        "where": "chips[0]",
+        "text": "HERA'S VIEW · NOVEMBER 2026",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "arrival"
+      },
+      {
+        "sceneId": "crater",
+        "where": "narration[1]",
+        "text": "It stretches across the whole width of an asteroid 151 metres wide.",
+        "number": 151,
+        "raw": "151",
+        "matchedFact": "sizes"
+      },
+      {
+        "sceneId": "crater",
+        "where": "chips[1]",
+        "text": "DIMORPHOS · 151 M WIDE",
+        "number": 151,
+        "raw": "151",
+        "matchedFact": "sizes"
+      },
+      {
+        "sceneId": "next",
+        "where": "narration[0]",
+        "text": "Hera was due to move in to about 13 kilometres this month.",
+        "number": 13,
+        "raw": "13",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "next",
+        "where": "narration[1]",
+        "text": "In January, it plans to release two shoebox-sized satellites.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[0]",
+        "text": "DECEMBER: AS CLOSE AS 13 KM",
+        "number": 13,
+        "raw": "13",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[1]",
+        "text": "JANUARY 2027: TWO CUBESATS",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "next",
+        "where": "chips[1]",
+        "text": "JANUARY 2027: TWO CUBESATS",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "impact"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 151,
+        "raw": "151",
+        "matchedFact": "sizes"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 33,
+        "raw": "33",
+        "matchedFact": "impact"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "crater"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 13,
+        "raw": "13",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "next"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "crater"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "impact"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:24:06.622Z",
+    "verdict": "pass",
+    "notes": "Re-checked after visual re-framing; narration and numbers match the same ESA/NASA facts and computations as the first review. Chip wording changes add no new claim."
+  }
+}

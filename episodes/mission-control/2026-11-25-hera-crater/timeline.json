@@ -1,0 +1,790 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "a921a7afbd6cb84b",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 2.943,
+      "sentences": [
+        {
+          "text": "We hit an asteroid, and now we've seen the damage.",
+          "start": 0.15,
+          "end": 2.663,
+          "words": [
+            {
+              "w": "We",
+              "start": 0.15,
+              "end": 0.305
+            },
+            {
+              "w": "hit",
+              "start": 0.305,
+              "end": 0.498
+            },
+            {
+              "w": "an",
+              "start": 0.498,
+              "end": 0.653
+            },
+            {
+              "w": "asteroid,",
+              "start": 0.653,
+              "end": 1.155
+            },
+            {
+              "w": "and",
+              "start": 1.155,
+              "end": 1.348
+            },
+            {
+              "w": "now",
+              "start": 1.348,
+              "end": 1.542
+            },
+            {
+              "w": "we've",
+              "start": 1.542,
+              "end": 1.812
+            },
+            {
+              "w": "seen",
+              "start": 1.812,
+              "end": 2.044
+            },
+            {
+              "w": "the",
+              "start": 2.044,
+              "end": 2.237
+            },
+            {
+              "w": "damage.",
+              "start": 2.237,
+              "end": 2.663
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "dart",
+      "audioFile": "voice/dart.wav",
+      "duration": 9.131,
+      "sentences": [
+        {
+          "text": "In 2022, NASA's DART spacecraft crashed into Dimorphos on purpose.",
+          "start": 0.15,
+          "end": 4.703,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.375
+            },
+            {
+              "w": "2022,",
+              "start": 0.375,
+              "end": 0.881
+            },
+            {
+              "w": "NASA's",
+              "start": 0.881,
+              "end": 1.33
+            },
+            {
+              "w": "DART",
+              "start": 1.33,
+              "end": 1.668
+            },
+            {
+              "w": "spacecraft",
+              "start": 1.668,
+              "end": 2.342
+            },
+            {
+              "w": "crashed",
+              "start": 2.342,
+              "end": 2.848
+            },
+            {
+              "w": "into",
+              "start": 2.848,
+              "end": 3.185
+            },
+            {
+              "w": "Dimorphos",
+              "start": 3.185,
+              "end": 3.804
+            },
+            {
+              "w": "on",
+              "start": 3.804,
+              "end": 4.029
+            },
+            {
+              "w": "purpose.",
+              "start": 4.029,
+              "end": 4.703
+            }
+          ]
+        },
+        {
+          "text": "It cut the asteroid's orbit around its bigger partner by 33 minutes.",
+          "start": 4.983,
+          "end": 8.851,
+          "words": [
+            {
+              "w": "It",
+              "start": 4.983,
+              "end": 5.169
+            },
+            {
+              "w": "cut",
+              "start": 5.169,
+              "end": 5.402
+            },
+            {
+              "w": "the",
+              "start": 5.402,
+              "end": 5.635
+            },
+            {
+              "w": "asteroid's",
+              "start": 5.635,
+              "end": 6.195
+            },
+            {
+              "w": "orbit",
+              "start": 6.195,
+              "end": 6.521
+            },
+            {
+              "w": "around",
+              "start": 6.521,
+              "end": 6.894
+            },
+            {
+              "w": "its",
+              "start": 6.894,
+              "end": 7.127
+            },
+            {
+              "w": "bigger",
+              "start": 7.127,
+              "end": 7.499
+            },
+            {
+              "w": "partner",
+              "start": 7.499,
+              "end": 7.919
+            },
+            {
+              "w": "by",
+              "start": 7.919,
+              "end": 8.105
+            },
+            {
+              "w": "33",
+              "start": 8.105,
+              "end": 8.291
+            },
+            {
+              "w": "minutes.",
+              "start": 8.291,
+              "end": 8.851
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "hera",
+      "audioFile": "voice/hera.wav",
+      "duration": 4.042,
+      "sentences": [
+        {
+          "text": "Now Europe's Hera spacecraft has arrived to inspect the crash site.",
+          "start": 0.15,
+          "end": 3.762,
+          "words": [
+            {
+              "w": "Now",
+              "start": 0.15,
+              "end": 0.373
+            },
+            {
+              "w": "Europe's",
+              "start": 0.373,
+              "end": 0.819
+            },
+            {
+              "w": "Hera",
+              "start": 0.819,
+              "end": 1.086
+            },
+            {
+              "w": "spacecraft",
+              "start": 1.086,
+              "end": 1.622
+            },
+            {
+              "w": "has",
+              "start": 1.622,
+              "end": 1.845
+            },
+            {
+              "w": "arrived",
+              "start": 1.845,
+              "end": 2.246
+            },
+            {
+              "w": "to",
+              "start": 2.246,
+              "end": 2.424
+            },
+            {
+              "w": "inspect",
+              "start": 2.424,
+              "end": 2.826
+            },
+            {
+              "w": "the",
+              "start": 2.826,
+              "end": 3.049
+            },
+            {
+              "w": "crash",
+              "start": 3.049,
+              "end": 3.361
+            },
+            {
+              "w": "site.",
+              "start": 3.361,
+              "end": 3.762
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "crater",
+      "audioFile": "voice/crater.wav",
+      "duration": 9.828,
+      "sentences": [
+        {
+          "text": "The side that was hit is now flattened into a crater the size of a sports stadium.",
+          "start": 0.15,
+          "end": 4.668,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.371
+            },
+            {
+              "w": "side",
+              "start": 0.371,
+              "end": 0.637
+            },
+            {
+              "w": "that",
+              "start": 0.637,
+              "end": 0.903
+            },
+            {
+              "w": "was",
+              "start": 0.903,
+              "end": 1.124
+            },
+            {
+              "w": "hit",
+              "start": 1.124,
+              "end": 1.346
+            },
+            {
+              "w": "is",
+              "start": 1.346,
+              "end": 1.523
+            },
+            {
+              "w": "now",
+              "start": 1.523,
+              "end": 1.745
+            },
+            {
+              "w": "flattened",
+              "start": 1.745,
+              "end": 2.232
+            },
+            {
+              "w": "into",
+              "start": 2.232,
+              "end": 2.498
+            },
+            {
+              "w": "a",
+              "start": 2.498,
+              "end": 2.63
+            },
+            {
+              "w": "crater",
+              "start": 2.63,
+              "end": 2.985
+            },
+            {
+              "w": "the",
+              "start": 2.985,
+              "end": 3.206
+            },
+            {
+              "w": "size",
+              "start": 3.206,
+              "end": 3.472
+            },
+            {
+              "w": "of",
+              "start": 3.472,
+              "end": 3.649
+            },
+            {
+              "w": "a",
+              "start": 3.649,
+              "end": 3.782
+            },
+            {
+              "w": "sports",
+              "start": 3.782,
+              "end": 4.136
+            },
+            {
+              "w": "stadium.",
+              "start": 4.136,
+              "end": 4.668
+            }
+          ]
+        },
+        {
+          "text": "It stretches across the whole width of an asteroid 151 metres wide.",
+          "start": 4.948,
+          "end": 9.548,
+          "words": [
+            {
+              "w": "It",
+              "start": 4.948,
+              "end": 5.172
+            },
+            {
+              "w": "stretches",
+              "start": 5.172,
+              "end": 5.789
+            },
+            {
+              "w": "across",
+              "start": 5.789,
+              "end": 6.238
+            },
+            {
+              "w": "the",
+              "start": 6.238,
+              "end": 6.519
+            },
+            {
+              "w": "whole",
+              "start": 6.519,
+              "end": 6.911
+            },
+            {
+              "w": "width",
+              "start": 6.911,
+              "end": 7.304
+            },
+            {
+              "w": "of",
+              "start": 7.304,
+              "end": 7.528
+            },
+            {
+              "w": "an",
+              "start": 7.528,
+              "end": 7.753
+            },
+            {
+              "w": "asteroid",
+              "start": 7.753,
+              "end": 8.314
+            },
+            {
+              "w": "151",
+              "start": 8.314,
+              "end": 8.594
+            },
+            {
+              "w": "metres",
+              "start": 8.594,
+              "end": 9.043
+            },
+            {
+              "w": "wide.",
+              "start": 9.043,
+              "end": 9.548
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "tumble",
+      "audioFile": "voice/tumble.wav",
+      "duration": 2.006,
+      "sentences": [
+        {
+          "text": "It's also tumbling chaotically.",
+          "start": 0.15,
+          "end": 1.726,
+          "words": [
+            {
+              "w": "It's",
+              "start": 0.15,
+              "end": 0.399
+            },
+            {
+              "w": "also",
+              "start": 0.399,
+              "end": 0.648
+            },
+            {
+              "w": "tumbling",
+              "start": 0.648,
+              "end": 1.063
+            },
+            {
+              "w": "chaotically.",
+              "start": 1.063,
+              "end": 1.726
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "boulders",
+      "audioFile": "voice/boulders.wav",
+      "duration": 3.704,
+      "sentences": [
+        {
+          "text": "And hundreds of boulders, a few metres each, are orbiting the pair.",
+          "start": 0.15,
+          "end": 3.424,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.34
+            },
+            {
+              "w": "hundreds",
+              "start": 0.34,
+              "end": 0.721
+            },
+            {
+              "w": "of",
+              "start": 0.721,
+              "end": 0.873
+            },
+            {
+              "w": "boulders,",
+              "start": 0.873,
+              "end": 1.368
+            },
+            {
+              "w": "a",
+              "start": 1.368,
+              "end": 1.482
+            },
+            {
+              "w": "few",
+              "start": 1.482,
+              "end": 1.673
+            },
+            {
+              "w": "metres",
+              "start": 1.673,
+              "end": 1.977
+            },
+            {
+              "w": "each,",
+              "start": 1.977,
+              "end": 2.32
+            },
+            {
+              "w": "are",
+              "start": 2.32,
+              "end": 2.51
+            },
+            {
+              "w": "orbiting",
+              "start": 2.51,
+              "end": 2.891
+            },
+            {
+              "w": "the",
+              "start": 2.891,
+              "end": 3.081
+            },
+            {
+              "w": "pair.",
+              "start": 3.081,
+              "end": 3.424
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 4.116,
+      "sentences": [
+        {
+          "text": "These measurements could turn a one-off test into a way to defend Earth.",
+          "start": 0.15,
+          "end": 3.836,
+          "words": [
+            {
+              "w": "These",
+              "start": 0.15,
+              "end": 0.447
+            },
+            {
+              "w": "measurements",
+              "start": 0.447,
+              "end": 1.04
+            },
+            {
+              "w": "could",
+              "start": 1.04,
+              "end": 1.336
+            },
+            {
+              "w": "turn",
+              "start": 1.336,
+              "end": 1.591
+            },
+            {
+              "w": "a",
+              "start": 1.591,
+              "end": 1.718
+            },
+            {
+              "w": "one-off",
+              "start": 1.718,
+              "end": 2.057
+            },
+            {
+              "w": "test",
+              "start": 2.057,
+              "end": 2.311
+            },
+            {
+              "w": "into",
+              "start": 2.311,
+              "end": 2.565
+            },
+            {
+              "w": "a",
+              "start": 2.565,
+              "end": 2.692
+            },
+            {
+              "w": "way",
+              "start": 2.692,
+              "end": 2.904
+            },
+            {
+              "w": "to",
+              "start": 2.904,
+              "end": 3.074
+            },
+            {
+              "w": "defend",
+              "start": 3.074,
+              "end": 3.413
+            },
+            {
+              "w": "Earth.",
+              "start": 3.413,
+              "end": 3.836
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "next",
+      "audioFile": "voice/next.wav",
+      "duration": 7.702,
+      "sentences": [
+        {
+          "text": "Hera was due to move in to about 13 kilometres this month.",
+          "start": 0.15,
+          "end": 3.548,
+          "words": [
+            {
+              "w": "Hera",
+              "start": 0.15,
+              "end": 0.429
+            },
+            {
+              "w": "was",
+              "start": 0.429,
+              "end": 0.662
+            },
+            {
+              "w": "due",
+              "start": 0.662,
+              "end": 0.895
+            },
+            {
+              "w": "to",
+              "start": 0.895,
+              "end": 1.081
+            },
+            {
+              "w": "move",
+              "start": 1.081,
+              "end": 1.36
+            },
+            {
+              "w": "in",
+              "start": 1.36,
+              "end": 1.547
+            },
+            {
+              "w": "to",
+              "start": 1.547,
+              "end": 1.733
+            },
+            {
+              "w": "about",
+              "start": 1.733,
+              "end": 2.059
+            },
+            {
+              "w": "13",
+              "start": 2.059,
+              "end": 2.245
+            },
+            {
+              "w": "kilometres",
+              "start": 2.245,
+              "end": 2.804
+            },
+            {
+              "w": "this",
+              "start": 2.804,
+              "end": 3.083
+            },
+            {
+              "w": "month.",
+              "start": 3.083,
+              "end": 3.548
+            }
+          ]
+        },
+        {
+          "text": "In January, it plans to release two shoebox-sized satellites.",
+          "start": 3.828,
+          "end": 7.422,
+          "words": [
+            {
+              "w": "In",
+              "start": 3.828,
+              "end": 4.023
+            },
+            {
+              "w": "January,",
+              "start": 4.023,
+              "end": 4.605
+            },
+            {
+              "w": "it",
+              "start": 4.605,
+              "end": 4.8
+            },
+            {
+              "w": "plans",
+              "start": 4.8,
+              "end": 5.139
+            },
+            {
+              "w": "to",
+              "start": 5.139,
+              "end": 5.334
+            },
+            {
+              "w": "release",
+              "start": 5.334,
+              "end": 5.771
+            },
+            {
+              "w": "two",
+              "start": 5.771,
+              "end": 6.013
+            },
+            {
+              "w": "shoebox-sized",
+              "start": 6.013,
+              "end": 6.693
+            },
+            {
+              "w": "satellites.",
+              "start": 6.693,
+              "end": 7.422
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 1.763,
+      "sentences": [
+        {
+          "text": "Follow for what they find.",
+          "start": 0.15,
+          "end": 1.483,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.464
+            },
+            {
+              "w": "for",
+              "start": 0.464,
+              "end": 0.66
+            },
+            {
+              "w": "what",
+              "start": 0.66,
+              "end": 0.895
+            },
+            {
+              "w": "they",
+              "start": 0.895,
+              "end": 1.13
+            },
+            {
+              "w": "find.",
+              "start": 1.13,
+              "end": 1.483
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

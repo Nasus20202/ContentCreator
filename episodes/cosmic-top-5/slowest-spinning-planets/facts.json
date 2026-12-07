@@ -1,0 +1,146 @@
+{
+  "facts": [
+    {
+      "id": "ranking",
+      "statement": "Ranked by sidereal rotation period (one full spin), the five slowest-spinning of the eight planets are: Venus 5832.5 h, Mercury 1407.6 h, Mars 24.6 h, Earth 23.9 h, Uranus 17.2 h. The others spin faster: Neptune 16.1 h, Saturn 10.7 h, Jupiter 9.9 h.",
+      "values": [
+        5,
+        8,
+        5832.5,
+        1407.6,
+        24.6,
+        23.9,
+        17.2,
+        16.1,
+        10.7,
+        9.9
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+        "title": "Planetary Fact Sheet - Metric",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "uranus",
+      "statement": "Uranus rotates once in 17.2 hours (retrograde); its tilt (obliquity) is 97.8 degrees.",
+      "values": [
+        17.2,
+        17,
+        97.8,
+        98
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+        "title": "Planetary Fact Sheet - Metric",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "earth",
+      "statement": "Earth rotates once in 23.9 hours (sidereal), while its day, noon to noon, is 24.0 hours.",
+      "values": [
+        23.9,
+        24
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+        "title": "Planetary Fact Sheet - Metric",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "mars",
+      "statement": "Mars rotates once in 24.6 hours.",
+      "values": [
+        24.6
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+        "title": "Planetary Fact Sheet - Metric",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "mercury",
+      "statement": "Mercury rotates once in 1407.6 hours; its day (noon to noon) is 4222.6 hours; its year is 88.0 days.",
+      "values": [
+        1407.6,
+        4222.6,
+        88
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+        "title": "Planetary Fact Sheet - Metric",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "venus",
+      "statement": "Venus rotates once in 5832.5 hours, backwards (retrograde); its year (orbital period) is 224.7 days; its day, noon to noon, is 2802.0 hours.",
+      "values": [
+        5832.5,
+        224.7,
+        225,
+        2802
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+        "title": "Planetary Fact Sheet - Metric",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "days",
+      "statement": "Rotation periods in days: Mercury 1407.6 h = 58.65 days (about 59); Venus 5832.5 h = 243.0 days. Mercury's solar day 4222.6 h = 175.9 days (about 176); Venus's solar day 2802.0 h = 116.75 days (about 117).",
+      "values": [
+        58.6,
+        59,
+        243,
+        176,
+        117,
+        24
+      ],
+      "source": {
+        "type": "computed",
+        "method": "hours / 24",
+        "inputs": {
+          "mercury_h": 1407.6,
+          "venus_h": 5832.5,
+          "mercury_solar_h": 4222.6,
+          "venus_solar_h": 2802
+        }
+      }
+    },
+    {
+      "id": "order",
+      "statement": "Countdown positions 5, 4, 3, 2, 1 follow the rotation periods in the NASA fact sheet; the comparison shows one spin against one year.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": {
+        "type": "computed",
+        "method": "sort planets by sidereal rotation period, descending",
+        "inputs": {
+          "source": "ranking"
+        }
+      }
+    }
+  ]
+}

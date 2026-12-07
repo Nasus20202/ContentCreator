@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-07T19:27:31.248Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-17T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "bfd03d103999396d4ac71aae6902c36edf52ad85d9e8da764ea0f37e12d09d15",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #orbit",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-17T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "In orbit, you hit the brakes to catch up 🛰️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "In orbit, you hit the brakes to catch up 🛰️\n\nChasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #orbit",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-17T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "In orbit, you hit the brakes to catch up 🛰️\n\nChasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet\nNASA, Introduction to Space Shuttle Rendezvous\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #orbit",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-17T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T19:29:59.892Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-17T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "bfd03d103999396d4ac71aae6902c36edf52ad85d9e8da764ea0f37e12d09d15",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170944ecfdc19052e95d85",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #orbit",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-17T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/brake-to-catch-up-bfd03d10.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "In orbit, you hit the brakes to catch up 🛰️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170945ecfdc19052e9613a",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "In orbit, you hit the brakes to catch up 🛰️\n\nChasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #orbit",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-17T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/brake-to-catch-up-bfd03d10.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b17094692dfa1049050c776",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "In orbit, you hit the brakes to catch up 🛰️\n\nChasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet\nNASA, Introduction to Space Shuttle Rendezvous\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #orbit",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-17T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/brake-to-catch-up-bfd03d10.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/brake-to-catch-up-bfd03d10.mp4"
+      }
+    }
+  ]
+}

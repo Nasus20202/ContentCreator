@@ -1,0 +1,293 @@
+{
+  "episodeId": "cosmic-top-5-slowest-spinning-planets",
+  "series": "cosmic-top-5",
+  "title": "Cosmic Top 5 · Slowest-spinning planets",
+  "badge": "Cosmic Top 5 · Slowest spins",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.08
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "The five slowest-spinning planets.",
+        "Ranked by the time one full turn takes."
+      ],
+      "factIds": [
+        "ranking"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "mars",
+        "zoom": [
+          1,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Cosmic Top 5",
+        "title": "The slowest spins",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "n5",
+      "narration": [
+        "Number five: Uranus, 17.2 hours.",
+        "It rolls around the Sun tipped on its side."
+      ],
+      "factIds": [
+        "uranus",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#5 · URANUS · 17.2 HOURS",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "uranus",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n4",
+      "narration": [
+        "Number four: Earth, 23.9 hours, not quite 24."
+      ],
+      "factIds": [
+        "earth",
+        "ranking",
+        "order"
+      ],
+      "chips": [
+        {
+          "text": "#4 · EARTH · 23.9 HOURS",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "earth",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n3",
+      "narration": [
+        "Number three: Mars, 24.6 hours, only slightly slower than us."
+      ],
+      "factIds": [
+        "mars",
+        "earth",
+        "ranking",
+        "order"
+      ],
+      "chips": [
+        {
+          "text": "#3 · MARS · 24.6 HOURS",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "mars",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n2",
+      "narration": [
+        "Number two: Mercury.",
+        "One turn takes about 59 Earth days."
+      ],
+      "factIds": [
+        "mercury",
+        "days",
+        "ranking",
+        "order"
+      ],
+      "chips": [
+        {
+          "text": "#2 · MERCURY · ABOUT 59 DAYS",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "mercury",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n1",
+      "narration": [
+        "And number one: Venus.",
+        "One turn takes 243 Earth days, and it spins backwards."
+      ],
+      "factIds": [
+        "venus",
+        "days",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#1 · VENUS · 243 DAYS",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "venus",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "twist",
+      "narration": [
+        "Venus circles the Sun in about 225 days.",
+        "So it finishes a whole year before it finishes one turn."
+      ],
+      "factIds": [
+        "venus",
+        "days",
+        "order"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Venus",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "One full spin",
+            "value": 243,
+            "display": "243 days"
+          },
+          {
+            "label": "One year",
+            "value": 224.7,
+            "display": "224.7 days"
+          }
+        ],
+        "note": "Earth days · NASA planetary fact sheet"
+      }
+    },
+    {
+      "id": "catch",
+      "narration": [
+        "One catch: sunrise to sunrise is a different clock.",
+        "By that measure, Mercury wins, with about 176 days."
+      ],
+      "factIds": [
+        "mercury",
+        "venus",
+        "days"
+      ],
+      "chips": [
+        {
+          "text": "NOON TO NOON: MERCURY ≈ 176 DAYS",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "mercury",
+        "zoom": [
+          1.15,
+          1.3
+        ],
+        "focus": [
+          0.5,
+          0.4
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for the next five."
+      ],
+      "factIds": [
+        "ranking"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Cosmic Top 5",
+        "cta": "FOLLOW\nFOR THE\nNEXT FIVE",
+        "footnote": "Rotation periods: NASA NSSDCA planetary fact sheet"
+      }
+    }
+  ],
+  "post": {
+    "title": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐",
+    "description": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#top5",
+      "#planets",
+      "#venus"
+    ]
+  }
+}

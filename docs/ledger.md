@@ -7,8 +7,10 @@
 | [cosmic-top-5-2026-11-24-farthest](../episodes/cosmic-top-5/2026-11-24-farthest/README.md) | cosmic-top-5 | approved | The 5 farthest things humans have ever built 🚀 | youtube, tiktok, instagram | — |
 | [cosmic-top-5-biggest-moons](../episodes/cosmic-top-5/biggest-moons/README.md) | cosmic-top-5 | published | The 5 biggest moons: two are wider than a planet 🌕🪐 | youtube, tiktok, instagram | — |
 | [cosmic-top-5-fastest-spacecraft](../episodes/cosmic-top-5/fastest-spacecraft/README.md) | cosmic-top-5 | published | The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️ | youtube, tiktok, instagram | — |
+| [cosmic-top-5-slowest-spinning-planets](../episodes/cosmic-top-5/slowest-spinning-planets/README.md) | cosmic-top-5 | published | The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐 | youtube, tiktok, instagram | — |
 | [mission-control-2026-11-09-escapade](../episodes/mission-control/2026-11-09-escapade/README.md) | mission-control | approved | Two NASA probes just slingshotted past Earth toward Mars 🔴 | youtube, tiktok, instagram | — |
 | [mission-control-2026-11-14-starship-catch](../episodes/mission-control/2026-11-14-starship-catch/README.md) | mission-control | approved | SpaceX just caught a Starship spaceship with its tower 🦾🚀 | youtube, tiktok, instagram | — |
+| [mission-control-2026-11-25-hera-crater](../episodes/mission-control/2026-11-25-hera-crater/README.md) | mission-control | published | We hit an asteroid. Now we can see the crater ☄️🛰️ | youtube, tiktok, instagram | — |
 | [mission-control-2026-12-03-europa-clipper-earth-flyby](../episodes/mission-control/2026-12-03-europa-clipper-earth-flyby/README.md) | mission-control | published | A Jupiter spacecraft flies past Earth on 3 December 🛰️🌍 | youtube, tiktok, instagram | — |
 | [mission-control-2026-12-09-bepicolombo-separation](../episodes/mission-control/2026-12-09-bepicolombo-separation/README.md) | mission-control | published | Tonight, BepiColombo is due to split into two orbiters at Mercury 🛰️ | youtube, tiktok, instagram | — |
 | [one-shot-artemis-earth](../episodes/one-shot/artemis-earth/README.md) | one-shot | approved | Earth, photographed from behind the Moon 🌍🌘 | youtube, tiktok, instagram | — |
@@ -33,6 +35,7 @@
 | [sky-this-week-2026-12-21-eu-central](../episodes/sky-this-week/2026-12-21-eu-central/README.md) | sky-this-week | published | The closest full Moon of 2026 rises on Christmas Eve 🌕 | — | — |
 | [sky-this-week-2027-01-04-eu-central](../episodes/sky-this-week/2027-01-04-eu-central/README.md) | sky-this-week | published | The Quadrantids peak this weekend — but timing matters 🌠 | — | — |
 | [sky-tonight-2026-12-13-eu-central](../episodes/sky-tonight/2026-12-13-eu-central/README.md) | sky-tonight | published | Tonight: the Geminids peak, and the Moon stays away 🌠 | youtube, tiktok, instagram | — |
+| [weird-physics-brake-to-catch-up](../episodes/weird-physics/brake-to-catch-up/README.md) | weird-physics | published | In orbit, you hit the brakes to catch up 🛰️ | youtube, tiktok, instagram | — |
 | [weird-physics-equator-weight](../episodes/weird-physics/equator-weight/README.md) | weird-physics | published | You weigh less at the equator ⚖️🌍 | youtube, tiktok, instagram | — |
 | [weird-physics-gps-clocks](../episodes/weird-physics/gps-clocks/README.md) | weird-physics | published | Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️ | youtube, tiktok, instagram | — |
 | [weird-physics-gravity-tunnel](../episodes/weird-physics/gravity-tunnel/README.md) | weird-physics | approved | Jump into a tunnel through Earth: 42 minutes to the other side 🕳️🌍 | youtube, tiktok, instagram | — |

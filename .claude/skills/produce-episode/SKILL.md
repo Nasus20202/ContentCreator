@@ -43,7 +43,7 @@ Drive the pipeline stage by stage. After every command, read its output; on fail
 ## 7. Hand off
 
 - `pnpm -s cc report <id>`.
-- Approve (owner's decision 2026-12-04, `autoApprove` is true): once your fact-check and QA reviews have passed on this exact render, `pnpm -s cc approve <id> --actor claude --by "Claude"`. If anything is uncertain (facts you couldn't fully confirm, licence doubts, things stills can't show), leave it for the owner instead and add it to `TODO.md` ("Needs the owner").
+- Approve (owner's decision 2026-12-04, `autoApprove` is true): once your fact-check and QA reviews have passed on this exact render, `pnpm -s cc approve <id> --actor claude --by "Claude"`. If anything is uncertain (facts you couldn't fully confirm, things stills can't show), leave it for the owner instead and add it to `TODO.md` ("Needs the owner").
 - Tell the user: the video path (`episodes/<series>/<slug>/build/video.mp4`), sent with SendUserFile when they are on the phone, the script, the decisions you made, anything you are unsure about, and whether you approved it.
 - Commit the episode records (not `build/`) with a conventional message, e.g. `feat(episode): sky-this-week 2026-11-16 eu-central`, if the user wants commits.
 

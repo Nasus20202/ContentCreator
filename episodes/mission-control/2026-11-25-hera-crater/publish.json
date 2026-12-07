@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-07T19:27:29.669Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-16T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "f6aa13f19839ce44ba7b268eb0eb553c1067ef0595ded2e85562b254b5141718",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.\n\n#space #esa #nasa #spaceexploration #science #asteroid #planetarydefense",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-16T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "We hit an asteroid. Now we can see the crater ☄️🛰️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "We hit an asteroid. Now we can see the crater ☄️🛰️\n\nIn September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.\n\n#space #esa #nasa #spaceexploration #science #asteroid #planetarydefense",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-16T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "We hit an asteroid. Now we can see the crater ☄️🛰️\n\nIn September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA\nESA\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.\n\n#space #esa #nasa #spaceexploration #science #asteroid #planetarydefense",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-16T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T19:29:44.553Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-16T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "f6aa13f19839ce44ba7b268eb0eb553c1067ef0595ded2e85562b254b5141718",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170935ecfdc19052e9497f",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.\n\n#space #esa #nasa #spaceexploration #science #asteroid #planetarydefense",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-16T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-11-25-hera-crater-f6aa13f1.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "We hit an asteroid. Now we can see the crater ☄️🛰️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170936bfc51c0582ed55e0",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "We hit an asteroid. Now we can see the crater ☄️🛰️\n\nIn September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.\n\n#space #esa #nasa #spaceexploration #science #asteroid #planetarydefense",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-16T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-11-25-hera-crater-f6aa13f1.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b17093692dfa1049050ae55",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "We hit an asteroid. Now we can see the crater ☄️🛰️\n\nIn September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA\nESA\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.\n\n#space #esa #nasa #spaceexploration #science #asteroid #planetarydefense",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-16T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-11-25-hera-crater-f6aa13f1.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-11-25-hera-crater-f6aa13f1.mp4"
+      }
+    }
+  ]
+}

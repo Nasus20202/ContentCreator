@@ -14,15 +14,20 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 - [ ] **Gaia One Shot (Sat 12 Dec)** uses ESA images under CC BY-SA 3.0 IGO (the Hera image was dropped: ESA Standard
       Licence, no commercial use). The outro says "one photo a week" over a data map.
 
+- [ ] **Hera (Wed 16 Dec)** uses ESA Hera images under the non-commercial ESA Standard Licence; a claim or takedown
+      is possible. The close-ups are soft (small source). Also watch the other two new videos (15 and 17 Dec) for
+      motion, voice and music.
+
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
+- 15–17 Dec submitted 2026-12-07 (17:00 UTC), so the queue runs to 17 Dec.
 - Full from 5 to 14 Dec on all three platforms (30 posts, checked in Buffer 2026-12-04), 17:00 UTC except Sky Tonight
   Geminids (Sun 13 Dec, 15:00 UTC). Geminids radiant, Sky This Week Dec 14 and Sky Tonight are the original renders,
   published with `--cover-at 1`.
-- [ ] **Fill 15 Dec onward** as slots free up. Next: Sky This Week Dec 21 goes on Fri 18 Dec (schedule from 8 Dec).
+- [ ] **Fill 18 Dec onward** as slots free up. Next: Sky This Week Dec 21 goes on Fri 18 Dec (schedule from 8 Dec).
 - [ ] **Approved, waiting for the 10-day window:** Sky This Week Dec 21 (Fri 18 Dec), Sky This Week Jan 4 (Fri 1 Jan),
       Mars opposition (Mon 15 Feb, needs a re-render and new approval). Publish older renders with `--cover-at 1`.
-- [ ] **Produce videos for 15 Dec onward** (weekday rotation in the series files).
+- [ ] **Produce videos for 19 Dec onward** (weekday rotation in the series files).
 - [ ] **Record metrics** for the posts that have gone out (`cc metrics add`).
 
 ## Instagram
@@ -42,6 +47,9 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Done
 
+- [x] 2026-12-07 Produced, Claude-approved and scheduled Cosmic Top 5 slowest spins (15 Dec), Mission Control Hera
+      crater (16 Dec) and Weird Physics brake-to-catch-up (17 Dec); queue filled to 17 Dec. The owner allowed any
+      image licence (CLAUDE.md rule 5 updated, channel decision).
 - [x] 2026-12-04 Queue filled to 14 Dec: scheduled Geminids radiant, Sky This Week Dec 14 and Sky Tonight Geminids;
       produced, Claude-approved and scheduled Cosmic Top 5 fastest spacecraft, Mission Control BepiColombo
       separation, Weird Physics GPS clocks, One Shot Gaia Magellanic Clouds and Sky School earliest sunset. The owner

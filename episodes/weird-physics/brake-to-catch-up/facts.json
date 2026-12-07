@@ -1,0 +1,105 @@
+{
+  "facts": [
+    {
+      "id": "lower-faster",
+      "statement": "A spacecraft in a lower orbit than its target has a higher orbital rate, which lets it catch up with the target.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf",
+        "title": "Introduction to Space Shuttle Rendezvous Guidance, Navigation, and Control",
+        "publisher": "NASA NTRS",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "earth-data",
+      "statement": "Earth's GM is 398,600 km3/s2 and its volumetric mean radius is 6,371 km.",
+      "values": [
+        398600,
+        6371
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "title": "Earth Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "example",
+      "statement": "Worked example: a station on a circular orbit 420 km up and a spacecraft that ends on a circular orbit 10 km lower, at 410 km.",
+      "values": [
+        420,
+        410,
+        10
+      ],
+      "source": {
+        "type": "computed",
+        "method": "chosen example altitudes",
+        "inputs": {
+          "station_alt_km": 420,
+          "chaser_alt_km": 410
+        }
+      }
+    },
+    {
+      "id": "speeds",
+      "statement": "Circular orbital speed is about 27,580 km/h at 420 km and 27,600 km/h at 410 km: the lower craft moves about 20 km/h faster.",
+      "values": [
+        27580,
+        27600,
+        20
+      ],
+      "source": {
+        "type": "computed",
+        "method": "v = sqrt(GM / r), r = 6371 km + altitude",
+        "inputs": {
+          "GM_km3_s2": 398600.4418,
+          "R_km": 6371,
+          "v420_kmh": 27581,
+          "v410_kmh": 27601
+        }
+      }
+    },
+    {
+      "id": "periods",
+      "statement": "One orbit takes about 92.8 minutes (5569 s) at 420 km and 92.6 minutes (5557 s) at 410 km: the lower orbit is about 12 seconds shorter.",
+      "values": [
+        92.8,
+        92.6,
+        12,
+        5569,
+        5557,
+        93
+      ],
+      "source": {
+        "type": "computed",
+        "method": "T = 2*pi*sqrt(r^3 / GM)",
+        "inputs": {
+          "GM_km3_s2": 398600.4418,
+          "r420_km": 6791,
+          "r410_km": 6781,
+          "T420_s": 5569.4,
+          "T410_s": 5557.1
+        }
+      }
+    },
+    {
+      "id": "gain",
+      "statement": "Each orbit the lower craft gains about 94 km on the station (the 12.3 s period difference times 7.66 km/s).",
+      "values": [
+        94
+      ],
+      "source": {
+        "type": "computed",
+        "method": "(T420 - T410) * v420",
+        "inputs": {
+          "dT_s": 12.3,
+          "v420_km_s": 7.661
+        }
+      }
+    }
+  ]
+}

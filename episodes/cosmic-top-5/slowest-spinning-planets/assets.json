@@ -1,0 +1,85 @@
+{
+  "assets": [
+    {
+      "id": "mars",
+      "kind": "image",
+      "file": "assets/mars.jpg",
+      "sha256": "acef80a2b62138b4b19b54f1ba8c84a5f2f177ead242f60b45e3dafd985b2e75",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA00407/PIA00407~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA00407",
+        "title": "Global Color Views of Mars",
+        "credit": "NASA / JPL / USGS",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:05.664Z"
+    },
+    {
+      "id": "earth",
+      "kind": "image",
+      "file": "assets/earth.jpg",
+      "sha256": "36dad3314b64319ea75465c4293719eb131d943566eb462e8bac3281e02c3bd4",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as17-148-22727/as17-148-22727~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as17-148-22727",
+        "title": "View of the Earth seen by the Apollo 17 crew traveling toward the moon",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:07.883Z"
+    },
+    {
+      "id": "uranus",
+      "kind": "image",
+      "file": "assets/uranus.jpg",
+      "sha256": "3dcc83114f1a25caa1ae1a1436830fffaa15a3e429666dbf4c68bcf035e8932b",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA18182/PIA18182~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA18182",
+        "title": "Uranus as seen by NASA Voyager 2",
+        "credit": "NASA / JPL / JPL-Caltech",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:10.171Z"
+    },
+    {
+      "id": "mercury",
+      "kind": "image",
+      "file": "assets/mercury.jpg",
+      "sha256": "6413398f13146afb70ca712adb474fe0f8ab176fd5596ae99a1a36386b76d208",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA15160/PIA15160~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA15160",
+        "title": "Mercury Globe: 0°N, 0°E",
+        "credit": "NASA / JPL / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:49.196Z"
+    },
+    {
+      "id": "venus",
+      "kind": "image",
+      "file": "assets/venus.jpg",
+      "sha256": "40bc0c33cc3dc210c3283264da75c2121647dd40cc3363fbc4b6837d05045fbc",
+      "source": {
+        "provider": "web",
+        "url": "https://images.nasa.gov/details/PIA23791",
+        "pageUrl": "https://images.nasa.gov/details/PIA23791",
+        "title": "Venus from Mariner 10 (PIA23791)",
+        "credit": "NASA / JPL-Caltech",
+        "license": "NASA/JPL media usage guidelines (public use with credit)",
+        "derivation": "cropped to the left of the two processed views"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:50.029Z"
+    }
+  ]
+}

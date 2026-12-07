@@ -1,0 +1,20 @@
+{
+  "id": "mission-control-2026-11-25-hera-crater",
+  "series": "mission-control",
+  "createdAt": "2026-12-07T19:14:44.178Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "376232f995430361",
+    "factcheckedPlan": "376232f995430361",
+    "narration": "a921a7afbd6cb84b",
+    "video": "f6aa13f19839ce44ba7b268eb0eb553c1067ef0595ded2e85562b254b5141718"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:27:28.883Z",
+      "videoSha256": "f6aa13f19839ce44ba7b268eb0eb553c1067ef0595ded2e85562b254b5141718"
+    }
+  ]
+}

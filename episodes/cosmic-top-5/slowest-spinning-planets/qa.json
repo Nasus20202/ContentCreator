@@ -1,0 +1,184 @@
+{
+  "checkedAt": "2026-12-07T19:21:08.616Z",
+  "videoSha256": "50008703d2db9ba633899dc2334814781af8f8bd26487de308867cd6e10f14c3",
+  "automated": [
+    {
+      "name": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video-codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "name": "audio-present",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "49.40 s (limit 60 s)"
+    },
+    {
+      "name": "duration-matches-timeline",
+      "ok": true,
+      "detail": "video 49.40 s vs timeline 49.30 s"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-14.3 LUFS (target -18…-11)"
+    },
+    {
+      "name": "true-peak",
+      "ok": true,
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "no-black-gaps",
+      "ok": true,
+      "detail": "none"
+    }
+  ],
+  "frames": [
+    {
+      "file": "qa/00-hook-0.jpg",
+      "sceneId": "hook",
+      "tSec": 0.75
+    },
+    {
+      "file": "qa/00-hook-1.jpg",
+      "sceneId": "hook",
+      "tSec": 2.64
+    },
+    {
+      "file": "qa/00-hook-2.jpg",
+      "sceneId": "hook",
+      "tSec": 4.47
+    },
+    {
+      "file": "qa/01-n5-0.jpg",
+      "sceneId": "n5",
+      "tSec": 5.32
+    },
+    {
+      "file": "qa/01-n5-1.jpg",
+      "sceneId": "n5",
+      "tSec": 8.44
+    },
+    {
+      "file": "qa/01-n5-2.jpg",
+      "sceneId": "n5",
+      "tSec": 10.33
+    },
+    {
+      "file": "qa/02-n4-0.jpg",
+      "sceneId": "n4",
+      "tSec": 11.18
+    },
+    {
+      "file": "qa/02-n4-1.jpg",
+      "sceneId": "n4",
+      "tSec": 14.87
+    },
+    {
+      "file": "qa/03-n3-0.jpg",
+      "sceneId": "n3",
+      "tSec": 15.72
+    },
+    {
+      "file": "qa/03-n3-1.jpg",
+      "sceneId": "n3",
+      "tSec": 20.13
+    },
+    {
+      "file": "qa/04-n2-0.jpg",
+      "sceneId": "n2",
+      "tSec": 20.98
+    },
+    {
+      "file": "qa/04-n2-1.jpg",
+      "sceneId": "n2",
+      "tSec": 22.56
+    },
+    {
+      "file": "qa/04-n2-2.jpg",
+      "sceneId": "n2",
+      "tSec": 24.67
+    },
+    {
+      "file": "qa/05-n1-0.jpg",
+      "sceneId": "n1",
+      "tSec": 25.52
+    },
+    {
+      "file": "qa/05-n1-1.jpg",
+      "sceneId": "n1",
+      "tSec": 27.24
+    },
+    {
+      "file": "qa/05-n1-2.jpg",
+      "sceneId": "n1",
+      "tSec": 31
+    },
+    {
+      "file": "qa/06-twist-0.jpg",
+      "sceneId": "twist",
+      "tSec": 31.85
+    },
+    {
+      "file": "qa/06-twist-1.jpg",
+      "sceneId": "twist",
+      "tSec": 35.31
+    },
+    {
+      "file": "qa/06-twist-2.jpg",
+      "sceneId": "twist",
+      "tSec": 38
+    },
+    {
+      "file": "qa/07-catch-0.jpg",
+      "sceneId": "catch",
+      "tSec": 38.85
+    },
+    {
+      "file": "qa/07-catch-1.jpg",
+      "sceneId": "catch",
+      "tSec": 42.06
+    },
+    {
+      "file": "qa/07-catch-2.jpg",
+      "sceneId": "catch",
+      "tSec": 45.63
+    },
+    {
+      "file": "qa/08-outro-0.jpg",
+      "sceneId": "outro",
+      "tSec": 46.48
+    },
+    {
+      "file": "qa/08-outro-1.jpg",
+      "sceneId": "outro",
+      "tSec": 49.2
+    },
+    {
+      "file": "qa/cover.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    },
+    {
+      "file": "qa/cover-grid.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    }
+  ],
+  "visualReview": {
+    "actor": "claude",
+    "at": "2026-12-07T19:27:24.858Z",
+    "verdict": "pass",
+    "notes": "Reviewed all frames and cover crop: captions, chips and credits legible and inside safe zone, nothing overlapping. Motion, voice and music mix cannot be judged from stills. Each planet photo matches the entry named."
+  }
+}

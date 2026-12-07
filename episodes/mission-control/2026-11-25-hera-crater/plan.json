@@ -1,0 +1,311 @@
+{
+  "episodeId": "mission-control-2026-11-25-hera-crater",
+  "series": "mission-control",
+  "title": "Mission Control · Hera finds the DART crater",
+  "badge": "Mission Control · Hera",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "We hit an asteroid, and now we've seen the damage."
+      ],
+      "factIds": [
+        "impact",
+        "crater"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "hera-crater",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Mission Control",
+        "title": "The asteroid we hit",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "dart",
+      "narration": [
+        "In 2022, NASA's DART spacecraft crashed into Dimorphos on purpose.",
+        "It cut the asteroid's orbit around its bigger partner by 33 minutes."
+      ],
+      "factIds": [
+        "impact",
+        "sizes"
+      ],
+      "chips": [
+        {
+          "text": "DART'S VIEW · SEPTEMBER 2022",
+          "from": 0.2,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "ORBIT SHORTENED BY 33 MINUTES",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "dimorphos",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "hera",
+      "narration": [
+        "Now Europe's Hera spacecraft has arrived to inspect the crash site."
+      ],
+      "factIds": [
+        "arrival"
+      ],
+      "chips": [
+        {
+          "text": "HERA'S VIEW · NOVEMBER 2026",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "hera-pair",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "crater",
+      "narration": [
+        "The side that was hit is now flattened into a crater the size of a sports stadium.",
+        "It stretches across the whole width of an asteroid 151 metres wide."
+      ],
+      "factIds": [
+        "crater",
+        "sizes"
+      ],
+      "chips": [
+        {
+          "text": "STADIUM-SIZED CRATER",
+          "from": 0.2,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "DIMORPHOS · 151 M WIDE",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "hera-crater",
+        "zoom": [
+          1.15,
+          1.4
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "tumble",
+      "narration": [
+        "It's also tumbling chaotically."
+      ],
+      "factIds": [
+        "surprises"
+      ],
+      "chips": [
+        {
+          "text": "TUMBLING",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "hera-crater",
+        "zoom": [
+          1.2,
+          1.05
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "boulders",
+      "narration": [
+        "And hundreds of boulders, a few metres each, are orbiting the pair."
+      ],
+      "factIds": [
+        "surprises"
+      ],
+      "chips": [
+        {
+          "text": "BOULDERS SHOW AS DOTTED TRAILS",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "hera-boulders",
+        "zoom": [
+          1.25,
+          1.5
+        ],
+        "focus": [
+          0.6,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "These measurements could turn a one-off test into a way to defend Earth."
+      ],
+      "factIds": [
+        "arrival",
+        "impact",
+        "crater"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "hera-pair",
+        "zoom": [
+          1.12,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "next",
+      "narration": [
+        "Hera was due to move in to about 13 kilometres this month.",
+        "In January, it plans to release two shoebox-sized satellites."
+      ],
+      "factIds": [
+        "next"
+      ],
+      "chips": [
+        {
+          "text": "DECEMBER: AS CLOSE AS 13 KM",
+          "from": 0.2,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.2
+          }
+        },
+        {
+          "text": "JANUARY 2027: TWO CUBESATS",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "hera-pair",
+        "zoom": [
+          1.1,
+          1.3
+        ],
+        "focus": [
+          0.6,
+          0.65
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for what they find."
+      ],
+      "factIds": [
+        "next"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Mission Control",
+        "cta": "FOLLOW\nFOR WHAT\nTHEY FIND",
+        "footnote": "Source: ESA Hera · NASA DART"
+      }
+    }
+  ],
+  "post": {
+    "title": "We hit an asteroid. Now we can see the crater ☄️🛰️",
+    "description": "In September 2022, NASA's DART spacecraft deliberately hit Dimorphos, a 151 m moon of the asteroid Didymos, and shortened its orbit by 33 minutes. ESA's Hera arrived in November 2026: the face that was hit is flattened into a stadium-sized crater across the whole width of Dimorphos, the moonlet is tumbling chaotically, and hundreds of boulders a few metres across orbit the pair. Hera was scheduled to move to about 13 km in December and plans to release two CubeSats in January 2027.\n\nSources:\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact\nESA: https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2\n\nImages: ESA (Hera, 2026); NASA / Johns Hopkins APL (DART, 2022). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#esa",
+      "#nasa",
+      "#spaceexploration",
+      "#science",
+      "#asteroid",
+      "#planetarydefense"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "facts": [
+    {
+      "id": "impact",
+      "statement": "On 26 September 2022 NASA's DART spacecraft deliberately hit the asteroid moonlet Dimorphos, shortening its orbit around Didymos by 33 minutes, much more than predicted.",
+      "values": [
+        26,
+        2022,
+        33
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+        "publisher": "ESA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "sizes",
+      "statement": "Dimorphos is 151 m across and orbits the 730 m asteroid Didymos.",
+      "values": [
+        151,
+        730
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+        "publisher": "ESA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "crater",
+      "statement": "Published 25 November 2026: Hera's images show the face of Dimorphos struck by DART has been flattened into an impact crater the size of a sports stadium, extending across the asteroid's entire width; scientists had debated crater, shape change or no change, and the answer is all three. The rest of Dimorphos shows no major change.",
+      "values": [
+        25,
+        2026
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+        "publisher": "ESA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "surprises",
+      "statement": "Hera found that the DART impact left Dimorphos tumbling chaotically in its orbit, and that hundreds of previously unknown boulders, a few metres in size, orbit around the asteroid pair.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Hera reveals stadium-sized asteroid crater from spacecraft impact",
+        "publisher": "ESA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "next",
+      "statement": "Hera was flying 25-30 km from the asteroids and was scheduled in December 2026 to move to as near as about 13 km; in January 2027 it plans to deploy two shoebox-sized CubeSats.",
+      "values": [
+        25,
+        30,
+        13,
+        2026,
+        2027,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/didymos-and-dimorphos-2",
+        "title": "Hera's asteroid shows its crater face",
+        "publisher": "ESA",
+        "accessed": "2026-12-07"
+      }
+    },
+    {
+      "id": "arrival",
+      "statement": "ESA's Hera, launched in 2024, arrived at the Didymos system in November 2026 and is ESA's first planetary defence mission.",
+      "values": [
+        2024,
+        2026
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.planetary.org/space-missions/hera",
+        "title": "Hera, ESA's asteroid investigator",
+        "publisher": "The Planetary Society",
+        "accessed": "2026-12-07"
+      }
+    }
+  ]
+}

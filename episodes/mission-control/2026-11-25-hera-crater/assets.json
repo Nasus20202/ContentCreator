@@ -1,0 +1,119 @@
+{
+  "assets": [
+    {
+      "id": "pair",
+      "kind": "image",
+      "file": "assets/pair.png",
+      "sha256": "68f16e6367825880ed66fea9e1d45bb85dfe6f40e851ea29db562aeab95a80f8",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Last_image_showing_all_of_Didymos_%26_Dimorphos_by_DART.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Didymos_%26_Dimorphos_by_DART.png",
+        "title": "Last image showing all of Didymos & Dimorphos by DART.png",
+        "credit": "NASA/Johns Hopkins APL / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:13.179Z"
+    },
+    {
+      "id": "ejecta",
+      "kind": "image",
+      "file": "assets/ejecta.png",
+      "sha256": "2da555dc2fc14f3bda14a5d9b3a9fdf2c8738d79be519b5a468befc2cb4beb9e",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Hubble_view_of_Dimorphos_ejecta_%28October_8%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hubble_view_of_Dimorphos_ejecta_(October_8).png",
+        "title": "Hubble view of Dimorphos ejecta (October 8).png",
+        "credit": "NASA/ESA/STScI/Hubble / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:14.743Z"
+    },
+    {
+      "id": "launch",
+      "kind": "image",
+      "file": "assets/launch.jpg",
+      "sha256": "46a609f9a4b19fb18668a8688ce3499197ee1ec363a4e7a9d33c6b019f46908a",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/NHQ202111230025/NHQ202111230025~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/NHQ202111230025",
+        "title": "DART Launch",
+        "credit": "NASA / HQ / Bill Ingalls",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:16.812Z"
+    },
+    {
+      "id": "dimorphos",
+      "kind": "image",
+      "file": "assets/dimorphos.png",
+      "sha256": "81e28b59570bc6ea70b382e6cff3ad9159dff8fcda12f9237fe02201c843f7d5",
+      "source": {
+        "provider": "web",
+        "url": "https://commons.wikimedia.org/wiki/File:Surface_Image_of_Dimorphos_(2023-008).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Surface_Image_of_Dimorphos_(2023-008).png",
+        "title": "Dimorphos surface, last complete DART image before impact",
+        "credit": "NASA / Johns Hopkins APL",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:50.818Z"
+    },
+    {
+      "id": "hera-boulders",
+      "kind": "image",
+      "file": "assets/hera-boulders.png",
+      "sha256": "cf4b7281253d7ae8fdb0b96cd5d9293adb344e350c5a698d1d1ef7d6b109e07d",
+      "source": {
+        "provider": "web",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "pageUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Boulders around the asteroid pair, Hera HyperScout H long exposure",
+        "credit": "ESA",
+        "license": "ESA Standard Licence (no CC licence stated; non-commercial). Used by owner decision 2026-12-07",
+        "derivation": "converted from webp to png"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:16:23.848Z"
+    },
+    {
+      "id": "hera-crater",
+      "kind": "image",
+      "file": "assets/hera-crater.png",
+      "sha256": "186454083a718c4b57a80b56e39f872e385c6e26e17f149a7ad3b2f4bfe21f1d",
+      "source": {
+        "provider": "web",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "pageUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Dimorphos with the DART crater, Hera AFC, 7 Nov 2026",
+        "credit": "ESA",
+        "license": "ESA Standard Licence (no CC licence stated; non-commercial). Used by owner decision 2026-12-07",
+        "derivation": "cropped around Dimorphos and upscaled"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:24:01.737Z"
+    },
+    {
+      "id": "hera-pair",
+      "kind": "image",
+      "file": "assets/hera-pair.png",
+      "sha256": "2f8ee84f9d1804a51b7d9a2c9459b996c74994d8a2dce01b46d6ce6b28c8c078",
+      "source": {
+        "provider": "web",
+        "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "pageUrl": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+        "title": "Didymos and Dimorphos, Hera AFC, 7 Nov 2026",
+        "credit": "ESA",
+        "license": "ESA Standard Licence (no CC licence stated; non-commercial). Used by owner decision 2026-12-07",
+        "derivation": "cropped around the two asteroids and resized"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:24:02.604Z"
+    }
+  ]
+}

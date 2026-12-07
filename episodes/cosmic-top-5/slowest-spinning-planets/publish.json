@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-07T19:27:28.098Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-15T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "50008703d2db9ba633899dc2334814781af8f8bd26487de308867cd6e10f14c3",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-15T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐\n\nRanked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-15T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐\n\nRanked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-15T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-07T19:29:25.255Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-15T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "50008703d2db9ba633899dc2334814781af8f8bd26487de308867cd6e10f14c3",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170926bfc51c0582ed5117",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-15T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/slowest-spinning-planets-50008703.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170926ecfdc19052e93f57",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐\n\nRanked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-15T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/slowest-spinning-planets-50008703.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b170927cc9a540686efcc90",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐\n\nRanked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-15T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/slowest-spinning-planets-50008703.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/slowest-spinning-planets-50008703.mp4"
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "episodeId": "weird-physics-brake-to-catch-up",
+  "series": "weird-physics",
+  "title": "Weird Physics · Brake to catch up",
+  "badge": "Weird Physics · Orbits",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "In orbit, you brake to catch up."
+      ],
+      "factIds": [
+        "lower-faster"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "soyuz",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.51,
+          0.5
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "Weird Physics",
+        "title": "Brake to speed up",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "setup",
+      "narration": [
+        "Say a space station is 420 kilometres up, and you're behind it in the same orbit.",
+        "Speed up to chase it, and you climb higher, then fall further behind."
+      ],
+      "factIds": [
+        "example",
+        "lower-faster",
+        "periods"
+      ],
+      "chips": [
+        {
+          "text": "STATION: 420 KM UP",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "cargo",
+        "zoom": [
+          1.15,
+          1.35
+        ],
+        "focus": [
+          0.42,
+          0.4
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "brake",
+      "narration": [
+        "So do the opposite: slow down.",
+        "You drop into a lower orbit.",
+        "A second burn keeps you there, 10 kilometres below."
+      ],
+      "factIds": [
+        "example",
+        "lower-faster"
+      ],
+      "chips": [
+        {
+          "text": "10 KM LOWER",
+          "from": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "dragon-b",
+        "zoom": [
+          1,
+          1.5
+        ],
+        "focus": [
+          0.49,
+          0.5
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "faster",
+      "narration": [
+        "Down here, gravity pulls harder, so you have to move faster to stay up.",
+        "You end up about 20 kilometres an hour faster than before."
+      ],
+      "factIds": [
+        "speeds",
+        "example"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Circular orbital speed",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "410 km up (you)",
+            "value": 27600,
+            "display": "27,600 km/h"
+          },
+          {
+            "label": "420 km up (station)",
+            "value": 27580,
+            "display": "27,580 km/h"
+          }
+        ],
+        "note": "Computed: circular orbits, spherical Earth"
+      }
+    },
+    {
+      "id": "lap",
+      "narration": [
+        "Your lap is also shorter: about 12 seconds less per orbit."
+      ],
+      "factIds": [
+        "periods"
+      ],
+      "chips": [
+        {
+          "text": "EACH ORBIT: 12 SECONDS SHORTER",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "soyuz",
+        "zoom": [
+          1.1,
+          1.25
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "payoff",
+      "narration": [
+        "That adds up to about 94 kilometres gained on the station, every single orbit.",
+        "Once you're close, you climb back up."
+      ],
+      "factIds": [
+        "gain",
+        "example",
+        "lower-faster"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "94 km",
+        "label": "gained on the station every orbit, from 10 km below",
+        "sourceLine": "computed from NASA Earth data"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more weird physics."
+      ],
+      "factIds": [
+        "lower-faster"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Weird Physics",
+        "cta": "FOLLOW\nFOR MORE\nWEIRD PHYSICS",
+        "footnote": "Computed: circular orbits · NASA Earth Fact Sheet, NASA NTRS"
+      }
+    }
+  ],
+  "post": {
+    "title": "In orbit, you hit the brakes to catch up 🛰️",
+    "description": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#physics",
+      "#science",
+      "#space",
+      "#weirdphysics",
+      "#orbit"
+    ]
+  }
+}

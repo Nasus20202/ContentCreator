@@ -1,0 +1,408 @@
+{
+  "checkedAt": "2026-12-07T19:17:12.614Z",
+  "planHash": "9db6d8ff8412128c",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "The five slowest-spinning planets.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "Ranked by the time one full turn takes.",
+        "number": 1,
+        "raw": "one",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Cosmic Top 5 The slowest spins",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Uranus, 17.2 hours.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Uranus, 17.2 hours.",
+        "number": 17.2,
+        "raw": "17.2",
+        "matchedFact": "uranus"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · URANUS · 17.2 HOURS",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · URANUS · 17.2 HOURS",
+        "number": 17.2,
+        "raw": "17.2",
+        "matchedFact": "uranus"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Earth, 23.9 hours, not quite 24.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Earth, 23.9 hours, not quite 24.",
+        "number": 23.9,
+        "raw": "23.9",
+        "matchedFact": "earth"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Earth, 23.9 hours, not quite 24.",
+        "number": 24,
+        "raw": "24",
+        "matchedFact": "earth"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · EARTH · 23.9 HOURS",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · EARTH · 23.9 HOURS",
+        "number": 23.9,
+        "raw": "23.9",
+        "matchedFact": "earth"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Mars, 24.6 hours, only slightly slower than us.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Mars, 24.6 hours, only slightly slower than us.",
+        "number": 24.6,
+        "raw": "24.6",
+        "matchedFact": "mars"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · MARS · 24.6 HOURS",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · MARS · 24.6 HOURS",
+        "number": 24.6,
+        "raw": "24.6",
+        "matchedFact": "mars"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: Mercury.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[1]",
+        "text": "One turn takes about 59 Earth days.",
+        "number": 59,
+        "raw": "59",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · MERCURY · ABOUT 59 DAYS",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · MERCURY · ABOUT 59 DAYS",
+        "number": 59,
+        "raw": "59",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[1]",
+        "text": "One turn takes 243 Earth days, and it spins backwards.",
+        "number": 243,
+        "raw": "243",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · VENUS · 243 DAYS",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · VENUS · 243 DAYS",
+        "number": 243,
+        "raw": "243",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "twist",
+        "where": "narration[0]",
+        "text": "Venus circles the Sun in about 225 days.",
+        "number": 225,
+        "raw": "225",
+        "matchedFact": "venus"
+      },
+      {
+        "sceneId": "twist",
+        "where": "bars[0]",
+        "text": "243 days One full spin",
+        "number": 243,
+        "raw": "243",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "twist",
+        "where": "bars[0]",
+        "text": "243 days One full spin",
+        "number": 1,
+        "raw": "one",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "twist",
+        "where": "bars[1]",
+        "text": "224.7 days One year",
+        "number": 224.7,
+        "raw": "224.7",
+        "matchedFact": "venus"
+      },
+      {
+        "sceneId": "twist",
+        "where": "bars[1]",
+        "text": "224.7 days One year",
+        "number": 1,
+        "raw": "one",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "catch",
+        "where": "narration[1]",
+        "text": "By that measure, Mercury wins, with about 176 days.",
+        "number": 176,
+        "raw": "176",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "catch",
+        "where": "chips[0]",
+        "text": "NOON TO NOON: MERCURY ≈ 176 DAYS",
+        "number": 176,
+        "raw": "176",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "outro",
+        "where": "narration[0]",
+        "text": "Follow for the next five.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Rotation periods: NASA NSSDCA planetary fact sheet",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Rotation periods: NASA NSSDCA planetary fact sheet",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "one",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 17.2,
+        "raw": "17.2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 23.9,
+        "raw": "23.9",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 24.6,
+        "raw": "24.6",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 59,
+        "raw": "59",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "order"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 243,
+        "raw": "243",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 224.7,
+        "raw": "224.7",
+        "matchedFact": "venus"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 176,
+        "raw": "176",
+        "matchedFact": "days"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by the time one full turn takes (sidereal rotation):\n#5 Uranus: 17.2 hours\n#4 Earth: 23.9 hours\n#3 Mars: 24.6 hours\n#2 Mercury: about 59 Earth days\n#1 Venus: 243 Earth days, spinning backwards, while its year is 224.7 days.\n\nSunrise to sunrise (noon to noon) is a different measure: Mercury's is about 176 Earth days, Venus's about 117.\n\nSource: NASA NSSDCA Planetary Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/\nImages: NASA / JSC (Earth), NASA / JPL-Caltech (Uranus, Venus), NASA / JPL / USGS (Mars), NASA / Johns Hopkins APL / Carnegie (Mercury). Narration uses a synthetic voice.",
+        "number": 117,
+        "raw": "117",
+        "matchedFact": "days"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:17:27.214Z",
+    "verdict": "pass",
+    "notes": "Checked every period against the NSSDCA table (opened 2026-12-07): Uranus 17.2 h, Earth 23.9, Mars 24.6, Mercury 1407.6 h = 59 d, Venus 5832.5 h = 243 d retrograde, year 224.7 d; Neptune 16.1 and gas giants spin faster, so top five is complete among planets. Solar-day caveat: Mercury 176 d > Venus 117 d."
+  }
+}

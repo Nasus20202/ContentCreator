@@ -1,0 +1,20 @@
+{
+  "id": "weird-physics-brake-to-catch-up",
+  "series": "weird-physics",
+  "createdAt": "2026-12-07T19:14:44.945Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "8c2ae746ce7a3c9a",
+    "factcheckedPlan": "8c2ae746ce7a3c9a",
+    "narration": "ea3f169a86e50499",
+    "video": "bfd03d103999396d4ac71aae6902c36edf52ad85d9e8da764ea0f37e12d09d15"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:27:30.449Z",
+      "videoSha256": "bfd03d103999396d4ac71aae6902c36edf52ad85d9e8da764ea0f37e12d09d15"
+    }
+  ]
+}

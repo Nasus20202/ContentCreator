@@ -1,0 +1,20 @@
+{
+  "id": "cosmic-top-5-slowest-spinning-planets",
+  "series": "cosmic-top-5",
+  "createdAt": "2026-12-07T19:14:43.378Z",
+  "stage": "published",
+  "hashes": {
+    "plan": "9db6d8ff8412128c",
+    "factcheckedPlan": "9db6d8ff8412128c",
+    "narration": "5f5ff1efb4968ba1",
+    "video": "50008703d2db9ba633899dc2334814781af8f8bd26487de308867cd6e10f14c3"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-07T19:27:27.288Z",
+      "videoSha256": "50008703d2db9ba633899dc2334814781af8f8bd26487de308867cd6e10f14c3"
+    }
+  ]
+}

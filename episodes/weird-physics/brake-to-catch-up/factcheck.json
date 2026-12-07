@@ -1,0 +1,176 @@
+{
+  "checkedAt": "2026-12-07T19:26:04.174Z",
+  "planHash": "8c2ae746ce7a3c9a",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "setup",
+        "where": "narration[0]",
+        "text": "Say a space station is 420 kilometres up, and you're behind it in the same orbit.",
+        "number": 420,
+        "raw": "420",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "setup",
+        "where": "chips[0]",
+        "text": "STATION: 420 KM UP",
+        "number": 420,
+        "raw": "420",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "brake",
+        "where": "narration[2]",
+        "text": "A second burn keeps you there, 10 kilometres below.",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "brake",
+        "where": "chips[0]",
+        "text": "10 KM LOWER",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "faster",
+        "where": "narration[1]",
+        "text": "You end up about 20 kilometres an hour faster than before.",
+        "number": 20,
+        "raw": "20",
+        "matchedFact": "speeds"
+      },
+      {
+        "sceneId": "faster",
+        "where": "bars[0]",
+        "text": "27,600 km/h 410 km up (you)",
+        "number": 27600,
+        "raw": "27600",
+        "matchedFact": "speeds"
+      },
+      {
+        "sceneId": "faster",
+        "where": "bars[0]",
+        "text": "27,600 km/h 410 km up (you)",
+        "number": 410,
+        "raw": "410",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "faster",
+        "where": "bars[1]",
+        "text": "27,580 km/h 420 km up (station)",
+        "number": 27580,
+        "raw": "27580",
+        "matchedFact": "speeds"
+      },
+      {
+        "sceneId": "faster",
+        "where": "bars[1]",
+        "text": "27,580 km/h 420 km up (station)",
+        "number": 420,
+        "raw": "420",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "lap",
+        "where": "narration[0]",
+        "text": "Your lap is also shorter: about 12 seconds less per orbit.",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "periods"
+      },
+      {
+        "sceneId": "lap",
+        "where": "chips[0]",
+        "text": "EACH ORBIT: 12 SECONDS SHORTER",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "periods"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "narration[0]",
+        "text": "That adds up to about 94 kilometres gained on the station, every single orbit.",
+        "number": 94,
+        "raw": "94",
+        "matchedFact": "gain"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "factCard",
+        "text": "94 km gained on the station every orbit, from 10 km below",
+        "number": 94,
+        "raw": "94",
+        "matchedFact": "gain"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "factCard",
+        "text": "94 km gained on the station every orbit, from 10 km below",
+        "number": 10,
+        "raw": "10",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+        "number": 420,
+        "raw": "420",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+        "number": 410,
+        "raw": "410",
+        "matchedFact": "example"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+        "number": 27600,
+        "raw": "27600",
+        "matchedFact": "speeds"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+        "number": 27580,
+        "raw": "27580",
+        "matchedFact": "speeds"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "periods"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Chasing a space station? Speeding up sends you higher and you fall behind. Slow down instead, settle into a lower orbit (with a second burn), and you move faster and lap sooner.\n\nExample: station 420 km up, you at 410 km. Speed about 27,600 vs 27,580 km/h, each orbit about 12 seconds shorter, about 94 km gained per orbit. Computed for circular orbits around a spherical Earth.\n\nSources:\nNASA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA, Introduction to Space Shuttle Rendezvous: https://ntrs.nasa.gov/api/citations/20240003182/downloads/Introduction%20To%20Space%20Shuttle%20Rendezvous.pdf\n\nImages: NASA / JSC (spacecraft approaching the International Space Station). Narration uses a synthetic voice.",
+        "number": 94,
+        "raw": "94",
+        "matchedFact": "gain"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-07T19:26:04.961Z",
+    "verdict": "pass",
+    "notes": "Re-checked after visual re-framing; narration and numbers match the same ESA/NASA facts and computations as the first review. Chip wording changes add no new claim."
+  }
+}

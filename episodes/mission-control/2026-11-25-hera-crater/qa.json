@@ -1,0 +1,169 @@
+{
+  "checkedAt": "2026-12-07T19:25:53.521Z",
+  "videoSha256": "f6aa13f19839ce44ba7b268eb0eb553c1067ef0595ded2e85562b254b5141718",
+  "automated": [
+    {
+      "name": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video-codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "name": "audio-present",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "49.30 s (limit 60 s)"
+    },
+    {
+      "name": "duration-matches-timeline",
+      "ok": true,
+      "detail": "video 49.30 s vs timeline 49.20 s"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-14.2 LUFS (target -18…-11)"
+    },
+    {
+      "name": "true-peak",
+      "ok": true,
+      "detail": "-1.4 dBFS"
+    },
+    {
+      "name": "no-black-gaps",
+      "ok": true,
+      "detail": "none"
+    }
+  ],
+  "frames": [
+    {
+      "file": "qa/00-hook-0.jpg",
+      "sceneId": "hook",
+      "tSec": 0.75
+    },
+    {
+      "file": "qa/00-hook-1.jpg",
+      "sceneId": "hook",
+      "tSec": 3.1
+    },
+    {
+      "file": "qa/01-dart-0.jpg",
+      "sceneId": "dart",
+      "tSec": 3.95
+    },
+    {
+      "file": "qa/01-dart-1.jpg",
+      "sceneId": "dart",
+      "tSec": 8.78
+    },
+    {
+      "file": "qa/01-dart-2.jpg",
+      "sceneId": "dart",
+      "tSec": 12.5
+    },
+    {
+      "file": "qa/02-hera-0.jpg",
+      "sceneId": "hera",
+      "tSec": 13.35
+    },
+    {
+      "file": "qa/02-hera-1.jpg",
+      "sceneId": "hera",
+      "tSec": 16.8
+    },
+    {
+      "file": "qa/03-crater-0.jpg",
+      "sceneId": "crater",
+      "tSec": 17.65
+    },
+    {
+      "file": "qa/03-crater-1.jpg",
+      "sceneId": "crater",
+      "tSec": 22.45
+    },
+    {
+      "file": "qa/03-crater-2.jpg",
+      "sceneId": "crater",
+      "tSec": 26.9
+    },
+    {
+      "file": "qa/04-tumble-0.jpg",
+      "sceneId": "tumble",
+      "tSec": 27.75
+    },
+    {
+      "file": "qa/04-tumble-1.jpg",
+      "sceneId": "tumble",
+      "tSec": 29.17
+    },
+    {
+      "file": "qa/05-boulders-0.jpg",
+      "sceneId": "boulders",
+      "tSec": 30.02
+    },
+    {
+      "file": "qa/05-boulders-1.jpg",
+      "sceneId": "boulders",
+      "tSec": 33.13
+    },
+    {
+      "file": "qa/06-why-0.jpg",
+      "sceneId": "why",
+      "tSec": 33.98
+    },
+    {
+      "file": "qa/06-why-1.jpg",
+      "sceneId": "why",
+      "tSec": 37.5
+    },
+    {
+      "file": "qa/07-next-0.jpg",
+      "sceneId": "next",
+      "tSec": 38.35
+    },
+    {
+      "file": "qa/07-next-1.jpg",
+      "sceneId": "next",
+      "tSec": 42.03
+    },
+    {
+      "file": "qa/07-next-2.jpg",
+      "sceneId": "next",
+      "tSec": 45.47
+    },
+    {
+      "file": "qa/08-outro-0.jpg",
+      "sceneId": "outro",
+      "tSec": 46.32
+    },
+    {
+      "file": "qa/08-outro-1.jpg",
+      "sceneId": "outro",
+      "tSec": 49.1
+    },
+    {
+      "file": "qa/cover.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    },
+    {
+      "file": "qa/cover-grid.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    }
+  ],
+  "visualReview": {
+    "actor": "claude",
+    "at": "2026-12-07T19:27:25.676Z",
+    "verdict": "pass",
+    "notes": "Reviewed all frames and cover crop: captions, chips and credits legible and inside safe zone, nothing overlapping. Motion, voice and music mix cannot be judged from stills. DART 2022 and Hera 2026 views are labelled; Hera close-ups are soft because the source crop is small."
+  }
+}

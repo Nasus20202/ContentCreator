@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "id": "dragon-a",
+      "kind": "image",
+      "file": "assets/dragon-a.jpg",
+      "sha256": "43eeaa0458ed1fac5b4bb1361abdb685d0576e745b5a44b6d7958759cf6aa714",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss075e0157531/iss075e0157531~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss075e0157531",
+        "title": "A SpaceX Dragon spacecraft approaches the International Space Station",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:19.038Z"
+    },
+    {
+      "id": "dragon-b",
+      "kind": "image",
+      "file": "assets/dragon-b.jpg",
+      "sha256": "b97a57c92ed224c633fc1beeed797659ad21ecf65963998afc972d3863d9bc7f",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss073e0422195/iss073e0422195~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss073e0422195",
+        "title": "The SpaceX Dragon spacecraft approaches the International Space Station",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:21.429Z"
+    },
+    {
+      "id": "soyuz",
+      "kind": "image",
+      "file": "assets/soyuz.jpg",
+      "sha256": "480efab671ab2b61488b64dc0633ade44d05b96f9feb041a27db111f98580cd0",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss074e0814100/iss074e0814100~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss074e0814100",
+        "title": "The Soyuz MS-29 spacecraft approaches the International Space Station for an automated docking",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:23.548Z"
+    },
+    {
+      "id": "cargo",
+      "kind": "image",
+      "file": "assets/cargo.jpg",
+      "sha256": "5328c765b94830db183030e1fefed58cdbf023ebf49f3c479388cb64a5130a08",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss073e0734903/iss073e0734903~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss073e0734903",
+        "title": "A SpaceX Dragon cargo spacecraft approaches the International Space Station",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-07T19:15:25.205Z"
+    }
+  ]
+}

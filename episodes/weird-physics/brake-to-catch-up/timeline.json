@@ -1,0 +1,736 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "ea3f169a86e50499",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 2.027,
+      "sentences": [
+        {
+          "text": "In orbit, you brake to catch up.",
+          "start": 0.15,
+          "end": 1.747,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.295
+            },
+            {
+              "w": "orbit,",
+              "start": 0.295,
+              "end": 0.658
+            },
+            {
+              "w": "you",
+              "start": 0.658,
+              "end": 0.84
+            },
+            {
+              "w": "brake",
+              "start": 0.84,
+              "end": 1.094
+            },
+            {
+              "w": "to",
+              "start": 1.094,
+              "end": 1.239
+            },
+            {
+              "w": "catch",
+              "start": 1.239,
+              "end": 1.493
+            },
+            {
+              "w": "up.",
+              "start": 1.493,
+              "end": 1.747
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "setup",
+      "audioFile": "voice/setup.wav",
+      "duration": 9.564,
+      "sentences": [
+        {
+          "text": "Say a space station is 420 kilometres up, and you're behind it in the same orbit.",
+          "start": 0.15,
+          "end": 5.353,
+          "words": [
+            {
+              "w": "Say",
+              "start": 0.15,
+              "end": 0.405
+            },
+            {
+              "w": "a",
+              "start": 0.405,
+              "end": 0.558
+            },
+            {
+              "w": "space",
+              "start": 0.558,
+              "end": 0.915
+            },
+            {
+              "w": "station",
+              "start": 0.915,
+              "end": 1.374
+            },
+            {
+              "w": "is",
+              "start": 1.374,
+              "end": 1.578
+            },
+            {
+              "w": "420",
+              "start": 1.578,
+              "end": 1.833
+            },
+            {
+              "w": "kilometres",
+              "start": 1.833,
+              "end": 2.446
+            },
+            {
+              "w": "up,",
+              "start": 2.446,
+              "end": 2.803
+            },
+            {
+              "w": "and",
+              "start": 2.803,
+              "end": 3.058
+            },
+            {
+              "w": "you're",
+              "start": 3.058,
+              "end": 3.466
+            },
+            {
+              "w": "behind",
+              "start": 3.466,
+              "end": 3.874
+            },
+            {
+              "w": "it",
+              "start": 3.874,
+              "end": 4.078
+            },
+            {
+              "w": "in",
+              "start": 4.078,
+              "end": 4.282
+            },
+            {
+              "w": "the",
+              "start": 4.282,
+              "end": 4.537
+            },
+            {
+              "w": "same",
+              "start": 4.537,
+              "end": 4.843
+            },
+            {
+              "w": "orbit.",
+              "start": 4.843,
+              "end": 5.353
+            }
+          ]
+        },
+        {
+          "text": "Speed up to chase it, and you climb higher, then fall further behind.",
+          "start": 5.633,
+          "end": 9.284,
+          "words": [
+            {
+              "w": "Speed",
+              "start": 5.633,
+              "end": 5.92
+            },
+            {
+              "w": "up",
+              "start": 5.92,
+              "end": 6.084
+            },
+            {
+              "w": "to",
+              "start": 6.084,
+              "end": 6.249
+            },
+            {
+              "w": "chase",
+              "start": 6.249,
+              "end": 6.536
+            },
+            {
+              "w": "it,",
+              "start": 6.536,
+              "end": 6.823
+            },
+            {
+              "w": "and",
+              "start": 6.823,
+              "end": 7.028
+            },
+            {
+              "w": "you",
+              "start": 7.028,
+              "end": 7.233
+            },
+            {
+              "w": "climb",
+              "start": 7.233,
+              "end": 7.52
+            },
+            {
+              "w": "higher,",
+              "start": 7.52,
+              "end": 7.971
+            },
+            {
+              "w": "then",
+              "start": 7.971,
+              "end": 8.218
+            },
+            {
+              "w": "fall",
+              "start": 8.218,
+              "end": 8.464
+            },
+            {
+              "w": "further",
+              "start": 8.464,
+              "end": 8.833
+            },
+            {
+              "w": "behind.",
+              "start": 8.833,
+              "end": 9.284
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "brake",
+      "audioFile": "voice/brake.wav",
+      "duration": 7.089,
+      "sentences": [
+        {
+          "text": "So do the opposite: slow down.",
+          "start": 0.15,
+          "end": 1.929,
+          "words": [
+            {
+              "w": "So",
+              "start": 0.15,
+              "end": 0.324
+            },
+            {
+              "w": "do",
+              "start": 0.324,
+              "end": 0.497
+            },
+            {
+              "w": "the",
+              "start": 0.497,
+              "end": 0.714
+            },
+            {
+              "w": "opposite:",
+              "start": 0.714,
+              "end": 1.278
+            },
+            {
+              "w": "slow",
+              "start": 1.278,
+              "end": 1.538
+            },
+            {
+              "w": "down.",
+              "start": 1.538,
+              "end": 1.929
+            }
+          ]
+        },
+        {
+          "text": "You drop into a lower orbit.",
+          "start": 2.209,
+          "end": 3.758,
+          "words": [
+            {
+              "w": "You",
+              "start": 2.209,
+              "end": 2.418
+            },
+            {
+              "w": "drop",
+              "start": 2.418,
+              "end": 2.669
+            },
+            {
+              "w": "into",
+              "start": 2.669,
+              "end": 2.92
+            },
+            {
+              "w": "a",
+              "start": 2.92,
+              "end": 3.046
+            },
+            {
+              "w": "lower",
+              "start": 3.046,
+              "end": 3.339
+            },
+            {
+              "w": "orbit.",
+              "start": 3.339,
+              "end": 3.758
+            }
+          ]
+        },
+        {
+          "text": "A second burn keeps you there, 10 kilometres below.",
+          "start": 4.038,
+          "end": 6.809,
+          "words": [
+            {
+              "w": "A",
+              "start": 4.038,
+              "end": 4.165
+            },
+            {
+              "w": "second",
+              "start": 4.165,
+              "end": 4.507
+            },
+            {
+              "w": "burn",
+              "start": 4.507,
+              "end": 4.762
+            },
+            {
+              "w": "keeps",
+              "start": 4.762,
+              "end": 5.061
+            },
+            {
+              "w": "you",
+              "start": 5.061,
+              "end": 5.274
+            },
+            {
+              "w": "there,",
+              "start": 5.274,
+              "end": 5.7
+            },
+            {
+              "w": "10",
+              "start": 5.7,
+              "end": 5.871
+            },
+            {
+              "w": "kilometres",
+              "start": 5.871,
+              "end": 6.382
+            },
+            {
+              "w": "below.",
+              "start": 6.382,
+              "end": 6.809
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "faster",
+      "audioFile": "voice/faster.wav",
+      "duration": 7.839,
+      "sentences": [
+        {
+          "text": "Down here, gravity pulls harder, so you have to move faster to stay up.",
+          "start": 0.15,
+          "end": 3.955,
+          "words": [
+            {
+              "w": "Down",
+              "start": 0.15,
+              "end": 0.398
+            },
+            {
+              "w": "here,",
+              "start": 0.398,
+              "end": 0.77
+            },
+            {
+              "w": "gravity",
+              "start": 0.77,
+              "end": 1.143
+            },
+            {
+              "w": "pulls",
+              "start": 1.143,
+              "end": 1.432
+            },
+            {
+              "w": "harder,",
+              "start": 1.432,
+              "end": 1.887
+            },
+            {
+              "w": "so",
+              "start": 1.887,
+              "end": 2.053
+            },
+            {
+              "w": "you",
+              "start": 2.053,
+              "end": 2.259
+            },
+            {
+              "w": "have",
+              "start": 2.259,
+              "end": 2.508
+            },
+            {
+              "w": "to",
+              "start": 2.508,
+              "end": 2.673
+            },
+            {
+              "w": "move",
+              "start": 2.673,
+              "end": 2.921
+            },
+            {
+              "w": "faster",
+              "start": 2.921,
+              "end": 3.252
+            },
+            {
+              "w": "to",
+              "start": 3.252,
+              "end": 3.417
+            },
+            {
+              "w": "stay",
+              "start": 3.417,
+              "end": 3.666
+            },
+            {
+              "w": "up.",
+              "start": 3.666,
+              "end": 3.955
+            }
+          ]
+        },
+        {
+          "text": "You end up about 20 kilometres an hour faster than before.",
+          "start": 4.235,
+          "end": 7.559,
+          "words": [
+            {
+              "w": "You",
+              "start": 4.235,
+              "end": 4.466
+            },
+            {
+              "w": "end",
+              "start": 4.466,
+              "end": 4.697
+            },
+            {
+              "w": "up",
+              "start": 4.697,
+              "end": 4.881
+            },
+            {
+              "w": "about",
+              "start": 4.881,
+              "end": 5.204
+            },
+            {
+              "w": "20",
+              "start": 5.204,
+              "end": 5.389
+            },
+            {
+              "w": "kilometres",
+              "start": 5.389,
+              "end": 5.943
+            },
+            {
+              "w": "an",
+              "start": 5.943,
+              "end": 6.128
+            },
+            {
+              "w": "hour",
+              "start": 6.128,
+              "end": 6.405
+            },
+            {
+              "w": "faster",
+              "start": 6.405,
+              "end": 6.774
+            },
+            {
+              "w": "than",
+              "start": 6.774,
+              "end": 7.051
+            },
+            {
+              "w": "before.",
+              "start": 7.051,
+              "end": 7.559
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "lap",
+      "audioFile": "voice/lap.wav",
+      "duration": 3.878,
+      "sentences": [
+        {
+          "text": "Your lap is also shorter: about 12 seconds less per orbit.",
+          "start": 0.15,
+          "end": 3.598,
+          "words": [
+            {
+              "w": "Your",
+              "start": 0.15,
+              "end": 0.43
+            },
+            {
+              "w": "lap",
+              "start": 0.43,
+              "end": 0.663
+            },
+            {
+              "w": "is",
+              "start": 0.663,
+              "end": 0.849
+            },
+            {
+              "w": "also",
+              "start": 0.849,
+              "end": 1.128
+            },
+            {
+              "w": "shorter:",
+              "start": 1.128,
+              "end": 1.688
+            },
+            {
+              "w": "about",
+              "start": 1.688,
+              "end": 2.014
+            },
+            {
+              "w": "12",
+              "start": 2.014,
+              "end": 2.2
+            },
+            {
+              "w": "seconds",
+              "start": 2.2,
+              "end": 2.619
+            },
+            {
+              "w": "less",
+              "start": 2.619,
+              "end": 2.899
+            },
+            {
+              "w": "per",
+              "start": 2.899,
+              "end": 3.132
+            },
+            {
+              "w": "orbit.",
+              "start": 3.132,
+              "end": 3.598
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "audioFile": "voice/payoff.wav",
+      "duration": 7.282,
+      "sentences": [
+        {
+          "text": "That adds up to about 94 kilometres gained on the station, every single orbit.",
+          "start": 0.15,
+          "end": 4.996,
+          "words": [
+            {
+              "w": "That",
+              "start": 0.15,
+              "end": 0.45
+            },
+            {
+              "w": "adds",
+              "start": 0.45,
+              "end": 0.75
+            },
+            {
+              "w": "up",
+              "start": 0.75,
+              "end": 0.949
+            },
+            {
+              "w": "to",
+              "start": 0.949,
+              "end": 1.149
+            },
+            {
+              "w": "about",
+              "start": 1.149,
+              "end": 1.499
+            },
+            {
+              "w": "94",
+              "start": 1.499,
+              "end": 1.699
+            },
+            {
+              "w": "kilometres",
+              "start": 1.699,
+              "end": 2.298
+            },
+            {
+              "w": "gained",
+              "start": 2.298,
+              "end": 2.698
+            },
+            {
+              "w": "on",
+              "start": 2.698,
+              "end": 2.898
+            },
+            {
+              "w": "the",
+              "start": 2.898,
+              "end": 3.148
+            },
+            {
+              "w": "station,",
+              "start": 3.148,
+              "end": 3.747
+            },
+            {
+              "w": "every",
+              "start": 3.747,
+              "end": 4.097
+            },
+            {
+              "w": "single",
+              "start": 4.097,
+              "end": 4.496
+            },
+            {
+              "w": "orbit.",
+              "start": 4.496,
+              "end": 4.996
+            }
+          ]
+        },
+        {
+          "text": "Once you're close, you climb back up.",
+          "start": 5.276,
+          "end": 7.002,
+          "words": [
+            {
+              "w": "Once",
+              "start": 5.276,
+              "end": 5.487
+            },
+            {
+              "w": "you're",
+              "start": 5.487,
+              "end": 5.769
+            },
+            {
+              "w": "close,",
+              "start": 5.769,
+              "end": 6.121
+            },
+            {
+              "w": "you",
+              "start": 6.121,
+              "end": 6.297
+            },
+            {
+              "w": "climb",
+              "start": 6.297,
+              "end": 6.544
+            },
+            {
+              "w": "back",
+              "start": 6.544,
+              "end": 6.755
+            },
+            {
+              "w": "up.",
+              "start": 6.755,
+              "end": 7.002
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 1.952,
+      "sentences": [
+        {
+          "text": "Follow for more weird physics.",
+          "start": 0.15,
+          "end": 1.672,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.47
+            },
+            {
+              "w": "for",
+              "start": 0.47,
+              "end": 0.671
+            },
+            {
+              "w": "more",
+              "start": 0.671,
+              "end": 0.911
+            },
+            {
+              "w": "weird",
+              "start": 0.911,
+              "end": 1.191
+            },
+            {
+              "w": "physics.",
+              "start": 1.191,
+              "end": 1.672
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
