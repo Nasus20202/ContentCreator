@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | sky-this-week-2026-12-21-eu-central |
 | Series | sky-this-week |
-| Stage | **published** |
+| Stage | **approved** |
 | Created | 2026-11-12T10:01:28.022Z |
 | Location | central Europe (50°, 15°, Europe/Warsaw) |
 | Window | 2026-12-20T23:00:00.000Z → 2026-12-27T23:00:00.000Z |
@@ -271,3 +271,4 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-th
 | 2026-11-14 23:33:42 | claude | published | stage.advance | d4d1570 |
 | 2026-11-15 00:33:44 | claude | publish | publish.unschedule | 7613fe4 |
 | 2026-11-15 08:41:28 | claude | published | episode.rename | 0d80a88 |
+| 2026-12-07 19:54:52 | claude | approved | stage.regress | 09c4436 |

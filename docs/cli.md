@@ -294,6 +294,20 @@ Options:
   -h, --help       display help for command
 ```
 
+## cc publish sync
+
+```text
+Usage: cc publish sync [options] <episode>
+
+set a fully unscheduled episode back to approved (reads local records, no Buffer
+calls)
+
+Options:
+  --actor <actor>  who performs this step (choices: "pipeline", "claude",
+                   "human", default: "pipeline")
+  -h, --help       display help for command
+```
+
 ## cc publish channels
 
 ```text

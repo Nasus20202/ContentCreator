@@ -22,6 +22,7 @@ const COMMANDS = [
   'publish episode',
   'publish reschedule',
   'publish unschedule',
+  'publish sync',
   'publish channels',
   'decision',
   'metrics add',

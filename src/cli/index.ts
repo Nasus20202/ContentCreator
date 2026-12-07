@@ -545,6 +545,17 @@ pub
     if (attempt.targets.some((t) => t.status === 'failed')) process.exitCode = 1;
   });
 pub
+  .command('sync')
+  .description('set a fully unscheduled episode back to approved (reads local records, no Buffer calls)')
+  .argument('<episode>')
+  .addOption(actorOpt())
+  .action((id: string, o: { actor: Actor }) => {
+    const ep = Episode.load(id);
+    const changed = stages.syncPublishStage(ep, o.actor);
+    if (changed) refreshReport(id);
+    say(`${changed ? 'stage reset to' : 'unchanged, stage is'} ${ep.stage}`);
+  });
+pub
   .command('episode', { isDefault: true })
   .argument('<episode>')
   .addOption(new Option('--mode <mode>').choices(['now', 'schedule', 'draft']))

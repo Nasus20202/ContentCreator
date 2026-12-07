@@ -75,7 +75,7 @@ of the already-created posts are kept. If the copy changed too, delete the posts
 
 ## Freeing queue slots
 
-`cc publish unschedule <id>` deletes an episode's still-scheduled posts from Buffer (already-published posts are never touched) and records an `unschedule` attempt. The episode stays approved; schedule it again with `cc publish <id> --mode schedule --at …` when it is within the 10-day window.
+`cc publish unschedule <id>` deletes an episode's still-scheduled posts from Buffer (already-published posts are never touched) and records an `unschedule` attempt. Once no post is left, the episode goes back to the `approved` stage (`cc publish sync <id>` does the same from the records alone); schedule it again with `cc publish <id> --mode schedule --at …` when it is within the 10-day window.
 
 ## Limits and caveats
 

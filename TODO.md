@@ -48,13 +48,13 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Housekeeping
 
-- [ ] `cc status` shows Sky This Week Dec 21 and Jan 4 as "published", but both were unscheduled on 2026-11-15 and
-      are not in Buffer. Fix the stage after `publish unschedule`.
 - [ ] **Flight 15 footage** is SpaceX's (standard YouTube licence), used by owner decision (see the episode's
       decisions). If a CC-licensed clip appears on Wikimedia Commons, prefer it for future Starship episodes.
 
 ## Done
 
+- [x] 2026-12-07 Fixed `publish unschedule` leaving episodes as "published"; added `cc publish sync` and reset the
+      affected episodes to approved.
 - [x] 2026-12-07 Produced and Claude-approved the five videos for 19, 20, 21, 22 and 24 Dec (not scheduled: Buffer
       was full).
 - [x] 2026-12-07 Produced, Claude-approved and scheduled Cosmic Top 5 slowest spins (15 Dec), Mission Control Hera

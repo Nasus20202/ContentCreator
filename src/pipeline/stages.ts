@@ -493,7 +493,19 @@ export async function unschedule(
   ep.log(actor, 'publish', 'publish.unschedule', {
     targets: attempt.targets.map((t) => `${t.platform}:${t.status}`),
   });
+  syncPublishStage(ep, actor);
   return attempt;
+}
+
+/**
+ * Moves a `published` episode back to `approved` when none of its posts is left in the provider
+ * (all were unscheduled). Local records only; returns whether the stage changed.
+ */
+export function syncPublishStage(ep: Episode, actor: Actor): boolean {
+  if (ep.stage !== 'published' || !fs.existsSync(ep.paths.publish)) return false;
+  if (livePosts(readJson(ep.paths.publish, PublishRecord)).size > 0) return false;
+  ep.advance('approved', actor);
+  return true;
 }
 
 /** Moves the scheduled posts of the latest real submission to a new time; recorded as a `reschedule` attempt. */

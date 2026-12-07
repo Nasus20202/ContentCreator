@@ -101,3 +101,4 @@
 {"ts":"2026-11-14T23:33:53.686Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"d4d1570"}
 {"ts":"2026-11-15T00:33:46.041Z","actor":"claude","stage":"publish","action":"publish.unschedule","details":{"targets":["youtube:deleted","tiktok:deleted","instagram:deleted"]},"gitSha":"7613fe4"}
 {"ts":"2026-11-15T08:41:29.309Z","actor":"claude","stage":"published","action":"episode.rename","details":{"from":"sky-this-week-2027-01-04-eu-central","to":"sky-this-week-2027-01-04-eu-central","planHash":{"from":"2f8d478005caea25","to":"2f8d478005caea25"}},"gitSha":"0d80a88"}
+{"ts":"2026-12-07T19:54:53.221Z","actor":"claude","stage":"approved","action":"stage.regress","details":{"from":"published","to":"approved","hashes":{}},"gitSha":"09c4436"}

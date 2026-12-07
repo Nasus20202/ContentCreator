@@ -277,10 +277,18 @@ describe('pipeline stages', () => {
     // the failed deletion is still live; the deleted one is not
     expect([...livePosts(record).keys()]).toEqual(['tiktok']);
     expect(ep.logs().at(-1)?.action).toBe('publish.unschedule');
+    // one post is still live, so the episode still counts as published
+    expect(ep.stage).toBe('published');
+    // once the last post is gone it is approved again, with the approval kept
+    await stages.unschedule(ep, { endpoint: 'https://buffer.test', remove: () => Promise.resolve() }, 'claude');
+    expect(ep.stage).toBe('approved');
+    expect(ep.manifest.approvals).toHaveLength(1);
+    expect(stages.syncPublishStage(ep, 'claude')).toBe(false);
     // scheduling again makes both live with new ids
     await publishAt('2099-02-01T17:00:00Z', 'P2');
     const again = livePosts(readJson(ep.paths.publish, PublishRecord));
     expect([...again.values()].map((x) => x.target.postId).sort()).toEqual(['P2-tt', 'P2-yt']);
+    expect(ep.stage).toBe('published');
   });
 
   it('refuses to unschedule posts that are already out', async () => {
