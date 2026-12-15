@@ -146,6 +146,16 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/o
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-15T22:14:06.579Z · buffer · schedule for 2026-12-26T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -187,3 +197,4 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/o
 | 2026-12-15 21:33:17 | claude | approved | stage.advance | 173381d |
 | 2026-12-15 21:41:14 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:44:12 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 22:14:13 | claude | publish | publish.submit | 00d405f |

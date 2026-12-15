@@ -115,6 +115,115 @@
       "provider": "buffer",
       "endpoint": "https://api.buffer.com",
       "videoSha256": "9eff1ae0e959ecfe5efe53ee5e628b1c1b84e40aa596d4b9dfbe3247df9184b4",
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "The Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.\n\n#space #astronomy #nasa #astrophotography #jameswebb #pillarsofcreation",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-26T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Those red orbs in the Pillars of Creation are newborn stars 🌌",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Those red orbs in the Pillars of Creation are newborn stars 🌌\n\nThe Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.\n\n#space #astronomy #nasa #astrophotography #jameswebb #pillarsofcreation",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-26T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Those red orbs in the Pillars of Creation are newborn stars 🌌\n\nThe Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation\nNASA Science, Pillars of Creation (NIRCam Image)\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.\n\n#space #astronomy #nasa #astrophotography #jameswebb #pillarsofcreation",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-26T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T22:14:06.579Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-26T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "9eff1ae0e959ecfe5efe53ee5e628b1c1b84e40aa596d4b9dfbe3247df9184b4",
       "targets": [
         {
           "platform": "youtube",
