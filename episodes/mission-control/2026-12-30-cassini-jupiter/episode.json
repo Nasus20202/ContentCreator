@@ -1,0 +1,20 @@
+{
+  "id": "mission-control-2026-12-30-cassini-jupiter",
+  "series": "mission-control",
+  "createdAt": "2026-12-15T20:59:32.150Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "46156e4cae73aa47",
+    "factcheckedPlan": "46156e4cae73aa47",
+    "narration": "f9057c5cf84a3ab9",
+    "video": "14fc1dea82ac09bfc9d386ded9f0692632a94372f1b66ca5debbe768a340970b"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:07:52.971Z",
+      "videoSha256": "14fc1dea82ac09bfc9d386ded9f0692632a94372f1b66ca5debbe768a340970b"
+    }
+  ]
+}

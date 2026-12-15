@@ -1,0 +1,153 @@
+{
+  "episodeId": "sky-this-week-2026-12-28-eu-central",
+  "series": "sky-this-week",
+  "title": "Sky This Week · Dec 28–Jan 3 · central Europe",
+  "badge": "Sky this week · Dec 28–Jan 3",
+  "location": { "id": "eu-central", "label": "central Europe", "lat": 50, "lon": 15, "timeZone": "Europe/Warsaw" },
+  "voice": { "id": "af_heart", "speed": 1.05 },
+  "music": { "enabled": true, "volume": 0.14 },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Monday before dawn, the Moon passes close to Mars.",
+        "They come within 5.6 degrees, high in the south-east.",
+        "The Moon is seventy-three percent lit at closest approach."
+      ],
+      "factIds": ["moon-mars-2026-12-28-sep", "moon-mars-2026-12-28-view", "moon-mars-2026-12-28-illum"],
+      "chips": [
+        { "text": "MON 28 DEC · BEFORE DAWN", "from": 0.2, "to": { "sentence": 1, "edge": "start", "offset": 0 } }
+      ],
+      "title": { "kicker": "Moon meets Mars", "title": "Mon 28 Dec", "from": 0.1, "to": 3 },
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2026-12-28T01:42:52.982Z",
+        "bodies": ["Moon", "Mars"],
+        "camera": [
+          { "at": 0, "target": { "midpoint": ["Moon", "Mars"] }, "fov": 70, "dAz": 8, "dAlt": -4 },
+          { "at": { "sentence": 2, "edge": "end", "offset": 0 }, "target": { "midpoint": ["Moon", "Mars"] }, "fov": 42, "dAz": 0, "dAlt": 0 }
+        ],
+        "labels": [],
+        "starLabels": [],
+        "twilight": 0.08,
+        "constellationLines": 0.06
+      }
+    },
+    {
+      "id": "where",
+      "narration": [
+        "Look high in the south-east in the small hours of Monday.",
+        "The pair sit well up, easy to pick out with the naked eye."
+      ],
+      "factIds": ["moon-mars-2026-12-28-view", "moon-mars-2026-12-28-sep"],
+      "chips": [
+        { "text": "HIGH IN THE SOUTH-EAST", "from": 0.2, "to": { "sentence": 1, "edge": "start", "offset": -0.2 } },
+        { "text": "NAKED EYE · NO TELESCOPE", "from": { "sentence": 1, "edge": "start", "offset": 0 } }
+      ],
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2026-12-28T01:42:52.982Z",
+        "bodies": ["Moon", "Mars"],
+        "camera": [
+          { "at": 0, "target": { "midpoint": ["Moon", "Mars"] }, "fov": 38, "dAz": 5, "dAlt": -3 },
+          { "at": { "sentence": 1, "edge": "end", "offset": 0 }, "target": { "midpoint": ["Moon", "Mars"] }, "fov": 26, "dAz": 0, "dAlt": 0 }
+        ],
+        "labels": [
+          { "body": "Mars", "text": "Mars", "side": "left", "from": 0.8 },
+          { "body": "Moon", "text": "Moon", "side": "right", "from": 1.2 }
+        ],
+        "separation": { "a": "Moon", "b": "Mars", "text": "5.6°", "from": 1.5 },
+        "starLabels": [],
+        "twilight": 0.08,
+        "constellationLines": 0.06
+      }
+    },
+    {
+      "id": "venus",
+      "narration": [
+        "On Sunday, Venus reaches its greatest morning elongation.",
+        "It sits forty-seven degrees from the Sun, low in the south-east before dawn.",
+        "It is the brightest light in that dawn sky."
+      ],
+      "factIds": ["elongation-venus-2027-01-03", "visible-venus-2026-12-31"],
+      "chips": [
+        { "text": "SUN 3 JAN · BEFORE DAWN", "from": 0.2 }
+      ],
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-03T05:26:03.410Z",
+        "bodies": ["Venus"],
+        "camera": [
+          { "at": 0, "target": { "body": "Venus" }, "fov": 62, "dAz": 8, "dAlt": -5 },
+          { "at": { "sentence": 1, "edge": "end", "offset": 0 }, "target": { "body": "Venus" }, "fov": 44, "dAz": 0, "dAlt": 0 }
+        ],
+        "labels": [
+          { "body": "Venus", "text": "Venus", "side": "right", "from": 0.8 }
+        ],
+        "starLabels": [],
+        "twilight": 0.25,
+        "constellationLines": 0.05
+      }
+    },
+    {
+      "id": "quadrantids",
+      "narration": [
+        "And a meteor shower rounds off the week.",
+        "The Quadrantids peak on the night of the third into the fourth."
+      ],
+      "factIds": ["meteors-quadrantids-2027-01-03-peak"],
+      "chips": [
+        { "text": "QUADRANTIDS · PEAK 3–4 JAN", "from": 0.2 }
+      ],
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-04T05:22:17.337Z",
+        "bodies": [],
+        "radiant": { "ra": 230, "dec": 49 },
+        "camera": [
+          { "at": 0, "target": { "radiant": true }, "fov": 85, "dAz": -4, "dAlt": -6 },
+          { "at": { "sentence": 1, "edge": "end", "offset": 0 }, "target": { "radiant": true }, "fov": 66, "dAz": 3, "dAlt": -3 }
+        ],
+        "labels": [],
+        "starLabels": [],
+        "meteors": { "perSecond": 0.7, "from": 0.5 },
+        "twilight": 0.08,
+        "constellationLines": 0.08
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Positions calculated for central Europe.",
+        "Follow, so you don't miss next week's sky.",
+        "Clear skies."
+      ],
+      "factIds": ["episode-location", "episode-window"],
+      "chips": [],
+      "captions": true,
+      "template": "outro",
+      "params": {
+        "kicker": "Next week's sky",
+        "cta": "Follow\nso you don't\nmiss it",
+        "footnote": "50°N 15°E",
+        "sky": {
+          "time": "2026-12-28T01:42:52.982Z",
+          "bodies": ["Moon", "Mars"],
+          "camera": [
+            { "at": 0, "target": { "azAlt": [140, 40] }, "fov": 100, "dAz": 0, "dAlt": 0 },
+            { "at": 2.5, "target": { "azAlt": [150, 46] }, "fov": 112, "dAz": 0, "dAlt": 0 }
+          ]
+        }
+      }
+    }
+  ],
+  "post": {
+    "title": "Moon meets Mars before dawn on Monday 🌕♂️",
+    "description": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+    "hashtags": ["#astronomy", "#stargazing", "#nightsky", "#space", "#mars", "#venus", "#quadrantids"]
+  }
+}

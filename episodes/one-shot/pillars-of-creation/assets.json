@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "id": "pillars",
+      "kind": "image",
+      "file": "assets/pillars.jpg",
+      "sha256": "9c5ea5aa776ab06b7bc8a86b4027fd606252e831f8a96e94e84ea66afeafc428",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+        "pageUrl": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+        "title": "Pillars of Creation (NIRCam Image)",
+        "credit": "NASA, ESA, CSA, STScI",
+        "license": "NASA, ESA, CSA, STScI release credit; no licence stated on NASA Science asset page",
+        "derivation": "Converted NASA Science 1155x2000 PNG rendition to JPEG; cropped/zoomed in the video. NASA library search did not surface this Webb NIRCam image, so the official NASA Science asset rendition was downloaded directly."
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:23:18.603Z"
+    }
+  ]
+}

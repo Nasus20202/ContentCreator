@@ -1,0 +1,199 @@
+{
+  "episodeId": "one-shot-neptune-rings",
+  "series": "one-shot",
+  "title": "One Shot · Neptune's rings",
+  "badge": "One Shot · Neptune",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "That bright, spiky star is not Neptune.",
+        "It is Triton, a moon, outshining the whole planet."
+      ],
+      "factIds": [
+        "triton"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "neptune-webb",
+        "zoom": [
+          1,
+          1.08
+        ],
+        "focus": [
+          0.5,
+          0.55
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "One Shot",
+        "title": "Spot the real Neptune",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "how",
+      "narration": [
+        "NASA's Webb telescope released this view in September 2022.",
+        "Its near-infrared camera does not see blue, so Neptune glows pale here instead."
+      ],
+      "factIds": [
+        "release",
+        "infrared"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "neptune-webb",
+        "zoom": [
+          1.08,
+          1.22
+        ],
+        "focus": [
+          0.5,
+          0.55
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "find",
+      "narration": [
+        "Now look low in the frame, at the ringed planet.",
+        "Some of those rings had not been detected since Voyager 2 flew by in 1989.",
+        "This is the clearest view in more than thirty years."
+      ],
+      "factIds": [
+        "voyager-1989",
+        "release"
+      ],
+      "chips": [
+        {
+          "text": "RINGS HIDDEN SINCE 1989",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "neptune-webb",
+        "zoom": [
+          1.22,
+          1.55
+        ],
+        "focus": [
+          0.55,
+          0.62
+        ],
+        "fit": "cover",
+        "marker": {
+          "label": "Neptune",
+          "from": {
+            "sentence": 0,
+            "edge": "start",
+            "offset": 0.3
+          }
+        }
+      }
+    },
+    {
+      "id": "scale",
+      "narration": [
+        "Neptune is thirty times farther from the Sun than Earth.",
+        "A faint, dusty ring system, finally brought back into view."
+      ],
+      "factIds": [
+        "sun-distance",
+        "release",
+        "voyager-1989"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Distance from the Sun",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "Earth",
+            "value": 1,
+            "display": "Earth distance"
+          },
+          {
+            "label": "Neptune",
+            "value": 30,
+            "display": "30x farther"
+          }
+        ],
+        "note": "Drawn to scale · NASA"
+      }
+    },
+    {
+      "id": "wide",
+      "narration": [
+        "Webb also captured seven of Neptune's fourteen known moons.",
+        "And Triton, covered in frozen nitrogen, reflects about 70 percent of the sunlight hitting it."
+      ],
+      "factIds": [
+        "moons",
+        "triton"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "neptune-webb",
+        "zoom": [
+          1.45,
+          1.05
+        ],
+        "focus": [
+          0.5,
+          0.55
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "One photo, one detail.",
+        "Follow for the next one."
+      ],
+      "factIds": [
+        "triton",
+        "image-licence"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "One Shot",
+        "cta": "FOLLOW\nFOR ONE PHOTO\nA WEEK",
+        "footnote": "Image: NASA, ESA, CSA, STScI · CC BY 4.0"
+      }
+    }
+  ],
+  "post": {
+    "title": "That bright star isn't Neptune — a moon stole its photo 🌌🔭",
+    "description": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#nasa",
+      "#astrophotography",
+      "#jameswebb",
+      "#neptune"
+    ]
+  }
+}

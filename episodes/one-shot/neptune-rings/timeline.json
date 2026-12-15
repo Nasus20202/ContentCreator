@@ -1,0 +1,771 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "9fa2398fbd26af90",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 5.766,
+      "sentences": [
+        {
+          "text": "That bright, spiky star is not Neptune.",
+          "start": 0.15,
+          "end": 2.298,
+          "words": [
+            {
+              "w": "That",
+              "start": 0.15,
+              "end": 0.403
+            },
+            {
+              "w": "bright,",
+              "start": 0.403,
+              "end": 0.866
+            },
+            {
+              "w": "spiky",
+              "start": 0.866,
+              "end": 1.161
+            },
+            {
+              "w": "star",
+              "start": 1.161,
+              "end": 1.414
+            },
+            {
+              "w": "is",
+              "start": 1.414,
+              "end": 1.582
+            },
+            {
+              "w": "not",
+              "start": 1.582,
+              "end": 1.793
+            },
+            {
+              "w": "Neptune.",
+              "start": 1.793,
+              "end": 2.298
+            }
+          ]
+        },
+        {
+          "text": "It is Triton, a moon, outshining the whole planet.",
+          "start": 2.578,
+          "end": 5.486,
+          "words": [
+            {
+              "w": "It",
+              "start": 2.578,
+              "end": 2.755
+            },
+            {
+              "w": "is",
+              "start": 2.755,
+              "end": 2.931
+            },
+            {
+              "w": "Triton,",
+              "start": 2.931,
+              "end": 3.415
+            },
+            {
+              "w": "a",
+              "start": 3.415,
+              "end": 3.548
+            },
+            {
+              "w": "moon,",
+              "start": 3.548,
+              "end": 3.944
+            },
+            {
+              "w": "outshining",
+              "start": 3.944,
+              "end": 4.473
+            },
+            {
+              "w": "the",
+              "start": 4.473,
+              "end": 4.693
+            },
+            {
+              "w": "whole",
+              "start": 4.693,
+              "end": 5.001
+            },
+            {
+              "w": "planet.",
+              "start": 5.001,
+              "end": 5.486
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "how",
+      "audioFile": "voice/how.wav",
+      "duration": 9.329,
+      "sentences": [
+        {
+          "text": "NASA's Webb telescope released this view in September 2022.",
+          "start": 0.15,
+          "end": 4.242,
+          "words": [
+            {
+              "w": "NASA's",
+              "start": 0.15,
+              "end": 0.611
+            },
+            {
+              "w": "Webb",
+              "start": 0.611,
+              "end": 0.957
+            },
+            {
+              "w": "telescope",
+              "start": 0.957,
+              "end": 1.591
+            },
+            {
+              "w": "released",
+              "start": 1.591,
+              "end": 2.167
+            },
+            {
+              "w": "this",
+              "start": 2.167,
+              "end": 2.513
+            },
+            {
+              "w": "view",
+              "start": 2.513,
+              "end": 2.859
+            },
+            {
+              "w": "in",
+              "start": 2.859,
+              "end": 3.09
+            },
+            {
+              "w": "September",
+              "start": 3.09,
+              "end": 3.724
+            },
+            {
+              "w": "2022.",
+              "start": 3.724,
+              "end": 4.242
+            }
+          ]
+        },
+        {
+          "text": "Its near-infrared camera does not see blue, so Neptune glows pale here instead.",
+          "start": 4.522,
+          "end": 9.049,
+          "words": [
+            {
+              "w": "Its",
+              "start": 4.522,
+              "end": 4.758
+            },
+            {
+              "w": "near-infrared",
+              "start": 4.758,
+              "end": 5.418
+            },
+            {
+              "w": "camera",
+              "start": 5.418,
+              "end": 5.796
+            },
+            {
+              "w": "does",
+              "start": 5.796,
+              "end": 6.079
+            },
+            {
+              "w": "not",
+              "start": 6.079,
+              "end": 6.314
+            },
+            {
+              "w": "see",
+              "start": 6.314,
+              "end": 6.55
+            },
+            {
+              "w": "blue,",
+              "start": 6.55,
+              "end": 6.975
+            },
+            {
+              "w": "so",
+              "start": 6.975,
+              "end": 7.163
+            },
+            {
+              "w": "Neptune",
+              "start": 7.163,
+              "end": 7.588
+            },
+            {
+              "w": "glows",
+              "start": 7.588,
+              "end": 7.918
+            },
+            {
+              "w": "pale",
+              "start": 7.918,
+              "end": 8.201
+            },
+            {
+              "w": "here",
+              "start": 8.201,
+              "end": 8.484
+            },
+            {
+              "w": "instead.",
+              "start": 8.484,
+              "end": 9.049
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "find",
+      "audioFile": "voice/find.wav",
+      "duration": 10.898,
+      "sentences": [
+        {
+          "text": "Now look low in the frame, at the ringed planet.",
+          "start": 0.15,
+          "end": 2.636,
+          "words": [
+            {
+              "w": "Now",
+              "start": 0.15,
+              "end": 0.347
+            },
+            {
+              "w": "look",
+              "start": 0.347,
+              "end": 0.584
+            },
+            {
+              "w": "low",
+              "start": 0.584,
+              "end": 0.781
+            },
+            {
+              "w": "in",
+              "start": 0.781,
+              "end": 0.939
+            },
+            {
+              "w": "the",
+              "start": 0.939,
+              "end": 1.136
+            },
+            {
+              "w": "frame,",
+              "start": 1.136,
+              "end": 1.531
+            },
+            {
+              "w": "at",
+              "start": 1.531,
+              "end": 1.689
+            },
+            {
+              "w": "the",
+              "start": 1.689,
+              "end": 1.886
+            },
+            {
+              "w": "ringed",
+              "start": 1.886,
+              "end": 2.202
+            },
+            {
+              "w": "planet.",
+              "start": 2.202,
+              "end": 2.636
+            }
+          ]
+        },
+        {
+          "text": "Some of those rings had not been detected since Voyager 2 flew by in 1989.",
+          "start": 2.916,
+          "end": 7.991,
+          "words": [
+            {
+              "w": "Some",
+              "start": 2.916,
+              "end": 3.247
+            },
+            {
+              "w": "of",
+              "start": 3.247,
+              "end": 3.467
+            },
+            {
+              "w": "those",
+              "start": 3.467,
+              "end": 3.853
+            },
+            {
+              "w": "rings",
+              "start": 3.853,
+              "end": 4.24
+            },
+            {
+              "w": "had",
+              "start": 4.24,
+              "end": 4.515
+            },
+            {
+              "w": "not",
+              "start": 4.515,
+              "end": 4.791
+            },
+            {
+              "w": "been",
+              "start": 4.791,
+              "end": 5.122
+            },
+            {
+              "w": "detected",
+              "start": 5.122,
+              "end": 5.674
+            },
+            {
+              "w": "since",
+              "start": 5.674,
+              "end": 6.06
+            },
+            {
+              "w": "Voyager",
+              "start": 6.06,
+              "end": 6.557
+            },
+            {
+              "w": "2",
+              "start": 6.557,
+              "end": 6.722
+            },
+            {
+              "w": "flew",
+              "start": 6.722,
+              "end": 7.053
+            },
+            {
+              "w": "by",
+              "start": 7.053,
+              "end": 7.274
+            },
+            {
+              "w": "in",
+              "start": 7.274,
+              "end": 7.495
+            },
+            {
+              "w": "1989.",
+              "start": 7.495,
+              "end": 7.991
+            }
+          ]
+        },
+        {
+          "text": "This is the clearest view in more than thirty years.",
+          "start": 8.271,
+          "end": 10.618,
+          "words": [
+            {
+              "w": "This",
+              "start": 8.271,
+              "end": 8.488
+            },
+            {
+              "w": "is",
+              "start": 8.488,
+              "end": 8.632
+            },
+            {
+              "w": "the",
+              "start": 8.632,
+              "end": 8.813
+            },
+            {
+              "w": "clearest",
+              "start": 8.813,
+              "end": 9.174
+            },
+            {
+              "w": "view",
+              "start": 9.174,
+              "end": 9.39
+            },
+            {
+              "w": "in",
+              "start": 9.39,
+              "end": 9.535
+            },
+            {
+              "w": "more",
+              "start": 9.535,
+              "end": 9.752
+            },
+            {
+              "w": "than",
+              "start": 9.752,
+              "end": 9.968
+            },
+            {
+              "w": "thirty",
+              "start": 9.968,
+              "end": 10.257
+            },
+            {
+              "w": "years.",
+              "start": 10.257,
+              "end": 10.618
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scale",
+      "audioFile": "voice/scale.wav",
+      "duration": 6.854,
+      "sentences": [
+        {
+          "text": "Neptune is thirty times farther from the Sun than Earth.",
+          "start": 0.15,
+          "end": 3.06,
+          "words": [
+            {
+              "w": "Neptune",
+              "start": 0.15,
+              "end": 0.53
+            },
+            {
+              "w": "is",
+              "start": 0.53,
+              "end": 0.698
+            },
+            {
+              "w": "thirty",
+              "start": 0.698,
+              "end": 1.036
+            },
+            {
+              "w": "times",
+              "start": 1.036,
+              "end": 1.331
+            },
+            {
+              "w": "farther",
+              "start": 1.331,
+              "end": 1.711
+            },
+            {
+              "w": "from",
+              "start": 1.711,
+              "end": 1.964
+            },
+            {
+              "w": "the",
+              "start": 1.964,
+              "end": 2.174
+            },
+            {
+              "w": "Sun",
+              "start": 2.174,
+              "end": 2.385
+            },
+            {
+              "w": "than",
+              "start": 2.385,
+              "end": 2.638
+            },
+            {
+              "w": "Earth.",
+              "start": 2.638,
+              "end": 3.06
+            }
+          ]
+        },
+        {
+          "text": "A faint, dusty ring system, finally brought back into view.",
+          "start": 3.34,
+          "end": 6.574,
+          "words": [
+            {
+              "w": "A",
+              "start": 3.34,
+              "end": 3.468
+            },
+            {
+              "w": "faint,",
+              "start": 3.468,
+              "end": 3.893
+            },
+            {
+              "w": "dusty",
+              "start": 3.893,
+              "end": 4.191
+            },
+            {
+              "w": "ring",
+              "start": 4.191,
+              "end": 4.447
+            },
+            {
+              "w": "system,",
+              "start": 4.447,
+              "end": 4.915
+            },
+            {
+              "w": "finally",
+              "start": 4.915,
+              "end": 5.298
+            },
+            {
+              "w": "brought",
+              "start": 5.298,
+              "end": 5.68
+            },
+            {
+              "w": "back",
+              "start": 5.68,
+              "end": 5.936
+            },
+            {
+              "w": "into",
+              "start": 5.936,
+              "end": 6.191
+            },
+            {
+              "w": "view.",
+              "start": 6.191,
+              "end": 6.574
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "wide",
+      "audioFile": "voice/wide.wav",
+      "duration": 9.751,
+      "sentences": [
+        {
+          "text": "Webb also captured seven of Neptune's fourteen known moons.",
+          "start": 0.15,
+          "end": 3.576,
+          "words": [
+            {
+              "w": "Webb",
+              "start": 0.15,
+              "end": 0.439
+            },
+            {
+              "w": "also",
+              "start": 0.439,
+              "end": 0.729
+            },
+            {
+              "w": "captured",
+              "start": 0.729,
+              "end": 1.211
+            },
+            {
+              "w": "seven",
+              "start": 1.211,
+              "end": 1.549
+            },
+            {
+              "w": "of",
+              "start": 1.549,
+              "end": 1.742
+            },
+            {
+              "w": "Neptune's",
+              "start": 1.742,
+              "end": 2.273
+            },
+            {
+              "w": "fourteen",
+              "start": 2.273,
+              "end": 2.755
+            },
+            {
+              "w": "known",
+              "start": 2.755,
+              "end": 3.093
+            },
+            {
+              "w": "moons.",
+              "start": 3.093,
+              "end": 3.576
+            }
+          ]
+        },
+        {
+          "text": "And Triton, covered in frozen nitrogen, reflects about 70 percent of the sunlight hitting it.",
+          "start": 3.856,
+          "end": 9.471,
+          "words": [
+            {
+              "w": "And",
+              "start": 3.856,
+              "end": 4.1
+            },
+            {
+              "w": "Triton,",
+              "start": 4.1,
+              "end": 4.637
+            },
+            {
+              "w": "covered",
+              "start": 4.637,
+              "end": 5.076
+            },
+            {
+              "w": "in",
+              "start": 5.076,
+              "end": 5.272
+            },
+            {
+              "w": "frozen",
+              "start": 5.272,
+              "end": 5.662
+            },
+            {
+              "w": "nitrogen,",
+              "start": 5.662,
+              "end": 6.297
+            },
+            {
+              "w": "reflects",
+              "start": 6.297,
+              "end": 6.786
+            },
+            {
+              "w": "about",
+              "start": 6.786,
+              "end": 7.127
+            },
+            {
+              "w": "70",
+              "start": 7.127,
+              "end": 7.323
+            },
+            {
+              "w": "percent",
+              "start": 7.323,
+              "end": 7.762
+            },
+            {
+              "w": "of",
+              "start": 7.762,
+              "end": 7.957
+            },
+            {
+              "w": "the",
+              "start": 7.957,
+              "end": 8.202
+            },
+            {
+              "w": "sunlight",
+              "start": 8.202,
+              "end": 8.69
+            },
+            {
+              "w": "hitting",
+              "start": 8.69,
+              "end": 9.129
+            },
+            {
+              "w": "it.",
+              "start": 9.129,
+              "end": 9.471
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.367,
+      "sentences": [
+        {
+          "text": "One photo, one detail.",
+          "start": 0.15,
+          "end": 1.636,
+          "words": [
+            {
+              "w": "One",
+              "start": 0.15,
+              "end": 0.39
+            },
+            {
+              "w": "photo,",
+              "start": 0.39,
+              "end": 0.869
+            },
+            {
+              "w": "one",
+              "start": 0.869,
+              "end": 1.109
+            },
+            {
+              "w": "detail.",
+              "start": 1.109,
+              "end": 1.636
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next one.",
+          "start": 1.916,
+          "end": 3.087,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.916,
+              "end": 2.209
+            },
+            {
+              "w": "for",
+              "start": 2.209,
+              "end": 2.392
+            },
+            {
+              "w": "the",
+              "start": 2.392,
+              "end": 2.575
+            },
+            {
+              "w": "next",
+              "start": 2.575,
+              "end": 2.794
+            },
+            {
+              "w": "one.",
+              "start": 2.794,
+              "end": 3.087
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

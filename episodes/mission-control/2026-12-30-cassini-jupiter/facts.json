@@ -1,0 +1,99 @@
+{
+  "facts": [
+    {
+      "id": "flyby",
+      "statement": "NASA's Cassini spacecraft made its closest approach to Jupiter on 30 December 2000; the flyby was at a distance of about 9.7 million kilometres (6 million miles).",
+      "values": [
+        30,
+        2000,
+        9.7,
+        6
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.jpl.nasa.gov/news/cassini-mission-status/",
+        "title": "Cassini Mission Status",
+        "publisher": "NASA Jet Propulsion Laboratory",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "boost",
+      "statement": "The Jupiter flyby gave Cassini a boost from Jupiter's gravity that accelerated the spacecraft by about 2 kilometres per second (about 4,500 miles per hour).",
+      "values": [
+        2,
+        4500
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/cassini/mission-status/",
+        "title": "Mission Status",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "saturn",
+      "statement": "After the Jupiter flyby Cassini was scheduled to keep studying the Jupiter system for another three months while proceeding toward Saturn, reach Saturn in July 2004, and begin a four-year exploration of the ringed planet and its moons.",
+      "values": [
+        3,
+        2004,
+        4
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/cassini/mission-status/",
+        "title": "Mission Status",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "anniversary",
+      "statement": "30 December 2026 is exactly 26 years after 30 December 2000.",
+      "values": [
+        26,
+        2026,
+        2000,
+        30
+      ],
+      "source": {
+        "type": "computed",
+        "method": "calendar subtraction: 2026 - 2000 = 26",
+        "inputs": {
+          "flyby_date": "2000-12-30",
+          "publish_date": "2026-12-30",
+          "difference_years": "2026-2000"
+        }
+      }
+    },
+    {
+      "id": "photo-portrait",
+      "statement": "Real photo: Cassini Jupiter Portrait (PIA04866), a Cassini image of Jupiter credited to NASA, JPL and the Space Science Institute.",
+      "values": [
+        4866
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/PIA04866",
+        "title": "Cassini Jupiter Portrait",
+        "publisher": "NASA Image and Video Library",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "photo-farewell",
+      "statement": "Real photo: Cassini Farewell to Jupiter (PIA03451), a Cassini image of Jupiter credited to NASA, JPL and the University of Arizona.",
+      "values": [
+        3451
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/PIA03451",
+        "title": "Cassini Farewell to Jupiter",
+        "publisher": "NASA Image and Video Library",
+        "accessed": "2026-12-15"
+      }
+    }
+  ]
+}

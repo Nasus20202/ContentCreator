@@ -1,0 +1,20 @@
+{
+  "id": "weird-physics-black-hole-sizes",
+  "series": "weird-physics",
+  "createdAt": "2026-12-15T20:59:32.950Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "88533158a823a3a7",
+    "factcheckedPlan": "88533158a823a3a7",
+    "narration": "1e1a00850b4ed2b5",
+    "video": "6e061d41c47ed0bb3dc7af047a249fa63b57cd33329ac5d392c9a3d9db6ab0e6"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:21:19.177Z",
+      "videoSha256": "6e061d41c47ed0bb3dc7af047a249fa63b57cd33329ac5d392c9a3d9db6ab0e6"
+    }
+  ]
+}

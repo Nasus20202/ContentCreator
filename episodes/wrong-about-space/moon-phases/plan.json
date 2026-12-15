@@ -1,0 +1,185 @@
+{
+  "episodeId": "wrong-about-space-moon-phases",
+  "series": "wrong-about-space",
+  "title": "Wrong About Space · Moon phases",
+  "badge": "Wrong About Space · Moon phases",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.07
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Earth's shadow does not cause the Moon's phases."
+      ],
+      "factIds": [
+        "phases-angle",
+        "eclipse-shadow"
+      ],
+      "chips": [
+        {
+          "text": "WRONG",
+          "from": 1.0
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "moon-full",
+        "zoom": [
+          1,
+          1.08
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Wrong About Space",
+        "title": "Phases aren't Earth's shadow",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "eclipse",
+      "narration": [
+        "That shadow is real, and it does cover the Moon — during a lunar eclipse.",
+        "Most months pass without one, because the Moon's orbit is tilted."
+      ],
+      "factIds": [
+        "eclipse-shadow"
+      ],
+      "chips": [
+        {
+          "text": "REAL PHOTO · LUNAR ECLIPSE",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "moon-eclipse",
+        "zoom": [
+          1.15,
+          1.35
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ]
+      }
+    },
+    {
+      "id": "every-month",
+      "narration": [
+        "The phases run every single month, eclipse or no eclipse.",
+        "The Moon takes about 27.3 days to orbit Earth once."
+      ],
+      "factIds": [
+        "phases-angle",
+        "eight-phases"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "27.3 days",
+        "label": "for the Moon to orbit Earth once",
+        "sourceLine": "NASA Space Place · Moon phases"
+      }
+    },
+    {
+      "id": "lit-half",
+      "narration": [
+        "Sunlight always lights one half of the Moon.",
+        "Only the part facing the Sun is lit; the rest stays dark.",
+        "As the Moon orbits, we see that lit half from a changing angle."
+      ],
+      "factIds": [
+        "phases-angle"
+      ],
+      "chips": [
+        {
+          "text": "ONE HALF IS ALWAYS LIT",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "moon-crescent2",
+        "zoom": [
+          1.35,
+          1.55
+        ],
+        "focus": [
+          0.47,
+          0.48
+        ]
+      }
+    },
+    {
+      "id": "shapes",
+      "narration": [
+        "Crescent, half, gibbous, full: the part we see lit changes.",
+        "The Moon itself is not changing shape.",
+        "At new moon, the lit half simply faces away from us."
+      ],
+      "factIds": [
+        "phases-angle",
+        "eight-phases"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "moon-waning",
+        "zoom": [
+          1.25,
+          1.45
+        ],
+        "focus": [
+          0.62,
+          0.42
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow to fix one more space myth."
+      ],
+      "factIds": [
+        "phases-angle"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Wrong About Space",
+        "cta": "FOLLOW\nFOR ONE MYTH\nA WEEK",
+        "footnote": "NASA Space Place · Photos: NASA"
+      }
+    }
+  ],
+  "post": {
+    "title": "Moon phases aren't Earth's shadow — it's the changing angle 🌙",
+    "description": "Earth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?: https://spaceplace.nasa.gov/moon-phases/en/\nNASA Space Place, Lunar Eclipses and Solar Eclipses: https://spaceplace.nasa.gov/eclipses/en/\n\nImages: NASA. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#mythbusting",
+      "#moon",
+      "#phases"
+    ]
+  }
+}

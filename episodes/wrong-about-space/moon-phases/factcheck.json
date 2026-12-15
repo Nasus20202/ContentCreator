@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-15T21:07:20.902Z",
+  "planHash": "881cfe47ca0cd573",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "every-month",
+        "where": "narration[1]",
+        "text": "The Moon takes about 27.3 days to orbit Earth once.",
+        "number": 27.3,
+        "raw": "27.3",
+        "matchedFact": "phases-angle"
+      },
+      {
+        "sceneId": "every-month",
+        "where": "factCard",
+        "text": "27.3 days for the Moon to orbit Earth once",
+        "number": 27.3,
+        "raw": "27.3",
+        "matchedFact": "phases-angle"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?: https://spaceplace.nasa.gov/moon-phases/en/\nNASA Space Place, Lunar Eclipses and Solar Eclipses: https://spaceplace.nasa.gov/eclipses/en/\n\nImages: NASA. Narration uses a synthetic voice.",
+        "number": 27.3,
+        "raw": "27.3",
+        "matchedFact": "phases-angle"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:07:46.198Z",
+    "verdict": "pass",
+    "notes": "Re-review after visuals-only plan change (asset crops): narration unchanged, same NASA Space Place moon-phase/eclipse sources verified; claims unchanged."
+  }
+}

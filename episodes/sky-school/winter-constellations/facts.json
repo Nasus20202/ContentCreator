@@ -1,0 +1,76 @@
+{
+  "facts": [
+    {
+      "id": "earth-year-orbit",
+      "statement": "Earth's year is approximately 365 days because that is about how long Earth takes to orbit the Sun one time.",
+      "values": [
+        365
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://spaceplace.nasa.gov/years-on-other-planets/en",
+        "title": "How Long is a Year on Other Planets?",
+        "publisher": "NASA Space Place",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "orion-winter",
+      "statement": "Orion, the Hunter, is described by NASA as a winter constellation; its belt is three bright stars in an almost-straight line, with Betelgeuse at a shoulder and Rigel at a foot.",
+      "values": [
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/",
+        "title": "Discovering the Universe Through the Constellation Orion",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "orion-jan-jul-computed",
+      "statement": "Computed for central Europe (50N 15E) with astronomy-engine Horizon: on 15 Jan 2027 at 18:00 UTC Orion is above the horizon in the south-east in the evening (Betelgeuse azimuth 119 degrees altitude 31 degrees, Rigel azimuth 138 altitude 23); on 15 Jul 2026 at 18:00 UTC Betelgeuse is below the horizon (altitude minus 18 degrees) while the Sun is still up (altitude plus 8 degrees), so Orion is in the daytime sky.",
+      "values": [
+        50,
+        15,
+        119,
+        31,
+        138,
+        23,
+        -18,
+        8,
+        6
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2 Horizon (RA in sidereal hours: Betelgeuse 5.919h +7.41deg, Rigel 5.242h -8.20deg)",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "jan15_2027_18UTC": "Betelgeuse az119.2 alt31.2 Rigel az137.9 alt22.8 SunAlt-24",
+          "jul15_2026_18UTC": "Betelgeuse alt-18 Sun alt8.1"
+        }
+      }
+    },
+    {
+      "id": "half-year-opposite",
+      "statement": "15 July to 15 January is about six months, roughly half of Earth's 365-day orbit, so Earth is on the opposite side of the Sun and night faces opposite stars.",
+      "values": [
+        6,
+        184,
+        365
+      ],
+      "source": {
+        "type": "computed",
+        "method": "date difference 2026-07-15 to 2027-01-15 = 184 days, approx half of 365-day orbit (NASA Space Place year)",
+        "inputs": {
+          "from": "2026-07-15",
+          "to": "2027-01-15",
+          "days": 184,
+          "orbit_days": 365
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "facts": [
+    {
+      "id": "release",
+      "statement": "NASA released Webb's first Neptune image on 21 September 2022; it was the clearest view of Neptune's rings in more than 30 years (more than three decades).",
+      "values": [
+        2022,
+        21,
+        30
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "voyager-1989",
+      "statement": "Some of Neptune's rings had not been detected since NASA's Voyager 2 became the first spacecraft to observe Neptune during its flyby in 1989.",
+      "values": [
+        1989,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "moons",
+      "statement": "Webb captured seven of Neptune's 14 known moons: Galatea, Naiad, Thalassa, Despina, Proteus, Larissa and Triton.",
+      "values": [
+        7,
+        14
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "triton",
+      "statement": "The very bright spiky point in the image is Neptune's large moon Triton, not a star; it far outshines Neptune in this image. Covered in frozen nitrogen, Triton reflects an average of 70 percent of the sunlight that hits it.",
+      "values": [
+        70
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "infrared",
+      "statement": "Webb's Near-Infrared Camera (NIRCam) images at near-infrared wavelengths from 0.6 to 5 microns, so Neptune does not appear blue to Webb; methane strongly absorbs red and infrared light, darkening the planet except where high-altitude clouds are present.",
+      "values": [
+        0.6,
+        5
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "sun-distance",
+      "statement": "Neptune is located 30 times farther from the Sun than Earth.",
+      "values": [
+        30
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "image-licence",
+      "statement": "Webb images released for this Neptune portrait carry credit NASA, ESA, CSA, STScI and are usable under a Creative Commons Attribution 4.0 (CC BY 4.0) licence.",
+      "values": [
+        4
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://esawebb.org/copyright/",
+        "title": "Usage of ESA/Webb Images & Videos",
+        "publisher": "ESA/Webb",
+        "accessed": "2026-12-15"
+      }
+    }
+  ]
+}

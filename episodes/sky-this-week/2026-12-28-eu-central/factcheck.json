@@ -1,0 +1,136 @@
+{
+  "checkedAt": "2026-12-15T21:10:48.099Z",
+  "planHash": "5ea91d877918b7c2",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "They come within 5.6 degrees, high in the south-east.",
+        "number": 5.6,
+        "raw": "5.6",
+        "matchedFact": "moon-mars-2026-12-28-sep"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[2]",
+        "text": "The Moon is seventy-three percent lit at closest approach.",
+        "number": 73,
+        "raw": "seventy three",
+        "matchedFact": "moon-mars-2026-12-28-illum"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "MON 28 DEC · BEFORE DAWN",
+        "number": 28,
+        "raw": "28",
+        "matchedFact": "moon-mars-2026-12-28-sep"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Moon meets Mars Mon 28 Dec",
+        "number": 28,
+        "raw": "28",
+        "matchedFact": "moon-mars-2026-12-28-sep"
+      },
+      {
+        "sceneId": "where",
+        "where": "separation",
+        "text": "5.6°",
+        "number": 5.6,
+        "raw": "5.6°",
+        "matchedFact": "moon-mars-2026-12-28-sep"
+      },
+      {
+        "sceneId": "venus",
+        "where": "narration[1]",
+        "text": "It sits forty-seven degrees from the Sun, low in the south-east before dawn.",
+        "number": 47,
+        "raw": "forty seven",
+        "matchedFact": "elongation-venus-2027-01-03"
+      },
+      {
+        "sceneId": "venus",
+        "where": "chips[0]",
+        "text": "SUN 3 JAN · BEFORE DAWN",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "elongation-venus-2027-01-03"
+      },
+      {
+        "sceneId": "quadrantids",
+        "where": "narration[1]",
+        "text": "The Quadrantids peak on the night of the third into the fourth.",
+        "number": 4,
+        "raw": "fourth",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "quadrantids",
+        "where": "chips[0]",
+        "text": "QUADRANTIDS · PEAK 3–4 JAN",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "quadrantids",
+        "where": "chips[0]",
+        "text": "QUADRANTIDS · PEAK 3–4 JAN",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 28,
+        "raw": "28",
+        "matchedFact": "moon-mars-2026-12-28-sep"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 5.6,
+        "raw": "5.6°",
+        "matchedFact": "moon-mars-2026-12-28-sep"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 73,
+        "raw": "73%",
+        "matchedFact": "moon-mars-2026-12-28-illum"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "elongation-venus-2027-01-03"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 47,
+        "raw": "47°",
+        "matchedFact": "elongation-venus-2027-01-03"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:10:50.028Z",
+    "verdict": "pass",
+    "notes": "Semantic re-check after adding Venus brightest-light sentence: Venus mag -4.6 (visible-venus fact) supports brightest in dawn sky in plain words, no magnitude quoted. Moon-Mars Mon 28 Dec before dawn SE high 5.6deg 73pct lit, Venus Sun 3 Jan 47deg low SE before dawn, Quadrantids teaser peak night 3-4 Jan date only - all match research.json viewing data."
+  }
+}

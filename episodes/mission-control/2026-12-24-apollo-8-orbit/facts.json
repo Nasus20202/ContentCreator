@@ -1,0 +1,121 @@
+{
+  "facts": [
+    {
+      "id": "anniversary",
+      "statement": "Apollo 8's lunar orbit insertion was on 24 December 1968. Publishing on 23 December 2026, the 58th anniversary is tomorrow: 2026-1968=58 years.",
+      "values": [
+        58,
+        1968,
+        2026,
+        24
+      ],
+      "source": {
+        "type": "computed",
+        "method": "calendar arithmetic: 2026-1968",
+        "inputs": {
+          "publishDate": "2026-12-23",
+          "loiDate": "1968-12-24",
+          "publishYear": 2026,
+          "loiYear": 1968
+        }
+      }
+    },
+    {
+      "id": "crew-launch",
+      "statement": "Apollo 8 launched on 21 December 1968 with crew Frank Borman, James Lovell Jr. and William Anders aboard.",
+      "values": [
+        21,
+        1968
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/mission/apollo-8/",
+        "title": "Apollo 8",
+        "publisher": "NASA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "loi-burn",
+      "statement": "The first lunar orbit insertion (LOI) burn was at 09:59 UTC on 24 December 1968, behind the Moon, and lasted 4 minutes 2 seconds (just over four minutes), slowing Apollo 8 into lunar orbit.",
+      "values": [
+        9,
+        59,
+        24,
+        1968,
+        4,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/missions/apollo/apollo-8-mission-details/",
+        "title": "Apollo 8: Mission Details",
+        "publisher": "NASA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "silence",
+      "statement": "Mission Control lost contact as Apollo 8 passed behind the Moon. If the LOI burn succeeded, signal would be regained after 32 minutes 37 seconds; if the engine did not fire, signal would return after 22 minutes and Apollo 8 was heading back to Earth.",
+      "values": [
+        32,
+        37,
+        22
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+        "title": "50 Years Ago: Apollo 8 in Lunar Orbit",
+        "publisher": "NASA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "outcome-orbit",
+      "statement": "After the burn, Lovell radioed 'Houston, Apollo 8. Burn complete.' The burn resulted in an initial lunar orbit of 70 by 193 miles.",
+      "values": [
+        70,
+        193
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/missions/apollo/apollo-8-mission-details/",
+        "title": "Apollo 8: Mission Details",
+        "publisher": "NASA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "twenty-hours",
+      "statement": "For the next 20 hours Apollo 8 remained in orbit around the Moon, each revolution taking about 2 hours, of which 45 minutes was spent out of radio contact behind the Moon.",
+      "values": [
+        20,
+        2,
+        45
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/",
+        "title": "50 Years Ago: Apollo 8 in Lunar Orbit",
+        "publisher": "NASA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "apollo8",
+      "statement": "The mission is Apollo 8, NASA's crewed lunar-orbit mission of December 1968.",
+      "values": [
+        8,
+        1968,
+        12
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/mission/apollo-8/",
+        "title": "Apollo 8",
+        "publisher": "NASA",
+        "accessed": "2026-12-15"
+      }
+    }
+  ]
+}

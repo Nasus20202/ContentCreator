@@ -1,0 +1,102 @@
+{
+  "episodeId": "mission-control-2026-12-30-cassini-jupiter",
+  "series": "mission-control",
+  "title": "Mission Control · Cassini's Jupiter slingshot",
+  "badge": "Mission Control · Cassini at Jupiter",
+  "voice": { "id": "af_heart", "speed": 1.05 },
+  "music": { "enabled": true, "volume": 0.15 },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "On December thirtieth, two thousand, Cassini flew past Jupiter.",
+        "It did not stop. It used Jupiter as a slingshot."
+      ],
+      "factIds": ["flyby", "boost", "photo-portrait"],
+      "chips": [],
+      "template": "image",
+      "params": { "assetId": "jupiter-portrait", "zoom": [1, 1.12], "focus": [0.5, 0.48], "fit": "cover" },
+      "title": { "kicker": "Mission Control", "title": "Cassini's Jupiter slingshot", "from": 0.1, "to": 2.8 }
+    },
+    {
+      "id": "close",
+      "narration": [
+        "Its closest approach was about 9.7 million kilometres from Jupiter.",
+        "For a spacecraft bound for Saturn, that pass was timed to perfection."
+      ],
+      "factIds": ["flyby", "boost", "photo-portrait"],
+      "chips": [
+        { "text": "ABOUT 9.7 MILLION KM FROM JUPITER", "from": 0.3 }
+      ],
+      "template": "image",
+      "params": { "assetId": "jupiter-portrait", "zoom": [1.12, 1.3], "focus": [0.5, 0.5], "fit": "cover" }
+    },
+    {
+      "id": "boost",
+      "narration": [
+        "Jupiter's gravity accelerated Cassini by about two kilometres per second.",
+        "That boost set up the long flight on to Saturn."
+      ],
+      "factIds": ["boost", "flyby"],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "2 km/s",
+        "label": "extra speed from Jupiter's gravity",
+        "sourceLine": "NASA · JPL Cassini Mission Status"
+      }
+    },
+    {
+      "id": "onward",
+      "narration": [
+        "Cassini kept studying Jupiter for another three months, heading on toward Saturn.",
+        "In July, two thousand and four, it arrived there.",
+        "Then a four-year exploration of Saturn was to begin."
+      ],
+      "factIds": ["saturn", "photo-farewell"],
+      "chips": [
+        {
+          "text": "THREE MORE MONTHS AT JUPITER",
+          "from": 0.3,
+          "to": { "sentence": 1, "edge": "start", "offset": -0.2 }
+        },
+        {
+          "text": "SATURN IN JULY 2004",
+          "from": { "sentence": 1, "edge": "start", "offset": 0 }
+        }
+      ],
+      "template": "image",
+      "params": { "assetId": "jupiter-farewell", "zoom": [1, 1.18], "focus": [0.55, 0.5], "fit": "cover" }
+    },
+    {
+      "id": "anniversary",
+      "narration": [
+        "This week marks twenty-six years since that flyby.",
+        "A brief swing past Jupiter helped send Cassini all the way to Saturn."
+      ],
+      "factIds": ["anniversary", "flyby", "boost", "saturn"],
+      "chips": [],
+      "template": "image",
+      "params": { "assetId": "jupiter-portrait", "zoom": [1.25, 1.05], "focus": [0.48, 0.5], "fit": "cover" }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for the next mission milestone.",
+        "One spacecraft milestone at a time."
+      ],
+      "factIds": [],
+      "template": "outro",
+      "params": {
+        "kicker": "Mission Control",
+        "cta": "FOLLOW\nFOR THE NEXT\nMILESTONE",
+        "footnote": "Source: NASA · JPL · Cassini"
+      }
+    }
+  ],
+  "post": {
+    "title": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐",
+    "description": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+    "hashtags": ["#space", "#nasa", "#spaceexploration", "#science", "#cassini", "#jupiter"]
+  }
+}

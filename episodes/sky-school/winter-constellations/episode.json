@@ -1,0 +1,20 @@
+{
+  "id": "sky-school-winter-constellations",
+  "series": "sky-school",
+  "createdAt": "2026-12-15T20:59:30.586Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "443e534ba43cfdda",
+    "factcheckedPlan": "443e534ba43cfdda",
+    "narration": "f3b8bf7c18d0fefb",
+    "video": "abcde169953b7196487c71aca9cadb5142813286ebe65ecae6dc4946c3adddb7"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:31:12.611Z",
+      "videoSha256": "abcde169953b7196487c71aca9cadb5142813286ebe65ecae6dc4946c3adddb7"
+    }
+  ]
+}

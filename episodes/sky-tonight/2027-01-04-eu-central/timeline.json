@@ -1,0 +1,339 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "016e1d19b1b0a641",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 15.811,
+      "sentences": [
+        {
+          "text": "Tonight, into Monday's early hours, the Quadrantids are at their best.",
+          "start": 0.15,
+          "end": 3.854,
+          "words": [
+            {
+              "w": "Tonight,",
+              "start": 0.15,
+              "end": 0.655
+            },
+            {
+              "w": "into",
+              "start": 0.655,
+              "end": 0.908
+            },
+            {
+              "w": "Monday's",
+              "start": 0.908,
+              "end": 1.329
+            },
+            {
+              "w": "early",
+              "start": 1.329,
+              "end": 1.623
+            },
+            {
+              "w": "hours,",
+              "start": 1.623,
+              "end": 2.044
+            },
+            {
+              "w": "the",
+              "start": 2.044,
+              "end": 2.255
+            },
+            {
+              "w": "Quadrantids",
+              "start": 2.255,
+              "end": 2.802
+            },
+            {
+              "w": "are",
+              "start": 2.802,
+              "end": 3.012
+            },
+            {
+              "w": "at",
+              "start": 3.012,
+              "end": 3.181
+            },
+            {
+              "w": "their",
+              "start": 3.181,
+              "end": 3.475
+            },
+            {
+              "w": "best.",
+              "start": 3.475,
+              "end": 3.854
+            }
+          ]
+        },
+        {
+          "text": "Their radiant in Bootes climbs in the east, about seventy degrees up before dawn.",
+          "start": 4.134,
+          "end": 8.68,
+          "words": [
+            {
+              "w": "Their",
+              "start": 4.134,
+              "end": 4.452
+            },
+            {
+              "w": "radiant",
+              "start": 4.452,
+              "end": 4.861
+            },
+            {
+              "w": "in",
+              "start": 4.861,
+              "end": 5.043
+            },
+            {
+              "w": "Bootes",
+              "start": 5.043,
+              "end": 5.407
+            },
+            {
+              "w": "climbs",
+              "start": 5.407,
+              "end": 5.771
+            },
+            {
+              "w": "in",
+              "start": 5.771,
+              "end": 5.952
+            },
+            {
+              "w": "the",
+              "start": 5.952,
+              "end": 6.18
+            },
+            {
+              "w": "east,",
+              "start": 6.18,
+              "end": 6.589
+            },
+            {
+              "w": "about",
+              "start": 6.589,
+              "end": 6.907
+            },
+            {
+              "w": "seventy",
+              "start": 6.907,
+              "end": 7.316
+            },
+            {
+              "w": "degrees",
+              "start": 7.316,
+              "end": 7.725
+            },
+            {
+              "w": "up",
+              "start": 7.725,
+              "end": 7.907
+            },
+            {
+              "w": "before",
+              "start": 7.907,
+              "end": 8.271
+            },
+            {
+              "w": "dawn.",
+              "start": 8.271,
+              "end": 8.68
+            }
+          ]
+        },
+        {
+          "text": "Around eighty an hour is the perfect-sky peak — expect a fraction, with the thin, low Moon barely interfering.",
+          "start": 8.96,
+          "end": 15.531,
+          "words": [
+            {
+              "w": "Around",
+              "start": 8.96,
+              "end": 9.352
+            },
+            {
+              "w": "eighty",
+              "start": 9.352,
+              "end": 9.744
+            },
+            {
+              "w": "an",
+              "start": 9.744,
+              "end": 9.941
+            },
+            {
+              "w": "hour",
+              "start": 9.941,
+              "end": 10.235
+            },
+            {
+              "w": "is",
+              "start": 10.235,
+              "end": 10.431
+            },
+            {
+              "w": "the",
+              "start": 10.431,
+              "end": 10.676
+            },
+            {
+              "w": "perfect-sky",
+              "start": 10.676,
+              "end": 11.265
+            },
+            {
+              "w": "peak",
+              "start": 11.265,
+              "end": 11.559
+            },
+            {
+              "w": "—",
+              "start": 11.559,
+              "end": 11.657
+            },
+            {
+              "w": "expect",
+              "start": 11.657,
+              "end": 12.049
+            },
+            {
+              "w": "a",
+              "start": 12.049,
+              "end": 12.197
+            },
+            {
+              "w": "fraction,",
+              "start": 12.197,
+              "end": 12.834
+            },
+            {
+              "w": "with",
+              "start": 12.834,
+              "end": 13.128
+            },
+            {
+              "w": "the",
+              "start": 13.128,
+              "end": 13.374
+            },
+            {
+              "w": "thin,",
+              "start": 13.374,
+              "end": 13.815
+            },
+            {
+              "w": "low",
+              "start": 13.815,
+              "end": 14.06
+            },
+            {
+              "w": "Moon",
+              "start": 14.06,
+              "end": 14.354
+            },
+            {
+              "w": "barely",
+              "start": 14.354,
+              "end": 14.747
+            },
+            {
+              "w": "interfering.",
+              "start": 14.747,
+              "end": 15.531
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 4.555,
+      "sentences": [
+        {
+          "text": "Calculated for central Europe.",
+          "start": 0.15,
+          "end": 1.717,
+          "words": [
+            {
+              "w": "Calculated",
+              "start": 0.15,
+              "end": 0.658
+            },
+            {
+              "w": "for",
+              "start": 0.658,
+              "end": 0.87
+            },
+            {
+              "w": "central",
+              "start": 0.87,
+              "end": 1.251
+            },
+            {
+              "w": "Europe.",
+              "start": 1.251,
+              "end": 1.717
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next one.",
+          "start": 1.997,
+          "end": 3.168,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.997,
+              "end": 2.289
+            },
+            {
+              "w": "for",
+              "start": 2.289,
+              "end": 2.472
+            },
+            {
+              "w": "the",
+              "start": 2.472,
+              "end": 2.655
+            },
+            {
+              "w": "next",
+              "start": 2.655,
+              "end": 2.875
+            },
+            {
+              "w": "one.",
+              "start": 2.875,
+              "end": 3.168
+            }
+          ]
+        },
+        {
+          "text": "Clear skies.",
+          "start": 3.448,
+          "end": 4.275,
+          "words": [
+            {
+              "w": "Clear",
+              "start": 3.448,
+              "end": 3.789
+            },
+            {
+              "w": "skies.",
+              "start": 3.789,
+              "end": 4.275
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "id": "moon-full",
+      "kind": "image",
+      "file": "assets/moon-full.jpg",
+      "sha256": "d41f9453458c6fe7d96ffacb01db1e8d9e32f82150f56b1ac9c52cfba06d5d89",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000868/GSFC_20171208_Archive_e000868~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000868",
+        "title": "Full Moon",
+        "credit": "NASA / GSFC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:01.956Z"
+    },
+    {
+      "id": "moon-eclipse",
+      "kind": "image",
+      "file": "assets/moon-eclipse.jpg",
+      "sha256": "54592d0eea5d680cb1fb4cf624a1880d97dc78a9d1f77345826248752192b8fe",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/GRC-2025-C-01605/GRC-2025-C-01605~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/GRC-2025-C-01605",
+        "title": "Total Lunar Eclipse & Blood Moon 2025",
+        "credit": "NASA / GRC / Jordan Cochran",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:03.936Z"
+    },
+    {
+      "id": "moon-crescent",
+      "kind": "image",
+      "file": "assets/moon-crescent.jpg",
+      "sha256": "26d26b05b92281d088882da95059c724757ae346711531402f89ce34d9f3effa",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA17416/PIA17416~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA17416",
+        "title": "A Glowing Crescent Moon",
+        "credit": "NASA / JPL / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:05.361Z"
+    },
+    {
+      "id": "moon-waning",
+      "kind": "image",
+      "file": "assets/moon-waning.jpg",
+      "sha256": "b01cbceceff25c8bda534784365315b68ed2796cfc46d979f77d16049aa1bdd2",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss071e256627/iss071e256627~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss071e256627",
+        "title": "A Waning Crescent Moon Above Italy",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:06.959Z"
+    },
+    {
+      "id": "moon-crescent2",
+      "kind": "image",
+      "file": "assets/moon-crescent2.jpg",
+      "sha256": "f1d8a4586dda72e333feba85d4e20ae18f38ab61aba487afbfd714bdc47be5fb",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss071e407666/iss071e407666~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss071e407666",
+        "title": "A waning crescent moon hangs against the black of space",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:06:46.911Z"
+    }
+  ]
+}

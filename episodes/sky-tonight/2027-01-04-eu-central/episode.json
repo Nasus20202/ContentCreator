@@ -1,0 +1,32 @@
+{
+  "id": "sky-tonight-2027-01-04-eu-central",
+  "series": "sky-tonight",
+  "createdAt": "2026-12-15T20:59:34.543Z",
+  "stage": "approved",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "window": {
+    "start": "2027-01-03T23:00:00.000Z",
+    "end": "2027-01-10T23:00:00.000Z"
+  },
+  "hashes": {
+    "research": "b92ac719e51ccaea",
+    "plan": "1f0652235f95a0cb",
+    "factcheckedPlan": "1f0652235f95a0cb",
+    "narration": "016e1d19b1b0a641",
+    "video": "935a44408cd7b5848d67e88e45dd4f0a9ae0f3ecd9e013edf31ec08183ed595a"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:08:50.534Z",
+      "videoSha256": "935a44408cd7b5848d67e88e45dd4f0a9ae0f3ecd9e013edf31ec08183ed595a"
+    }
+  ]
+}

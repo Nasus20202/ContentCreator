@@ -1,0 +1,98 @@
+{
+  "facts": [
+    {
+      "id": "distance",
+      "statement": "The Pillars of Creation lie within the Eagle Nebula, which lies 6,500 light-years away; the image is approximately 8 light-years across.",
+      "values": [
+        6500,
+        8
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+        "title": "Pillars of Creation (NIRCam Image)",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "release",
+      "statement": "NASA's James Webb Space Telescope released its near-infrared NIRCam view of the Pillars of Creation on 19 October 2022.",
+      "values": [
+        2022,
+        19
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/",
+        "title": "NASA's Webb Takes Star-Filled Portrait of Pillars of Creation",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "infrared-dust",
+      "statement": "The pillars are columns of cool interstellar gas and dust that appear semi-transparent in near-infrared light; Webb's NIRCam image colours represent infrared wavelengths from several filters.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/",
+        "title": "NASA's Webb Takes Star-Filled Portrait of Pillars of Creation",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "new-stars",
+      "statement": "Newly formed stars are the bright red orbs with diffraction spikes in the NIRCam image; knots of mass within the pillars collapse under gravity, heat up and form new stars. Webb identifies far more precise counts of newly formed stars in the region.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+        "title": "Pillars of Creation (NIRCam Image)",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "jets",
+      "statement": "The wavy lines that look like lava at the edges of some pillars are ejections from stars still forming within the gas and dust, where young stars shoot out supersonic jets.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/",
+        "title": "Pillars of Creation (NIRCam Image)",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "hubble",
+      "statement": "Hubble made the Pillars of Creation famous with its first image in 1995; many observatories have studied the region since.",
+      "values": [
+        1995
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/",
+        "title": "NASA's Webb Takes Star-Filled Portrait of Pillars of Creation",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "three-pillars",
+      "statement": "The image shows three prominent pillars of gas and dust rising through the frame.",
+      "values": [
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/",
+        "title": "NASA's Webb Takes Star-Filled Portrait of Pillars of Creation",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    }
+  ]
+}

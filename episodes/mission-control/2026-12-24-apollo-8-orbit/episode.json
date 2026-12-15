@@ -1,0 +1,20 @@
+{
+  "id": "mission-control-2026-12-24-apollo-8-orbit",
+  "series": "mission-control",
+  "createdAt": "2026-12-15T20:59:28.215Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "5bf14041de31ab9a",
+    "factcheckedPlan": "5bf14041de31ab9a",
+    "narration": "66be86445facdac4",
+    "video": "11bcc96651a505a96097fdc03000de80948a60c1eac603c7d6de3b3ff0797884"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:08:08.786Z",
+      "videoSha256": "11bcc96651a505a96097fdc03000de80948a60c1eac603c7d6de3b3ff0797884"
+    }
+  ]
+}

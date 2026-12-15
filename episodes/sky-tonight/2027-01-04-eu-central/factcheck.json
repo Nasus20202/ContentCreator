@@ -1,0 +1,112 @@
+{
+  "checkedAt": "2026-12-15T21:01:23.556Z",
+  "planHash": "1f0652235f95a0cb",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "Their radiant in Bootes climbs in the east, about seventy degrees up before dawn.",
+        "number": 70,
+        "raw": "seventy",
+        "matchedFact": "meteors-quadrantids-2027-01-03-radiant"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[2]",
+        "text": "Around eighty an hour is the perfect-sky peak — expect a fraction, with the thin, low Moon barely interfering.",
+        "number": 80,
+        "raw": "eighty",
+        "matchedFact": "meteors-quadrantids-2027-01-03-zhr"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "BEFORE DAWN · MON 4 JAN",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Quadrantids Night of 3–4 Jan",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Quadrantids Night of 3–4 Jan",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 70,
+        "raw": "70°",
+        "matchedFact": "meteors-quadrantids-2027-01-03-radiant"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "meteors-quadrantids-2027-01-03-peak"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 80,
+        "raw": "80",
+        "matchedFact": "meteors-quadrantids-2027-01-03-zhr"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+        "number": 12,
+        "raw": "12%",
+        "matchedFact": "meteors-quadrantids-2027-01-03-moon"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:01:24.365Z",
+    "verdict": "pass",
+    "notes": "Verified against research facts: peak Sun 3 Jan 19:37 local with night of 3-4 Jan wording anchored to Monday early hours; radiant in Bootes (RA230 Dec49) 70deg up in east at Mon 4 Jan 06:22 local (05:22Z) before dawn (sunrise ~07:58 local); ZHR 80 stated as around/perfect-sky with expect-a-fraction; Moon 12% lit and only ~5deg up at best time (fact inputs alt 4.69) so thin/low/barely interfering, directional claim for Moon removed from post after astronomy-engine azimuth check (~143deg SE)."
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "assets": [
+    {
+      "id": "launch",
+      "kind": "image",
+      "file": "assets/launch.jpg",
+      "sha256": "817dfd4f1d30fb5f8e8d5b4cdbc19a918603d581d87eb14c2022c72fe3cce050",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/S68-56001/S68-56001~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/S68-56001",
+        "title": "Launch of Apollo 8 lunar orbit mission",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:01:44.567Z"
+    },
+    {
+      "id": "farside",
+      "kind": "image",
+      "file": "assets/farside.jpg",
+      "sha256": "b8b3d105650d5e0190064d0e30540989d81770f9d889bf8ca609d38422b63d06",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as08-14-2431/as08-14-2431~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as08-14-2431",
+        "title": "Apollo 8 Mission image,Moon, farside",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:01:46.802Z"
+    },
+    {
+      "id": "moon-close",
+      "kind": "image",
+      "file": "assets/moon-close.jpg",
+      "sha256": "11bf4a79c95db5bc8722652f52d13e5907053afb66253412c475e080ace16878",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/AS08-18-2891/AS08-18-2891~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/AS08-18-2891",
+        "title": "AS08-18-2891",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:01:49.063Z"
+    },
+    {
+      "id": "fullmoon",
+      "kind": "image",
+      "file": "assets/fullmoon.jpg",
+      "sha256": "5d02fff81916b8ffd87909110188fe6121c2c2590b6bcbedf27989420028cee1",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as08-14-2506/as08-14-2506~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as08-14-2506",
+        "title": "Photograph of nearly full moon taken from Apollo 8",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:01:51.394Z"
+    }
+  ]
+}

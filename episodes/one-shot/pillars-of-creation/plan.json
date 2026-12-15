@@ -1,0 +1,100 @@
+{
+  "episodeId": "one-shot-pillars-of-creation",
+  "series": "one-shot",
+  "title": "One Shot · Pillars of Creation",
+  "badge": "One Shot · Pillars of Creation",
+  "voice": { "id": "af_heart", "speed": 1.05 },
+  "music": { "enabled": true, "volume": 0.15 },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Three towers of gas and dust, sixty-five hundred light-years away.",
+        "But they are not rock. They are star nurseries."
+      ],
+      "factIds": ["three-pillars", "distance"],
+      "chips": [],
+      "template": "image",
+      "params": { "assetId": "pillars", "zoom": [1, 1.08], "focus": [0.5, 0.5], "fit": "cover" },
+      "title": { "kicker": "One Shot", "title": "Stars are being born", "from": 0.1, "to": 2.8 }
+    },
+    {
+      "id": "how",
+      "narration": [
+        "NASA's Webb telescope took this in infrared in 2022.",
+        "Infrared light slips through dust that would hide them from our eyes.",
+        "The pillars only look solid. This dust is semi-transparent."
+      ],
+      "factIds": ["release", "infrared-dust"],
+      "chips": [
+        { "text": "JAMES WEBB · NIRCAM · INFRARED", "from": 0.3 }
+      ],
+      "template": "image",
+      "params": { "assetId": "pillars", "zoom": [1.08, 1.22], "focus": [0.48, 0.45], "fit": "cover" }
+    },
+    {
+      "id": "find",
+      "narration": [
+        "Look at the bright red orbs along the pillar edges.",
+        "Those are young stars, just bursting out of the dust.",
+        "And the wavy red lines are jets from stars still forming."
+      ],
+      "factIds": ["new-stars", "jets"],
+      "chips": [
+        { "text": "RED ORBS = NEW STARS", "from": 0.3 }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "pillars",
+        "zoom": [1.25, 1.6],
+        "focus": [0.84, 0.34],
+        "fit": "cover",
+        "marker": { "label": "New stars", "from": { "sentence": 0, "edge": "start", "offset": 0.3 } }
+      }
+    },
+    {
+      "id": "scale",
+      "narration": [
+        "Hubble made the Pillars famous in 1995.",
+        "Webb's infrared view shows what visible light hides.",
+        "Webb counted new stars far more precisely than Hubble could."
+      ],
+      "factIds": ["hubble", "infrared-dust", "new-stars", "distance"],
+      "chips": [],
+      "template": "factCard",
+      "params": { "value": "6,500 ly", "label": "to the Eagle Nebula, home of the Pillars", "sourceLine": "NASA · Webb NIRCam" }
+    },
+    {
+      "id": "wide",
+      "narration": [
+        "The whole frame spans about eight light-years across.",
+        "Inside it, gas and dust are collapsing into new suns."
+      ],
+      "factIds": ["distance", "new-stars"],
+      "chips": [
+        { "text": "ABOUT 8 LIGHT-YEARS ACROSS", "from": 0.3 }
+      ],
+      "template": "image",
+      "params": { "assetId": "pillars", "zoom": [1.3, 1.0], "focus": [0.5, 0.5], "fit": "cover" }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "One photo, one detail.",
+        "Follow for the next one."
+      ],
+      "factIds": ["three-pillars"],
+      "template": "outro",
+      "params": {
+        "kicker": "One Shot",
+        "cta": "FOLLOW\nFOR ONE PHOTO\nA WEEK",
+        "footnote": "Image: NASA, ESA, CSA, STScI"
+      }
+    }
+  ],
+  "post": {
+    "title": "Those red orbs in the Pillars of Creation are newborn stars 🌌",
+    "description": "The Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.",
+    "hashtags": ["#space", "#astronomy", "#nasa", "#astrophotography", "#jameswebb", "#pillarsofcreation"]
+  }
+}

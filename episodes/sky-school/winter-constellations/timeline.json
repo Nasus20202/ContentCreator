@@ -1,0 +1,786 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "f3b8bf7c18d0fefb",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 9.373,
+      "sentences": [
+        {
+          "text": "In the Northern Hemisphere in January, Orion dominates the evening sky.",
+          "start": 0.15,
+          "end": 4.26,
+          "words": [
+            {
+              "w": "In",
+              "start": 0.15,
+              "end": 0.339
+            },
+            {
+              "w": "the",
+              "start": 0.339,
+              "end": 0.575
+            },
+            {
+              "w": "Northern",
+              "start": 0.575,
+              "end": 1.048
+            },
+            {
+              "w": "Hemisphere",
+              "start": 1.048,
+              "end": 1.614
+            },
+            {
+              "w": "in",
+              "start": 1.614,
+              "end": 1.803
+            },
+            {
+              "w": "January,",
+              "start": 1.803,
+              "end": 2.37
+            },
+            {
+              "w": "Orion",
+              "start": 2.37,
+              "end": 2.701
+            },
+            {
+              "w": "dominates",
+              "start": 2.701,
+              "end": 3.221
+            },
+            {
+              "w": "the",
+              "start": 3.221,
+              "end": 3.457
+            },
+            {
+              "w": "evening",
+              "start": 3.457,
+              "end": 3.882
+            },
+            {
+              "w": "sky.",
+              "start": 3.882,
+              "end": 4.26
+            }
+          ]
+        },
+        {
+          "text": "They look made for winter.",
+          "start": 4.54,
+          "end": 5.82,
+          "words": [
+            {
+              "w": "They",
+              "start": 4.54,
+              "end": 4.766
+            },
+            {
+              "w": "look",
+              "start": 4.766,
+              "end": 4.992
+            },
+            {
+              "w": "made",
+              "start": 4.992,
+              "end": 5.217
+            },
+            {
+              "w": "for",
+              "start": 5.217,
+              "end": 5.406
+            },
+            {
+              "w": "winter.",
+              "start": 5.406,
+              "end": 5.82
+            }
+          ]
+        },
+        {
+          "text": "In July, those same stars sit in the daytime sky.",
+          "start": 6.1,
+          "end": 9.093,
+          "words": [
+            {
+              "w": "In",
+              "start": 6.1,
+              "end": 6.287
+            },
+            {
+              "w": "July,",
+              "start": 6.287,
+              "end": 6.708
+            },
+            {
+              "w": "those",
+              "start": 6.708,
+              "end": 7.035
+            },
+            {
+              "w": "same",
+              "start": 7.035,
+              "end": 7.316
+            },
+            {
+              "w": "stars",
+              "start": 7.316,
+              "end": 7.643
+            },
+            {
+              "w": "sit",
+              "start": 7.643,
+              "end": 7.877
+            },
+            {
+              "w": "in",
+              "start": 7.877,
+              "end": 8.064
+            },
+            {
+              "w": "the",
+              "start": 8.064,
+              "end": 8.298
+            },
+            {
+              "w": "daytime",
+              "start": 8.298,
+              "end": 8.719
+            },
+            {
+              "w": "sky.",
+              "start": 8.719,
+              "end": 9.093
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "summer",
+      "audioFile": "voice/summer.wav",
+      "duration": 8.991,
+      "sentences": [
+        {
+          "text": "The stars have not gone anywhere. Earth has moved.",
+          "start": 0.15,
+          "end": 2.86,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.362
+            },
+            {
+              "w": "stars",
+              "start": 0.362,
+              "end": 0.658
+            },
+            {
+              "w": "have",
+              "start": 0.658,
+              "end": 0.912
+            },
+            {
+              "w": "not",
+              "start": 0.912,
+              "end": 1.124
+            },
+            {
+              "w": "gone",
+              "start": 1.124,
+              "end": 1.378
+            },
+            {
+              "w": "anywhere.",
+              "start": 1.378,
+              "end": 1.929
+            },
+            {
+              "w": "Earth",
+              "start": 1.929,
+              "end": 2.225
+            },
+            {
+              "w": "has",
+              "start": 2.225,
+              "end": 2.437
+            },
+            {
+              "w": "moved.",
+              "start": 2.437,
+              "end": 2.86
+            }
+          ]
+        },
+        {
+          "text": "Six months earlier, we were on the opposite side of the Sun.",
+          "start": 3.14,
+          "end": 6.235,
+          "words": [
+            {
+              "w": "Six",
+              "start": 3.14,
+              "end": 3.341
+            },
+            {
+              "w": "months",
+              "start": 3.341,
+              "end": 3.663
+            },
+            {
+              "w": "earlier,",
+              "start": 3.663,
+              "end": 4.145
+            },
+            {
+              "w": "we",
+              "start": 4.145,
+              "end": 4.306
+            },
+            {
+              "w": "were",
+              "start": 4.306,
+              "end": 4.547
+            },
+            {
+              "w": "on",
+              "start": 4.547,
+              "end": 4.707
+            },
+            {
+              "w": "the",
+              "start": 4.707,
+              "end": 4.908
+            },
+            {
+              "w": "opposite",
+              "start": 4.908,
+              "end": 5.31
+            },
+            {
+              "w": "side",
+              "start": 5.31,
+              "end": 5.551
+            },
+            {
+              "w": "of",
+              "start": 5.551,
+              "end": 5.712
+            },
+            {
+              "w": "the",
+              "start": 5.712,
+              "end": 5.913
+            },
+            {
+              "w": "Sun.",
+              "start": 5.913,
+              "end": 6.235
+            }
+          ]
+        },
+        {
+          "text": "Same stars. Different side of the Sun.",
+          "start": 6.515,
+          "end": 8.711,
+          "words": [
+            {
+              "w": "Same",
+              "start": 6.515,
+              "end": 6.778
+            },
+            {
+              "w": "stars.",
+              "start": 6.778,
+              "end": 7.217
+            },
+            {
+              "w": "Different",
+              "start": 7.217,
+              "end": 7.701
+            },
+            {
+              "w": "side",
+              "start": 7.701,
+              "end": 7.964
+            },
+            {
+              "w": "of",
+              "start": 7.964,
+              "end": 8.14
+            },
+            {
+              "w": "the",
+              "start": 8.14,
+              "end": 8.359
+            },
+            {
+              "w": "Sun.",
+              "start": 8.359,
+              "end": 8.711
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "orbit",
+      "audioFile": "voice/orbit.wav",
+      "duration": 10.677,
+      "sentences": [
+        {
+          "text": "Earth takes about 365 days to orbit the Sun once.",
+          "start": 0.15,
+          "end": 4.038,
+          "words": [
+            {
+              "w": "Earth",
+              "start": 0.15,
+              "end": 0.589
+            },
+            {
+              "w": "takes",
+              "start": 0.589,
+              "end": 1.028
+            },
+            {
+              "w": "about",
+              "start": 1.028,
+              "end": 1.467
+            },
+            {
+              "w": "365",
+              "start": 1.467,
+              "end": 1.781
+            },
+            {
+              "w": "days",
+              "start": 1.781,
+              "end": 2.157
+            },
+            {
+              "w": "to",
+              "start": 2.157,
+              "end": 2.408
+            },
+            {
+              "w": "orbit",
+              "start": 2.408,
+              "end": 2.847
+            },
+            {
+              "w": "the",
+              "start": 2.847,
+              "end": 3.16
+            },
+            {
+              "w": "Sun",
+              "start": 3.16,
+              "end": 3.474
+            },
+            {
+              "w": "once.",
+              "start": 3.474,
+              "end": 4.038
+            }
+          ]
+        },
+        {
+          "text": "Halfway around that journey, night points at completely different stars.",
+          "start": 4.318,
+          "end": 8.126,
+          "words": [
+            {
+              "w": "Halfway",
+              "start": 4.318,
+              "end": 4.712
+            },
+            {
+              "w": "around",
+              "start": 4.712,
+              "end": 5.062
+            },
+            {
+              "w": "that",
+              "start": 5.062,
+              "end": 5.325
+            },
+            {
+              "w": "journey,",
+              "start": 5.325,
+              "end": 5.85
+            },
+            {
+              "w": "night",
+              "start": 5.85,
+              "end": 6.156
+            },
+            {
+              "w": "points",
+              "start": 6.156,
+              "end": 6.506
+            },
+            {
+              "w": "at",
+              "start": 6.506,
+              "end": 6.681
+            },
+            {
+              "w": "completely",
+              "start": 6.681,
+              "end": 7.207
+            },
+            {
+              "w": "different",
+              "start": 7.207,
+              "end": 7.688
+            },
+            {
+              "w": "stars.",
+              "start": 7.688,
+              "end": 8.126
+            }
+          ]
+        },
+        {
+          "text": "No stars moved to make winter happen.",
+          "start": 8.406,
+          "end": 10.397,
+          "words": [
+            {
+              "w": "No",
+              "start": 8.406,
+              "end": 8.575
+            },
+            {
+              "w": "stars",
+              "start": 8.575,
+              "end": 8.872
+            },
+            {
+              "w": "moved",
+              "start": 8.872,
+              "end": 9.168
+            },
+            {
+              "w": "to",
+              "start": 9.168,
+              "end": 9.338
+            },
+            {
+              "w": "make",
+              "start": 9.338,
+              "end": 9.592
+            },
+            {
+              "w": "winter",
+              "start": 9.592,
+              "end": 9.931
+            },
+            {
+              "w": "happen.",
+              "start": 9.931,
+              "end": 10.397
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "close",
+      "audioFile": "voice/close.wav",
+      "duration": 11.385,
+      "sentences": [
+        {
+          "text": "That is why Orion, and the other January-evening constellations, crowd the night.",
+          "start": 0.15,
+          "end": 4.855,
+          "words": [
+            {
+              "w": "That",
+              "start": 0.15,
+              "end": 0.435
+            },
+            {
+              "w": "is",
+              "start": 0.435,
+              "end": 0.625
+            },
+            {
+              "w": "why",
+              "start": 0.625,
+              "end": 0.863
+            },
+            {
+              "w": "Orion,",
+              "start": 0.863,
+              "end": 1.338
+            },
+            {
+              "w": "and",
+              "start": 1.338,
+              "end": 1.576
+            },
+            {
+              "w": "the",
+              "start": 1.576,
+              "end": 1.813
+            },
+            {
+              "w": "other",
+              "start": 1.813,
+              "end": 2.146
+            },
+            {
+              "w": "January-evening",
+              "start": 2.146,
+              "end": 2.906
+            },
+            {
+              "w": "constellations,",
+              "start": 2.906,
+              "end": 3.809
+            },
+            {
+              "w": "crowd",
+              "start": 3.809,
+              "end": 4.142
+            },
+            {
+              "w": "the",
+              "start": 4.142,
+              "end": 4.38
+            },
+            {
+              "w": "night.",
+              "start": 4.38,
+              "end": 4.855
+            }
+          ]
+        },
+        {
+          "text": "In summer they are up with the Sun, washed out by daylight.",
+          "start": 5.135,
+          "end": 8.019,
+          "words": [
+            {
+              "w": "In",
+              "start": 5.135,
+              "end": 5.287
+            },
+            {
+              "w": "summer",
+              "start": 5.287,
+              "end": 5.59
+            },
+            {
+              "w": "they",
+              "start": 5.59,
+              "end": 5.818
+            },
+            {
+              "w": "are",
+              "start": 5.818,
+              "end": 6.008
+            },
+            {
+              "w": "up",
+              "start": 6.008,
+              "end": 6.159
+            },
+            {
+              "w": "with",
+              "start": 6.159,
+              "end": 6.387
+            },
+            {
+              "w": "the",
+              "start": 6.387,
+              "end": 6.577
+            },
+            {
+              "w": "Sun,",
+              "start": 6.577,
+              "end": 6.88
+            },
+            {
+              "w": "washed",
+              "start": 6.88,
+              "end": 7.184
+            },
+            {
+              "w": "out",
+              "start": 7.184,
+              "end": 7.374
+            },
+            {
+              "w": "by",
+              "start": 7.374,
+              "end": 7.526
+            },
+            {
+              "w": "daylight.",
+              "start": 7.526,
+              "end": 8.019
+            }
+          ]
+        },
+        {
+          "text": "Earth carried our view of the night sky all the way around.",
+          "start": 8.299,
+          "end": 11.105,
+          "words": [
+            {
+              "w": "Earth",
+              "start": 8.299,
+              "end": 8.564
+            },
+            {
+              "w": "carried",
+              "start": 8.564,
+              "end": 8.906
+            },
+            {
+              "w": "our",
+              "start": 8.906,
+              "end": 9.095
+            },
+            {
+              "w": "view",
+              "start": 9.095,
+              "end": 9.323
+            },
+            {
+              "w": "of",
+              "start": 9.323,
+              "end": 9.474
+            },
+            {
+              "w": "the",
+              "start": 9.474,
+              "end": 9.664
+            },
+            {
+              "w": "night",
+              "start": 9.664,
+              "end": 9.929
+            },
+            {
+              "w": "sky",
+              "start": 9.929,
+              "end": 10.119
+            },
+            {
+              "w": "all",
+              "start": 10.119,
+              "end": 10.308
+            },
+            {
+              "w": "the",
+              "start": 10.308,
+              "end": 10.498
+            },
+            {
+              "w": "way",
+              "start": 10.498,
+              "end": 10.687
+            },
+            {
+              "w": "around.",
+              "start": 10.687,
+              "end": 11.105
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 4.86,
+      "sentences": [
+        {
+          "text": "Sky computed for central Europe.",
+          "start": 0.15,
+          "end": 1.927,
+          "words": [
+            {
+              "w": "Sky",
+              "start": 0.15,
+              "end": 0.372
+            },
+            {
+              "w": "computed",
+              "start": 0.372,
+              "end": 0.816
+            },
+            {
+              "w": "for",
+              "start": 0.816,
+              "end": 1.038
+            },
+            {
+              "w": "central",
+              "start": 1.038,
+              "end": 1.438
+            },
+            {
+              "w": "Europe.",
+              "start": 1.438,
+              "end": 1.927
+            }
+          ]
+        },
+        {
+          "text": "Look south-east on a clear January evening.",
+          "start": 2.207,
+          "end": 4.58,
+          "words": [
+            {
+              "w": "Look",
+              "start": 2.207,
+              "end": 2.48
+            },
+            {
+              "w": "south-east",
+              "start": 2.48,
+              "end": 2.982
+            },
+            {
+              "w": "on",
+              "start": 2.982,
+              "end": 3.165
+            },
+            {
+              "w": "a",
+              "start": 3.165,
+              "end": 3.302
+            },
+            {
+              "w": "clear",
+              "start": 3.302,
+              "end": 3.621
+            },
+            {
+              "w": "January",
+              "start": 3.621,
+              "end": 4.032
+            },
+            {
+              "w": "evening.",
+              "start": 4.032,
+              "end": 4.58
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

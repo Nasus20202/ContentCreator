@@ -1,0 +1,278 @@
+{
+  "episodeId": "cosmic-top-5-hottest-planets",
+  "series": "cosmic-top-5",
+  "title": "Cosmic Top 5 · Hottest planets",
+  "badge": "Cosmic Top 5 · Hottest planets",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.08
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "The five hottest planets, ranked by mean surface temperature.",
+        "Number five starts at the cold end — and number one is not who you expect."
+      ],
+      "factIds": [
+        "ranking",
+        "jupiter-temp",
+        "mars-temp",
+        "earth-temp",
+        "mercury-temp",
+        "venus-temp"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "img-mercury2",
+        "zoom": [
+          1,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      },
+      "title": {
+        "kicker": "Cosmic Top 5",
+        "title": "The hottest planets",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "n5",
+      "narration": [
+        "Number five: Jupiter, minus 108 degrees Celsius.",
+        "It has no solid surface, so that is measured where pressure matches Earth's sea level."
+      ],
+      "factIds": [
+        "jupiter-temp",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#5 · JUPITER · -108°C",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-jupiter",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n4",
+      "narration": [
+        "Number four: Mars, minus 59 degrees Celsius."
+      ],
+      "factIds": [
+        "mars-temp",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#4 · MARS · -59°C",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-mars",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n3",
+      "narration": [
+        "Number three: Earth, a mild 15 degrees Celsius."
+      ],
+      "factIds": [
+        "earth-temp",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#3 · EARTH · 15°C",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-earth",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n2",
+      "narration": [
+        "Number two: Mercury, 167 degrees Celsius.",
+        "Closest to the Sun, with almost no atmosphere to trap heat."
+      ],
+      "factIds": [
+        "mercury-temp",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#2 · MERCURY · 167°C",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-mercury2",
+        "zoom": [
+          1.05,
+          1.3
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "n1",
+      "narration": [
+        "And number one: Venus, a scorching 464 degrees Celsius.",
+        "Its thick atmosphere traps heat, so it beats Mercury by about 297 degrees."
+      ],
+      "factIds": [
+        "venus-temp",
+        "venus-greenhouse",
+        "venus-mercury-diff",
+        "ranking"
+      ],
+      "chips": [
+        {
+          "text": "#1 · VENUS · 464°C",
+          "from": 0.2
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "img-venus2",
+        "zoom": [
+          1.0,
+          1.08
+        ],
+        "focus": [
+          0.75,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "payoff",
+      "narration": [
+        "That is why the closest planet is not the hottest.",
+        "Venus wins on trapped heat, not distance."
+      ],
+      "factIds": [
+        "venus-temp",
+        "mercury-temp",
+        "earth-temp",
+        "mars-temp",
+        "jupiter-temp",
+        "ranking",
+        "venus-greenhouse"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Mean temperature (Kelvin bars)",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "#1 Venus",
+            "value": 737,
+            "display": "464°C"
+          },
+          {
+            "label": "#2 Mercury",
+            "value": 440,
+            "display": "167°C"
+          },
+          {
+            "label": "#3 Earth",
+            "value": 288,
+            "display": "15°C"
+          },
+          {
+            "label": "#4 Mars",
+            "value": 214,
+            "display": "-59°C"
+          },
+          {
+            "label": "#5 Jupiter (1 bar)",
+            "value": 165,
+            "display": "-108°C"
+          }
+        ],
+        "note": "Bars in Kelvin · Jupiter at 1 bar"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "That's the countdown.",
+        "Follow for the next five."
+      ],
+      "factIds": [
+        "ranking"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Cosmic Top 5",
+        "cta": "FOLLOW\nFOR THE\nNEXT FIVE",
+        "footnote": "Temperatures: NASA NSSDCA fact sheets"
+      }
+    }
+  ],
+  "post": {
+    "title": "The 5 hottest planets: the closest to the Sun isn't #1 🔥",
+    "description": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#top5",
+      "#planets",
+      "#venus"
+    ]
+  }
+}

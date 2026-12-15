@@ -1,0 +1,792 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "d5f10cc5dd248361",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 8.023,
+      "sentences": [
+        {
+          "text": "The five hottest planets, ranked by mean surface temperature.",
+          "start": 0.15,
+          "end": 3.483,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.372
+            },
+            {
+              "w": "five",
+              "start": 0.372,
+              "end": 0.639
+            },
+            {
+              "w": "hottest",
+              "start": 0.639,
+              "end": 1.039
+            },
+            {
+              "w": "planets,",
+              "start": 1.039,
+              "end": 1.572
+            },
+            {
+              "w": "ranked",
+              "start": 1.572,
+              "end": 1.928
+            },
+            {
+              "w": "by",
+              "start": 1.928,
+              "end": 2.106
+            },
+            {
+              "w": "mean",
+              "start": 2.106,
+              "end": 2.372
+            },
+            {
+              "w": "surface",
+              "start": 2.372,
+              "end": 2.772
+            },
+            {
+              "w": "temperature.",
+              "start": 2.772,
+              "end": 3.483
+            }
+          ]
+        },
+        {
+          "text": "Number five starts at the cold end — and number one is not who you expect.",
+          "start": 3.763,
+          "end": 7.743,
+          "words": [
+            {
+              "w": "Number",
+              "start": 3.763,
+              "end": 4.109
+            },
+            {
+              "w": "five",
+              "start": 4.109,
+              "end": 4.369
+            },
+            {
+              "w": "starts",
+              "start": 4.369,
+              "end": 4.715
+            },
+            {
+              "w": "at",
+              "start": 4.715,
+              "end": 4.888
+            },
+            {
+              "w": "the",
+              "start": 4.888,
+              "end": 5.104
+            },
+            {
+              "w": "cold",
+              "start": 5.104,
+              "end": 5.364
+            },
+            {
+              "w": "end",
+              "start": 5.364,
+              "end": 5.58
+            },
+            {
+              "w": "—",
+              "start": 5.58,
+              "end": 5.667
+            },
+            {
+              "w": "and",
+              "start": 5.667,
+              "end": 5.883
+            },
+            {
+              "w": "number",
+              "start": 5.883,
+              "end": 6.229
+            },
+            {
+              "w": "one",
+              "start": 6.229,
+              "end": 6.445
+            },
+            {
+              "w": "is",
+              "start": 6.445,
+              "end": 6.618
+            },
+            {
+              "w": "not",
+              "start": 6.618,
+              "end": 6.835
+            },
+            {
+              "w": "who",
+              "start": 6.835,
+              "end": 7.051
+            },
+            {
+              "w": "you",
+              "start": 7.051,
+              "end": 7.267
+            },
+            {
+              "w": "expect.",
+              "start": 7.267,
+              "end": 7.743
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n5",
+      "audioFile": "voice/n5.wav",
+      "duration": 8.758,
+      "sentences": [
+        {
+          "text": "Number five: Jupiter, minus 108 degrees Celsius.",
+          "start": 0.15,
+          "end": 3.73,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.612
+            },
+            {
+              "w": "five:",
+              "start": 0.612,
+              "end": 1.132
+            },
+            {
+              "w": "Jupiter,",
+              "start": 1.132,
+              "end": 1.824
+            },
+            {
+              "w": "minus",
+              "start": 1.824,
+              "end": 2.229
+            },
+            {
+              "w": "108",
+              "start": 2.229,
+              "end": 2.517
+            },
+            {
+              "w": "degrees",
+              "start": 2.517,
+              "end": 3.037
+            },
+            {
+              "w": "Celsius.",
+              "start": 3.037,
+              "end": 3.73
+            }
+          ]
+        },
+        {
+          "text": "It has no solid surface, so that is measured where pressure matches Earth's sea level.",
+          "start": 4.01,
+          "end": 8.478,
+          "words": [
+            {
+              "w": "It",
+              "start": 4.01,
+              "end": 4.178
+            },
+            {
+              "w": "has",
+              "start": 4.178,
+              "end": 4.389
+            },
+            {
+              "w": "no",
+              "start": 4.389,
+              "end": 4.558
+            },
+            {
+              "w": "solid",
+              "start": 4.558,
+              "end": 4.853
+            },
+            {
+              "w": "surface,",
+              "start": 4.853,
+              "end": 5.359
+            },
+            {
+              "w": "so",
+              "start": 5.359,
+              "end": 5.527
+            },
+            {
+              "w": "that",
+              "start": 5.527,
+              "end": 5.78
+            },
+            {
+              "w": "is",
+              "start": 5.78,
+              "end": 5.949
+            },
+            {
+              "w": "measured",
+              "start": 5.949,
+              "end": 6.37
+            },
+            {
+              "w": "where",
+              "start": 6.37,
+              "end": 6.665
+            },
+            {
+              "w": "pressure",
+              "start": 6.665,
+              "end": 7.087
+            },
+            {
+              "w": "matches",
+              "start": 7.087,
+              "end": 7.466
+            },
+            {
+              "w": "Earth's",
+              "start": 7.466,
+              "end": 7.845
+            },
+            {
+              "w": "sea",
+              "start": 7.845,
+              "end": 8.056
+            },
+            {
+              "w": "level.",
+              "start": 8.056,
+              "end": 8.478
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n4",
+      "audioFile": "voice/n4.wav",
+      "duration": 3.679,
+      "sentences": [
+        {
+          "text": "Number four: Mars, minus 59 degrees Celsius.",
+          "start": 0.15,
+          "end": 3.399,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.598
+            },
+            {
+              "w": "four:",
+              "start": 0.598,
+              "end": 1.102
+            },
+            {
+              "w": "Mars,",
+              "start": 1.102,
+              "end": 1.606
+            },
+            {
+              "w": "minus",
+              "start": 1.606,
+              "end": 1.998
+            },
+            {
+              "w": "59",
+              "start": 1.998,
+              "end": 2.223
+            },
+            {
+              "w": "degrees",
+              "start": 2.223,
+              "end": 2.727
+            },
+            {
+              "w": "Celsius.",
+              "start": 2.727,
+              "end": 3.399
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n3",
+      "audioFile": "voice/n3.wav",
+      "duration": 3.33,
+      "sentences": [
+        {
+          "text": "Number three: Earth, a mild 15 degrees Celsius.",
+          "start": 0.15,
+          "end": 3.05,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.524
+            },
+            {
+              "w": "three:",
+              "start": 0.524,
+              "end": 0.992
+            },
+            {
+              "w": "Earth,",
+              "start": 0.992,
+              "end": 1.46
+            },
+            {
+              "w": "a",
+              "start": 1.46,
+              "end": 1.6
+            },
+            {
+              "w": "mild",
+              "start": 1.6,
+              "end": 1.881
+            },
+            {
+              "w": "15",
+              "start": 1.881,
+              "end": 2.068
+            },
+            {
+              "w": "degrees",
+              "start": 2.068,
+              "end": 2.489
+            },
+            {
+              "w": "Celsius.",
+              "start": 2.489,
+              "end": 3.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n2",
+      "audioFile": "voice/n2.wav",
+      "duration": 7.691,
+      "sentences": [
+        {
+          "text": "Number two: Mercury, 167 degrees Celsius.",
+          "start": 0.15,
+          "end": 3.819,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.694
+            },
+            {
+              "w": "two:",
+              "start": 0.694,
+              "end": 1.237
+            },
+            {
+              "w": "Mercury,",
+              "start": 1.237,
+              "end": 2.052
+            },
+            {
+              "w": "167",
+              "start": 2.052,
+              "end": 2.392
+            },
+            {
+              "w": "degrees",
+              "start": 2.392,
+              "end": 3.003
+            },
+            {
+              "w": "Celsius.",
+              "start": 3.003,
+              "end": 3.819
+            }
+          ]
+        },
+        {
+          "text": "Closest to the Sun, with almost no atmosphere to trap heat.",
+          "start": 4.099,
+          "end": 7.411,
+          "words": [
+            {
+              "w": "Closest",
+              "start": 4.099,
+              "end": 4.496
+            },
+            {
+              "w": "to",
+              "start": 4.496,
+              "end": 4.673
+            },
+            {
+              "w": "the",
+              "start": 4.673,
+              "end": 4.894
+            },
+            {
+              "w": "Sun,",
+              "start": 4.894,
+              "end": 5.247
+            },
+            {
+              "w": "with",
+              "start": 5.247,
+              "end": 5.512
+            },
+            {
+              "w": "almost",
+              "start": 5.512,
+              "end": 5.865
+            },
+            {
+              "w": "no",
+              "start": 5.865,
+              "end": 6.042
+            },
+            {
+              "w": "atmosphere",
+              "start": 6.042,
+              "end": 6.572
+            },
+            {
+              "w": "to",
+              "start": 6.572,
+              "end": 6.748
+            },
+            {
+              "w": "trap",
+              "start": 6.748,
+              "end": 7.013
+            },
+            {
+              "w": "heat.",
+              "start": 7.013,
+              "end": 7.411
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n1",
+      "audioFile": "voice/n1.wav",
+      "duration": 10.19,
+      "sentences": [
+        {
+          "text": "And number one: Venus, a scorching 464 degrees Celsius.",
+          "start": 0.15,
+          "end": 4.57,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.461
+            },
+            {
+              "w": "number",
+              "start": 0.461,
+              "end": 0.959
+            },
+            {
+              "w": "one:",
+              "start": 0.959,
+              "end": 1.457
+            },
+            {
+              "w": "Venus,",
+              "start": 1.457,
+              "end": 2.08
+            },
+            {
+              "w": "a",
+              "start": 2.08,
+              "end": 2.266
+            },
+            {
+              "w": "scorching",
+              "start": 2.266,
+              "end": 2.951
+            },
+            {
+              "w": "464",
+              "start": 2.951,
+              "end": 3.262
+            },
+            {
+              "w": "degrees",
+              "start": 3.262,
+              "end": 3.823
+            },
+            {
+              "w": "Celsius.",
+              "start": 3.823,
+              "end": 4.57
+            }
+          ]
+        },
+        {
+          "text": "Its thick atmosphere traps heat, so it beats Mercury by about 297 degrees.",
+          "start": 4.85,
+          "end": 9.91,
+          "words": [
+            {
+              "w": "Its",
+              "start": 4.85,
+              "end": 5.125
+            },
+            {
+              "w": "thick",
+              "start": 5.125,
+              "end": 5.51
+            },
+            {
+              "w": "atmosphere",
+              "start": 5.51,
+              "end": 6.17
+            },
+            {
+              "w": "traps",
+              "start": 6.17,
+              "end": 6.555
+            },
+            {
+              "w": "heat,",
+              "start": 6.555,
+              "end": 7.05
+            },
+            {
+              "w": "so",
+              "start": 7.05,
+              "end": 7.27
+            },
+            {
+              "w": "it",
+              "start": 7.27,
+              "end": 7.49
+            },
+            {
+              "w": "beats",
+              "start": 7.49,
+              "end": 7.875
+            },
+            {
+              "w": "Mercury",
+              "start": 7.875,
+              "end": 8.37
+            },
+            {
+              "w": "by",
+              "start": 8.37,
+              "end": 8.59
+            },
+            {
+              "w": "about",
+              "start": 8.59,
+              "end": 8.975
+            },
+            {
+              "w": "297",
+              "start": 8.975,
+              "end": 9.25
+            },
+            {
+              "w": "degrees.",
+              "start": 9.25,
+              "end": 9.91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "audioFile": "voice/payoff.wav",
+      "duration": 5.461,
+      "sentences": [
+        {
+          "text": "That is why the closest planet is not the hottest.",
+          "start": 0.15,
+          "end": 2.547,
+          "words": [
+            {
+              "w": "That",
+              "start": 0.15,
+              "end": 0.378
+            },
+            {
+              "w": "is",
+              "start": 0.378,
+              "end": 0.53
+            },
+            {
+              "w": "why",
+              "start": 0.53,
+              "end": 0.721
+            },
+            {
+              "w": "the",
+              "start": 0.721,
+              "end": 0.911
+            },
+            {
+              "w": "closest",
+              "start": 0.911,
+              "end": 1.253
+            },
+            {
+              "w": "planet",
+              "start": 1.253,
+              "end": 1.558
+            },
+            {
+              "w": "is",
+              "start": 1.558,
+              "end": 1.71
+            },
+            {
+              "w": "not",
+              "start": 1.71,
+              "end": 1.9
+            },
+            {
+              "w": "the",
+              "start": 1.9,
+              "end": 2.09
+            },
+            {
+              "w": "hottest.",
+              "start": 2.09,
+              "end": 2.547
+            }
+          ]
+        },
+        {
+          "text": "Venus wins on trapped heat, not distance.",
+          "start": 2.827,
+          "end": 5.181,
+          "words": [
+            {
+              "w": "Venus",
+              "start": 2.827,
+              "end": 3.138
+            },
+            {
+              "w": "wins",
+              "start": 3.138,
+              "end": 3.404
+            },
+            {
+              "w": "on",
+              "start": 3.404,
+              "end": 3.582
+            },
+            {
+              "w": "trapped",
+              "start": 3.582,
+              "end": 3.982
+            },
+            {
+              "w": "heat,",
+              "start": 3.982,
+              "end": 4.381
+            },
+            {
+              "w": "not",
+              "start": 4.381,
+              "end": 4.604
+            },
+            {
+              "w": "distance.",
+              "start": 4.604,
+              "end": 5.181
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.027,
+      "sentences": [
+        {
+          "text": "That's the countdown.",
+          "start": 0.15,
+          "end": 1.183,
+          "words": [
+            {
+              "w": "That's",
+              "start": 0.15,
+              "end": 0.456
+            },
+            {
+              "w": "the",
+              "start": 0.456,
+              "end": 0.647
+            },
+            {
+              "w": "countdown.",
+              "start": 0.647,
+              "end": 1.183
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next five.",
+          "start": 1.463,
+          "end": 2.747,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.463,
+              "end": 1.774
+            },
+            {
+              "w": "for",
+              "start": 1.774,
+              "end": 1.968
+            },
+            {
+              "w": "the",
+              "start": 1.968,
+              "end": 2.163
+            },
+            {
+              "w": "next",
+              "start": 2.163,
+              "end": 2.396
+            },
+            {
+              "w": "five.",
+              "start": 2.396,
+              "end": 2.747
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

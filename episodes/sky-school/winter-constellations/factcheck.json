@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-15T21:24:02.870Z",
+  "planHash": "443e534ba43cfdda",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "summer",
+        "where": "narration[1]",
+        "text": "Six months earlier, we were on the opposite side of the Sun.",
+        "number": 6,
+        "raw": "six",
+        "matchedFact": "orion-jan-jul-computed"
+      },
+      {
+        "sceneId": "orbit",
+        "where": "narration[0]",
+        "text": "Earth takes about 365 days to orbit the Sun once.",
+        "number": 365,
+        "raw": "365",
+        "matchedFact": "earth-year-orbit"
+      },
+      {
+        "sceneId": "orbit",
+        "where": "factCard",
+        "text": "365 days for Earth to orbit the Sun once",
+        "number": 365,
+        "raw": "365",
+        "matchedFact": "earth-year-orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.",
+        "number": 365,
+        "raw": "365",
+        "matchedFact": "half-year-opposite"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.",
+        "number": 6,
+        "raw": "six",
+        "matchedFact": "orion-jan-jul-computed"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "orion-jan-jul-computed"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "orion-jan-jul-computed"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:24:03.797Z",
+    "verdict": "pass",
+    "notes": "Re-review v3 visuals only, narration unchanged: computed Jan/Jul positions, 365-day orbit; hook now real Commons Orion Head to Toe photo (CC BY-SA credit on screen), orbit3d Jul/Jan Earth positions."
+  }
+}

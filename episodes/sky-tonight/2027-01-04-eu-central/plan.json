@@ -1,0 +1,170 @@
+{
+  "episodeId": "sky-tonight-2027-01-04-eu-central",
+  "series": "sky-tonight",
+  "title": "Tonight · The Quadrantids",
+  "badge": "Tonight · 3–4 Jan",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Tonight, into Monday's early hours, the Quadrantids are at their best.",
+        "Their radiant in Bootes climbs in the east, about seventy degrees up before dawn.",
+        "Around eighty an hour is the perfect-sky peak — expect a fraction, with the thin, low Moon barely interfering."
+      ],
+      "factIds": [
+        "meteors-quadrantids-2027-01-03-zhr",
+        "meteors-quadrantids-2027-01-03-peak",
+        "meteors-quadrantids-2027-01-03-radiant",
+        "meteors-quadrantids-2027-01-03-moon",
+        "episode-window"
+      ],
+      "chips": [
+        {
+          "text": "BEFORE DAWN · MON 4 JAN",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0.2
+          }
+        }
+      ],
+      "title": {
+        "kicker": "Quadrantids",
+        "title": "Night of 3–4 Jan",
+        "from": 0.1,
+        "to": {
+          "sentence": 0,
+          "edge": "end",
+          "offset": 0.2
+        }
+      },
+      "captions": true,
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-04T05:22:00.000Z",
+        "bodies": [
+          "Moon"
+        ],
+        "radiant": {
+          "ra": 230,
+          "dec": 49
+        },
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "radiant": true
+            },
+            "fov": 105,
+            "dAz": -3,
+            "dAlt": -28
+          },
+          {
+            "at": {
+              "sentence": 2,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "radiant": true
+            },
+            "fov": 82,
+            "dAz": 2,
+            "dAlt": -18
+          }
+        ],
+        "labels": [],
+        "starLabels": [],
+        "constellation": {
+          "id": "Boo",
+          "label": "BOOTES",
+          "from": 0.8
+        },
+        "meteors": {
+          "perSecond": 1.5,
+          "from": 0
+        },
+        "twilight": 0.08,
+        "constellationLines": 0.07
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Calculated for central Europe.",
+        "Follow for the next one.",
+        "Clear skies."
+      ],
+      "factIds": [
+        "episode-location",
+        "episode-window"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "outro",
+      "params": {
+        "kicker": "Next event",
+        "cta": "Follow\nso you don't\nmiss it",
+        "footnote": "Positions computed for central Europe · 50°N 15°E",
+        "sky": {
+          "time": "2027-01-04T05:22:00.000Z",
+          "bodies": [
+            "Moon"
+          ],
+          "camera": [
+            {
+              "at": 0,
+              "target": {
+                "azAlt": [
+                  81,
+                  32
+                ]
+              },
+              "fov": 100,
+              "dAz": 0,
+              "dAlt": 0
+            },
+            {
+              "at": 2.5,
+              "target": {
+                "azAlt": [
+                  81,
+                  26
+                ]
+              },
+              "fov": 96,
+              "dAz": 0,
+              "dAlt": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "post": {
+    "title": "Tonight: the Quadrantids, best before dawn Monday 🌠",
+    "description": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#quadrantids",
+      "#tonight",
+      "#meteorshower",
+      "#stargazing",
+      "#nightsky"
+    ]
+  }
+}

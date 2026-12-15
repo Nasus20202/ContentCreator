@@ -20,6 +20,11 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 - [ ] **Watch the five videos for 19–24 Dec** (Claude-approved 2026-12-07): motion, voice and music were not
       checked, only stills. The solstice one says "at noon today", so it only works if it goes out on 21 Dec.
+- [ ] **Watch the eleven Claude-approved videos for 23 Dec–4 Jan** (produced 2026-12-15): only stills were
+      checked, not motion, voice or music. Known tradeoffs: perihelion-speed's cover has no title text (dim,
+      clean number); black-hole-sizes' cover shows an early caption fragment ("KEEPING ITS MASS,") so the
+      settled "9 mm" is visible; Pillars of Creation uses the official NASA Science rendition, which states no
+      licence (allowed since 2026-12-07, recorded in the episode).
 
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
@@ -32,8 +37,13 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
       Mars opposition (Mon 15 Feb, needs a re-render and new approval). Publish older renders with `--cover-at 1`.
 - [ ] **Approved, not yet in Buffer** (schedule 17:00 UTC as slots free up): One Shot Earthrise (Sat 19 Dec), Wrong
       About Space asteroid belt (Sun 20), Sky School solstice shadow (Mon 21, date-bound), Cosmic Top 5 Moon stays
-      (Tue 22), Weird Physics boiling saliva (Thu 24).
-- [ ] **Produce Mission Control for Wed 23 Dec** close to the date (news-bound), then videos from 25 Dec onward.
+      (Tue 22), Weird Physics boiling saliva (Thu 24), Mission Control Apollo 8 orbit insertion eve (Wed 23),
+      Sky This Week Dec 28 (Fri 25), One Shot Pillars (Sat 26), Wrong About Space moon phases (Sun 27),
+      Sky School winter constellations (Mon 28), Cosmic Top 5 hottest planets (Tue 29), Mission Control Cassini
+      Jupiter flyby (Wed 30), Weird Physics black-hole sizes (Thu 31), One Shot Neptune rings (Sat 2 Jan),
+      Sky Tonight Quadrantids (Sun 3 Jan, 15:00 UTC), Sky School perihelion speed (Mon 4 Jan). Produced and
+      Claude-approved 2026-12-15; the queue then runs to 4 Jan.
+- [ ] **Produce from Tue 5 Jan onward** when the next batch is planned (Sky This Week Jan 11 goes out Fri 8 Jan).
 - [ ] **Record metrics** for the posts that have gone out (`cc metrics add`).
 
 ## Instagram
@@ -53,6 +63,9 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Done
 
+- [x] 2026-12-15 Planned the 23 Dec–4 Jan slate (channel decision) and produced + Claude-approved eleven episodes
+      filling every slot to 4 Jan (Mission Control Apollo 8 eve 23 Dec and Cassini Jupiter flyby 30 Dec replace the
+      news-bound slot: no primary-source launch was confirmed for either date). Not scheduled in Buffer.
 - [x] 2026-12-07 Fixed `publish unschedule` leaving episodes as "published"; added `cc publish sync` and reset the
       affected episodes to approved.
 - [x] 2026-12-07 Produced and Claude-approved the five videos for 19, 20, 21, 22 and 24 Dec (not scheduled: Buffer

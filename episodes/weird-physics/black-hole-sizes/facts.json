@@ -1,0 +1,160 @@
+{
+  "facts": [
+    {
+      "id": "moon-gm",
+      "statement": "Moon GM is 0.00490 x 10^6 km^3/s^2 (4,900 km^3/s^2).",
+      "values": [
+        4900,
+        0.0049
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html",
+        "title": "Moon Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "earth-gm",
+      "statement": "Earth GM is 0.39860 x 10^6 km^3/s^2 (398,600 km^3/s^2).",
+      "values": [
+        398600,
+        0.3986
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "title": "Earth Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "jupiter-gm",
+      "statement": "Jupiter GM is 126.687 x 10^6 km^3/s^2 (126,687,000 km^3/s^2).",
+      "values": [
+        126687000,
+        126.687
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+        "title": "Jupiter Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "sun-gm",
+      "statement": "Sun GM is 132,712 x 10^6 km^3/s^2.",
+      "values": [
+        132712
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+        "title": "Sun Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "schwarzschild",
+      "statement": "For any mass, the Schwarzschild radius is the radius at which the escape velocity reaches the speed of light; shrinking a body keeping its mass unchanged to that radius would make it a black hole.",
+      "values": [],
+      "source": {
+        "type": "computed",
+        "method": "r = 2GM/c^2",
+        "inputs": {
+          "definition": "escape velocity sqrt(2GM/r) equals c, solved for r",
+          "model": "shrink keeping mass unchanged"
+        }
+      }
+    },
+    {
+      "id": "moon-radius",
+      "statement": "Shrinking the Moon keeping its mass unchanged, its Schwarzschild radius is about 0.11 millimetres (0.000109 m).",
+      "values": [
+        0.0001090397,
+        0.10904,
+        0.11
+      ],
+      "source": {
+        "type": "computed",
+        "method": "r = 2GM/c^2",
+        "inputs": {
+          "body": "Moon",
+          "GM_m3_s2": 4900000000000,
+          "c_m_s": 299792458,
+          "formula": "r = 2GM/c^2",
+          "source_inputs": "NASA NSSDCA Moon Fact Sheet, GM 0.00490 x10^6 km^3/s^2",
+          "result_m": 0.0001090397
+        }
+      }
+    },
+    {
+      "id": "earth-radius",
+      "statement": "Shrinking Earth keeping its mass unchanged, its Schwarzschild radius is about 9 millimetres (0.00887 m).",
+      "values": [
+        0.0088700462,
+        8.87005,
+        9
+      ],
+      "source": {
+        "type": "computed",
+        "method": "r = 2GM/c^2",
+        "inputs": {
+          "body": "Earth",
+          "GM_m3_s2": 398600000000000,
+          "c_m_s": 299792458,
+          "formula": "r = 2GM/c^2",
+          "source_inputs": "NASA NSSDCA Earth Fact Sheet, GM 0.39860 x10^6 km^3/s^2",
+          "result_m": 0.0088700462
+        }
+      }
+    },
+    {
+      "id": "jupiter-radius",
+      "statement": "Shrinking Jupiter keeping its mass unchanged, its Schwarzschild radius is about 2.8 metres (2.82 m).",
+      "values": [
+        2.819166,
+        2.82,
+        2.8
+      ],
+      "source": {
+        "type": "computed",
+        "method": "r = 2GM/c^2",
+        "inputs": {
+          "body": "Jupiter",
+          "GM_m3_s2": 126687000000000000,
+          "c_m_s": 299792458,
+          "formula": "r = 2GM/c^2",
+          "source_inputs": "NASA NSSDCA Jupiter Fact Sheet, GM 126.687 x10^6 km^3/s^2",
+          "result_m": 2.819166
+        }
+      }
+    },
+    {
+      "id": "sun-radius",
+      "statement": "Shrinking the Sun keeping its mass unchanged, its Schwarzschild radius is about 3 kilometres (2953 m).",
+      "values": [
+        2953.2403,
+        2.95324,
+        3
+      ],
+      "source": {
+        "type": "computed",
+        "method": "r = 2GM/c^2",
+        "inputs": {
+          "body": "Sun",
+          "GM_m3_s2": 132712000000000000000,
+          "c_m_s": 299792458,
+          "formula": "r = 2GM/c^2",
+          "source_inputs": "NASA NSSDCA Sun Fact Sheet, GM 132712 x10^6 km^3/s^2",
+          "result_m": 2953.2403
+        }
+      }
+    }
+  ]
+}

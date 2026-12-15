@@ -1,0 +1,184 @@
+{
+  "checkedAt": "2026-12-15T21:02:20.873Z",
+  "planHash": "46156e4cae73aa47",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "On December thirtieth, two thousand, Cassini flew past Jupiter.",
+        "number": 30,
+        "raw": "thirtieth",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "On December thirtieth, two thousand, Cassini flew past Jupiter.",
+        "number": 2000,
+        "raw": "two thousand",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "close",
+        "where": "narration[0]",
+        "text": "Its closest approach was about 9.7 million kilometres from Jupiter.",
+        "number": 9.7,
+        "raw": "9.7",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "close",
+        "where": "chips[0]",
+        "text": "ABOUT 9.7 MILLION KM FROM JUPITER",
+        "number": 9.7,
+        "raw": "9.7",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "boost",
+        "where": "narration[0]",
+        "text": "Jupiter's gravity accelerated Cassini by about two kilometres per second.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "boost"
+      },
+      {
+        "sceneId": "boost",
+        "where": "factCard",
+        "text": "2 km/s extra speed from Jupiter's gravity",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "boost"
+      },
+      {
+        "sceneId": "onward",
+        "where": "narration[0]",
+        "text": "Cassini kept studying Jupiter for another three months, heading on toward Saturn.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "onward",
+        "where": "narration[1]",
+        "text": "In July, two thousand and four, it arrived there.",
+        "number": 2004,
+        "raw": "two thousand and four",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "onward",
+        "where": "narration[2]",
+        "text": "Then a four-year exploration of Saturn was to begin.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "onward",
+        "where": "chips[0]",
+        "text": "THREE MORE MONTHS AT JUPITER",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "onward",
+        "where": "chips[1]",
+        "text": "SATURN IN JULY 2004",
+        "number": 2004,
+        "raw": "2004",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "anniversary",
+        "where": "narration[0]",
+        "text": "This week marks twenty-six years since that flyby.",
+        "number": 26,
+        "raw": "twenty six",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐",
+        "number": 26,
+        "raw": "26",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 30,
+        "raw": "30",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 2000,
+        "raw": "2000",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 9.7,
+        "raw": "9.7",
+        "matchedFact": "flyby"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "boost"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 2004,
+        "raw": "2004",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "saturn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.",
+        "number": 26,
+        "raw": "26",
+        "matchedFact": "anniversary"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:02:27.350Z",
+    "verdict": "pass",
+    "notes": "Semantic check against fetched JPL/NASA Mission Status pages: closest approach 30 Dec 2000 at about 9.7 million km matched; gravity boost about 2 km/s matched; three more months at Jupiter, Saturn July 2004 and planned four-year exploration matched (narration keeps planned tense); 26 years is exact calendar difference to the 30 Dec 2026 publish date. The brief's 10:05 UTC/cloud-tops detail was not in the fetched sources and is not claimed. No direction/time-of-day claims present."
+  }
+}

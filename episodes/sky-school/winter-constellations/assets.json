@@ -1,0 +1,52 @@
+{
+  "assets": [
+    {
+      "id": "orion-photo",
+      "kind": "image",
+      "file": "assets/orion-photo.jpg",
+      "sha256": "85bb7168638fc5bf8fc0ae68b28117515c378ac2a4e6c659a182659fe7ff6df6",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/sts054-97-018/sts054-97-018~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/sts054-97-018",
+        "title": "STS-54 astronomical observation of the constellation Orion",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:16:02.261Z"
+    },
+    {
+      "id": "orion-photo2",
+      "kind": "image",
+      "file": "assets/orion-photo2.jpg",
+      "sha256": "3d3393750862358021abb6d4caa3f65e0a518fe3fdb08846fefe8dbd2c326c1d",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/KSC-08pd3662/KSC-08pd3662~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/KSC-08pd3662",
+        "title": "KSC-08pd3662",
+        "credit": "NASA / KSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:16:05.013Z"
+    },
+    {
+      "id": "orion-wide",
+      "kind": "image",
+      "file": "assets/orion-wide.jpg",
+      "sha256": "021592e4f1e4ca51e1c31f0672933b91a6bd97f8e6bd4fbb3048229b18fbdedc",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Orion_Head_to_Toe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Orion_Head_to_Toe.jpg",
+        "title": "Orion Head to Toe.jpg",
+        "credit": "Rogelio Bernal Andreo / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:23:30.700Z"
+    }
+  ]
+}

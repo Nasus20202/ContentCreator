@@ -1,0 +1,164 @@
+{
+  "assets": [
+    {
+      "id": "img-jupiter",
+      "kind": "image",
+      "file": "assets/img-jupiter.jpg",
+      "sha256": "0fafb1a00fe872adf966e9dcb3c10de01d8e1033e1411c7be67d95bfcb2c90bf",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA21376/PIA21376~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA21376",
+        "title": "Crescent Jupiter with the Great Red Spot",
+        "credit": "NASA / JPL",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:23.567Z"
+    },
+    {
+      "id": "img-mars",
+      "kind": "image",
+      "file": "assets/img-mars.jpg",
+      "sha256": "9e66fed36a3e328de22bc67dd1920792918f8bdc19bddc1bb3726ed0d4830604",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA01253/PIA01253~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA01253",
+        "title": "Springtime on Mars: Hubble Best View of the Red Planet",
+        "credit": "NASA / JPL / STScI",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:25.283Z"
+    },
+    {
+      "id": "img-earth",
+      "kind": "image",
+      "file": "assets/img-earth.jpg",
+      "sha256": "4577fd13f82db718ef11e56414cddf2f9c0725261006ebf14ef3e7e15733f639",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as11-36-5337/as11-36-5337~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as11-36-5337",
+        "title": "View of Earth taken by Apollo 11 crewmembers",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:27.437Z"
+    },
+    {
+      "id": "img-mercury",
+      "kind": "image",
+      "file": "assets/img-mercury.jpg",
+      "sha256": "399b4c13da5265f45a264635d0576383e8cf1e291c5e3a07ef0e3a382372b4ab",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA12842/PIA12842~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA12842",
+        "title": "Spectacular Color . . . with Better Yet to Come",
+        "credit": "NASA / JPL / Johns Hopkins University Applied Physics Laboratory / Carnegie Institution of Washington",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:29.877Z"
+    },
+    {
+      "id": "img-venus",
+      "kind": "image",
+      "file": "assets/img-venus.jpg",
+      "sha256": "3b2499b804a21e6462ec378e773b220abecb9bfca51326ea93a52823e40954d7",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA00110/PIA00110~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA00110",
+        "title": "Four Views of Venus High Pass Filter",
+        "credit": "NASA / JPL",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:02:34.735Z"
+    },
+    {
+      "id": "img-mercury2",
+      "kind": "image",
+      "file": "assets/img-mercury2.png",
+      "sha256": "11c17c71f1ddda9838a8f1dea15826bf7a1274027e46e90a8379c3905a798d56",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001544/GSFC_20171208_Archive_e001544~orig.png",
+        "pageUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001544",
+        "title": "False Color View of Mercury",
+        "credit": "NASA / GSFC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:06:33.640Z"
+    },
+    {
+      "id": "img-venus2",
+      "kind": "image",
+      "file": "assets/img-venus2.jpg",
+      "sha256": "853268f7922ea572a0966df4a378e6b54221102d6740bdc78f4011708ee71007",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA23791/PIA23791~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA23791",
+        "title": "Venus from Mariner 10",
+        "credit": "NASA / JPL / JPL-Caltech",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:06:37.432Z"
+    },
+    {
+      "id": "img-venus3",
+      "kind": "image",
+      "file": "assets/img-venus3.jpg",
+      "sha256": "4965eb5b271b43edb78f1636acc8f81aae000926e7e7ee313a70a793c789468c",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA00478/PIA00478~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA00478",
+        "title": "Venus - Global View Centered at 180 degrees",
+        "credit": "NASA / JPL",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:06:41.690Z"
+    },
+    {
+      "id": "img-venus4",
+      "kind": "image",
+      "file": "assets/img-venus4.jpg",
+      "sha256": "096c7e1bb96af1fc6f192e3e0020b24f8ded59a66f78f9ac577fa6303e8999b0",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA14936/PIA14936~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA14936",
+        "title": "Morning Star",
+        "credit": "NASA / JPL / JPL-Caltech / Space Science Institute",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:34:07.400Z"
+    },
+    {
+      "id": "img-venus5",
+      "kind": "image",
+      "file": "assets/img-venus5.jpg",
+      "sha256": "96fc8052bded749725f7e9271e47cfc11e590cd2000ea05dec694fdab82ae8d0",
+      "source": {
+        "provider": "wikimedia",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/V%C3%A9nus_par_Hubble.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:V%C3%A9nus_par_Hubble.jpg",
+        "title": "Vénus par Hubble.jpg",
+        "credit": "L. Esposito (University of Colorado, Boulder), and NASA / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:34:47.652Z"
+    }
+  ]
+}

@@ -1,0 +1,815 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "cd487a32229723c6",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 6.912,
+      "sentences": [
+        {
+          "text": "Three towers of gas and dust, sixty-five hundred light-years away.",
+          "start": 0.15,
+          "end": 3.906,
+          "words": [
+            {
+              "w": "Three",
+              "start": 0.15,
+              "end": 0.483
+            },
+            {
+              "w": "towers",
+              "start": 0.483,
+              "end": 0.863
+            },
+            {
+              "w": "of",
+              "start": 0.863,
+              "end": 1.053
+            },
+            {
+              "w": "gas",
+              "start": 1.053,
+              "end": 1.291
+            },
+            {
+              "w": "and",
+              "start": 1.291,
+              "end": 1.529
+            },
+            {
+              "w": "dust,",
+              "start": 1.529,
+              "end": 1.957
+            },
+            {
+              "w": "sixty-five",
+              "start": 1.957,
+              "end": 2.48
+            },
+            {
+              "w": "hundred",
+              "start": 2.48,
+              "end": 2.907
+            },
+            {
+              "w": "light-years",
+              "start": 2.907,
+              "end": 3.478
+            },
+            {
+              "w": "away.",
+              "start": 3.478,
+              "end": 3.906
+            }
+          ]
+        },
+        {
+          "text": "But they are not rock. They are star nurseries.",
+          "start": 4.186,
+          "end": 6.632,
+          "words": [
+            {
+              "w": "But",
+              "start": 4.186,
+              "end": 4.386
+            },
+            {
+              "w": "they",
+              "start": 4.386,
+              "end": 4.627
+            },
+            {
+              "w": "are",
+              "start": 4.627,
+              "end": 4.828
+            },
+            {
+              "w": "not",
+              "start": 4.828,
+              "end": 5.028
+            },
+            {
+              "w": "rock.",
+              "start": 5.028,
+              "end": 5.389
+            },
+            {
+              "w": "They",
+              "start": 5.389,
+              "end": 5.63
+            },
+            {
+              "w": "are",
+              "start": 5.63,
+              "end": 5.83
+            },
+            {
+              "w": "star",
+              "start": 5.83,
+              "end": 6.071
+            },
+            {
+              "w": "nurseries.",
+              "start": 6.071,
+              "end": 6.632
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "how",
+      "audioFile": "voice/how.wav",
+      "duration": 11.615,
+      "sentences": [
+        {
+          "text": "NASA's Webb telescope took this in infrared in 2022.",
+          "start": 0.15,
+          "end": 3.898,
+          "words": [
+            {
+              "w": "NASA's",
+              "start": 0.15,
+              "end": 0.618
+            },
+            {
+              "w": "Webb",
+              "start": 0.618,
+              "end": 0.97
+            },
+            {
+              "w": "telescope",
+              "start": 0.97,
+              "end": 1.614
+            },
+            {
+              "w": "took",
+              "start": 1.614,
+              "end": 1.965
+            },
+            {
+              "w": "this",
+              "start": 1.965,
+              "end": 2.317
+            },
+            {
+              "w": "in",
+              "start": 2.317,
+              "end": 2.551
+            },
+            {
+              "w": "infrared",
+              "start": 2.551,
+              "end": 3.137
+            },
+            {
+              "w": "in",
+              "start": 3.137,
+              "end": 3.371
+            },
+            {
+              "w": "2022.",
+              "start": 3.371,
+              "end": 3.898
+            }
+          ]
+        },
+        {
+          "text": "Infrared light slips through dust that would hide them from our eyes.",
+          "start": 4.178,
+          "end": 7.473,
+          "words": [
+            {
+              "w": "Infrared",
+              "start": 4.178,
+              "end": 4.57
+            },
+            {
+              "w": "light",
+              "start": 4.57,
+              "end": 4.845
+            },
+            {
+              "w": "slips",
+              "start": 4.845,
+              "end": 5.119
+            },
+            {
+              "w": "through",
+              "start": 5.119,
+              "end": 5.472
+            },
+            {
+              "w": "dust",
+              "start": 5.472,
+              "end": 5.708
+            },
+            {
+              "w": "that",
+              "start": 5.708,
+              "end": 5.943
+            },
+            {
+              "w": "would",
+              "start": 5.943,
+              "end": 6.217
+            },
+            {
+              "w": "hide",
+              "start": 6.217,
+              "end": 6.453
+            },
+            {
+              "w": "them",
+              "start": 6.453,
+              "end": 6.688
+            },
+            {
+              "w": "from",
+              "start": 6.688,
+              "end": 6.923
+            },
+            {
+              "w": "our",
+              "start": 6.923,
+              "end": 7.12
+            },
+            {
+              "w": "eyes.",
+              "start": 7.12,
+              "end": 7.473
+            }
+          ]
+        },
+        {
+          "text": "The pillars only look solid. This dust is semi-transparent.",
+          "start": 7.753,
+          "end": 11.335,
+          "words": [
+            {
+              "w": "The",
+              "start": 7.753,
+              "end": 8.001
+            },
+            {
+              "w": "pillars",
+              "start": 8.001,
+              "end": 8.449
+            },
+            {
+              "w": "only",
+              "start": 8.449,
+              "end": 8.748
+            },
+            {
+              "w": "look",
+              "start": 8.748,
+              "end": 9.046
+            },
+            {
+              "w": "solid.",
+              "start": 9.046,
+              "end": 9.544
+            },
+            {
+              "w": "This",
+              "start": 9.544,
+              "end": 9.842
+            },
+            {
+              "w": "dust",
+              "start": 9.842,
+              "end": 10.141
+            },
+            {
+              "w": "is",
+              "start": 10.141,
+              "end": 10.34
+            },
+            {
+              "w": "semi-transparent.",
+              "start": 10.34,
+              "end": 11.335
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "find",
+      "audioFile": "voice/find.wav",
+      "duration": 9.18,
+      "sentences": [
+        {
+          "text": "Look at the bright red orbs along the pillar edges.",
+          "start": 0.15,
+          "end": 2.616,
+          "words": [
+            {
+              "w": "Look",
+              "start": 0.15,
+              "end": 0.381
+            },
+            {
+              "w": "at",
+              "start": 0.381,
+              "end": 0.535
+            },
+            {
+              "w": "the",
+              "start": 0.535,
+              "end": 0.728
+            },
+            {
+              "w": "bright",
+              "start": 0.728,
+              "end": 1.036
+            },
+            {
+              "w": "red",
+              "start": 1.036,
+              "end": 1.229
+            },
+            {
+              "w": "orbs",
+              "start": 1.229,
+              "end": 1.46
+            },
+            {
+              "w": "along",
+              "start": 1.46,
+              "end": 1.73
+            },
+            {
+              "w": "the",
+              "start": 1.73,
+              "end": 1.923
+            },
+            {
+              "w": "pillar",
+              "start": 1.923,
+              "end": 2.231
+            },
+            {
+              "w": "edges.",
+              "start": 2.231,
+              "end": 2.616
+            }
+          ]
+        },
+        {
+          "text": "Those are young stars, just bursting out of the dust.",
+          "start": 2.896,
+          "end": 5.481,
+          "words": [
+            {
+              "w": "Those",
+              "start": 2.896,
+              "end": 3.162
+            },
+            {
+              "w": "are",
+              "start": 3.162,
+              "end": 3.352
+            },
+            {
+              "w": "young",
+              "start": 3.352,
+              "end": 3.618
+            },
+            {
+              "w": "stars,",
+              "start": 3.618,
+              "end": 3.999
+            },
+            {
+              "w": "just",
+              "start": 3.999,
+              "end": 4.227
+            },
+            {
+              "w": "bursting",
+              "start": 4.227,
+              "end": 4.607
+            },
+            {
+              "w": "out",
+              "start": 4.607,
+              "end": 4.797
+            },
+            {
+              "w": "of",
+              "start": 4.797,
+              "end": 4.949
+            },
+            {
+              "w": "the",
+              "start": 4.949,
+              "end": 5.139
+            },
+            {
+              "w": "dust.",
+              "start": 5.139,
+              "end": 5.481
+            }
+          ]
+        },
+        {
+          "text": "And the wavy red lines are jets from stars still forming.",
+          "start": 5.761,
+          "end": 8.9,
+          "words": [
+            {
+              "w": "And",
+              "start": 5.761,
+              "end": 5.982
+            },
+            {
+              "w": "the",
+              "start": 5.982,
+              "end": 6.203
+            },
+            {
+              "w": "wavy",
+              "start": 6.203,
+              "end": 6.469
+            },
+            {
+              "w": "red",
+              "start": 6.469,
+              "end": 6.69
+            },
+            {
+              "w": "lines",
+              "start": 6.69,
+              "end": 6.999
+            },
+            {
+              "w": "are",
+              "start": 6.999,
+              "end": 7.22
+            },
+            {
+              "w": "jets",
+              "start": 7.22,
+              "end": 7.485
+            },
+            {
+              "w": "from",
+              "start": 7.485,
+              "end": 7.751
+            },
+            {
+              "w": "stars",
+              "start": 7.751,
+              "end": 8.06
+            },
+            {
+              "w": "still",
+              "start": 8.06,
+              "end": 8.369
+            },
+            {
+              "w": "forming.",
+              "start": 8.369,
+              "end": 8.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "scale",
+      "audioFile": "voice/scale.wav",
+      "duration": 10.191,
+      "sentences": [
+        {
+          "text": "Hubble made the Pillars famous in 1995.",
+          "start": 0.15,
+          "end": 2.98,
+          "words": [
+            {
+              "w": "Hubble",
+              "start": 0.15,
+              "end": 0.612
+            },
+            {
+              "w": "made",
+              "start": 0.612,
+              "end": 0.959
+            },
+            {
+              "w": "the",
+              "start": 0.959,
+              "end": 1.248
+            },
+            {
+              "w": "Pillars",
+              "start": 1.248,
+              "end": 1.767
+            },
+            {
+              "w": "famous",
+              "start": 1.767,
+              "end": 2.23
+            },
+            {
+              "w": "in",
+              "start": 2.23,
+              "end": 2.461
+            },
+            {
+              "w": "1995.",
+              "start": 2.461,
+              "end": 2.98
+            }
+          ]
+        },
+        {
+          "text": "Webb's infrared view shows what visible light hides.",
+          "start": 3.261,
+          "end": 6.297,
+          "words": [
+            {
+              "w": "Webb's",
+              "start": 3.261,
+              "end": 3.646
+            },
+            {
+              "w": "infrared",
+              "start": 3.646,
+              "end": 4.128
+            },
+            {
+              "w": "view",
+              "start": 4.128,
+              "end": 4.417
+            },
+            {
+              "w": "shows",
+              "start": 4.417,
+              "end": 4.754
+            },
+            {
+              "w": "what",
+              "start": 4.754,
+              "end": 5.044
+            },
+            {
+              "w": "visible",
+              "start": 5.044,
+              "end": 5.477
+            },
+            {
+              "w": "light",
+              "start": 5.477,
+              "end": 5.815
+            },
+            {
+              "w": "hides.",
+              "start": 5.815,
+              "end": 6.297
+            }
+          ]
+        },
+        {
+          "text": "Webb counted new stars far more precisely than Hubble could.",
+          "start": 6.577,
+          "end": 9.911,
+          "words": [
+            {
+              "w": "Webb",
+              "start": 6.577,
+              "end": 6.851
+            },
+            {
+              "w": "counted",
+              "start": 6.851,
+              "end": 7.262
+            },
+            {
+              "w": "new",
+              "start": 7.262,
+              "end": 7.49
+            },
+            {
+              "w": "stars",
+              "start": 7.49,
+              "end": 7.81
+            },
+            {
+              "w": "far",
+              "start": 7.81,
+              "end": 8.038
+            },
+            {
+              "w": "more",
+              "start": 8.038,
+              "end": 8.312
+            },
+            {
+              "w": "precisely",
+              "start": 8.312,
+              "end": 8.815
+            },
+            {
+              "w": "than",
+              "start": 8.815,
+              "end": 9.089
+            },
+            {
+              "w": "Hubble",
+              "start": 9.089,
+              "end": 9.454
+            },
+            {
+              "w": "could.",
+              "start": 9.454,
+              "end": 9.911
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "wide",
+      "audioFile": "voice/wide.wav",
+      "duration": 6.289,
+      "sentences": [
+        {
+          "text": "The whole frame spans about eight light-years across.",
+          "start": 0.15,
+          "end": 2.677,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.351
+            },
+            {
+              "w": "whole",
+              "start": 0.351,
+              "end": 0.631
+            },
+            {
+              "w": "frame",
+              "start": 0.631,
+              "end": 0.912
+            },
+            {
+              "w": "spans",
+              "start": 0.912,
+              "end": 1.193
+            },
+            {
+              "w": "about",
+              "start": 1.193,
+              "end": 1.474
+            },
+            {
+              "w": "eight",
+              "start": 1.474,
+              "end": 1.754
+            },
+            {
+              "w": "light-years",
+              "start": 1.754,
+              "end": 2.236
+            },
+            {
+              "w": "across.",
+              "start": 2.236,
+              "end": 2.677
+            }
+          ]
+        },
+        {
+          "text": "Inside it, gas and dust are collapsing into new suns.",
+          "start": 2.957,
+          "end": 6.009,
+          "words": [
+            {
+              "w": "Inside",
+              "start": 2.957,
+              "end": 3.316
+            },
+            {
+              "w": "it,",
+              "start": 3.316,
+              "end": 3.63
+            },
+            {
+              "w": "gas",
+              "start": 3.63,
+              "end": 3.854
+            },
+            {
+              "w": "and",
+              "start": 3.854,
+              "end": 4.079
+            },
+            {
+              "w": "dust",
+              "start": 4.079,
+              "end": 4.348
+            },
+            {
+              "w": "are",
+              "start": 4.348,
+              "end": 4.572
+            },
+            {
+              "w": "collapsing",
+              "start": 4.572,
+              "end": 5.111
+            },
+            {
+              "w": "into",
+              "start": 5.111,
+              "end": 5.38
+            },
+            {
+              "w": "new",
+              "start": 5.38,
+              "end": 5.605
+            },
+            {
+              "w": "suns.",
+              "start": 5.605,
+              "end": 6.009
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.367,
+      "sentences": [
+        {
+          "text": "One photo, one detail.",
+          "start": 0.15,
+          "end": 1.636,
+          "words": [
+            {
+              "w": "One",
+              "start": 0.15,
+              "end": 0.39
+            },
+            {
+              "w": "photo,",
+              "start": 0.39,
+              "end": 0.869
+            },
+            {
+              "w": "one",
+              "start": 0.869,
+              "end": 1.109
+            },
+            {
+              "w": "detail.",
+              "start": 1.109,
+              "end": 1.636
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next one.",
+          "start": 1.916,
+          "end": 3.087,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.916,
+              "end": 2.209
+            },
+            {
+              "w": "for",
+              "start": 2.209,
+              "end": 2.392
+            },
+            {
+              "w": "the",
+              "start": 2.392,
+              "end": 2.575
+            },
+            {
+              "w": "next",
+              "start": 2.575,
+              "end": 2.794
+            },
+            {
+              "w": "one.",
+              "start": 2.794,
+              "end": 3.087
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

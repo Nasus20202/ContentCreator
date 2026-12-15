@@ -1,0 +1,32 @@
+{
+  "id": "sky-this-week-2026-12-28-eu-central",
+  "series": "sky-this-week",
+  "createdAt": "2026-12-15T20:57:35.672Z",
+  "stage": "approved",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "window": {
+    "start": "2026-12-27T23:00:00.000Z",
+    "end": "2027-01-03T23:00:00.000Z"
+  },
+  "hashes": {
+    "research": "ef90188d0a245829",
+    "plan": "5ea91d877918b7c2",
+    "factcheckedPlan": "5ea91d877918b7c2",
+    "narration": "af0d34086dc20d34",
+    "video": "a59edade138ef2a22b143e1767b7e6322def3cd18c4d5abcfeae0b7cfdc7cee3"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:22:20.466Z",
+      "videoSha256": "a59edade138ef2a22b143e1767b7e6322def3cd18c4d5abcfeae0b7cfdc7cee3"
+    }
+  ]
+}

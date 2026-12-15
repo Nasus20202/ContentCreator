@@ -1,0 +1,360 @@
+{
+  "checkedAt": "2026-12-15T21:35:32.137Z",
+  "planHash": "cc3e36456d8cfd23",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "The five hottest planets, ranked by mean surface temperature.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "Number five starts at the cold end — and number one is not who you expect.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Cosmic Top 5 The hottest planets",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Jupiter, minus 108 degrees Celsius.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: Jupiter, minus 108 degrees Celsius.",
+        "number": 108,
+        "raw": "108",
+        "matchedFact": "jupiter-temp"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · JUPITER · -108°C",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Mars, minus 59 degrees Celsius.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: Mars, minus 59 degrees Celsius.",
+        "number": 59,
+        "raw": "59",
+        "matchedFact": "mars-temp"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · MARS · -59°C",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Earth, a mild 15 degrees Celsius.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Earth, a mild 15 degrees Celsius.",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "earth-temp"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · EARTH · 15°C",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: Mercury, 167 degrees Celsius.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: Mercury, 167 degrees Celsius.",
+        "number": 167,
+        "raw": "167",
+        "matchedFact": "mercury-temp"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · MERCURY · 167°C",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[0]",
+        "text": "And number one: Venus, a scorching 464 degrees Celsius.",
+        "number": 464,
+        "raw": "464",
+        "matchedFact": "venus-temp"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[1]",
+        "text": "Its thick atmosphere traps heat, so it beats Mercury by about 297 degrees.",
+        "number": 297,
+        "raw": "297",
+        "matchedFact": "venus-mercury-diff"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · VENUS · 464°C",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "bars[0]",
+        "text": "464°C #1 Venus",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "jupiter-temp"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "bars[1]",
+        "text": "167°C #2 Mercury",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "bars[2]",
+        "text": "15°C #3 Earth",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "bars[3]",
+        "text": "-59°C #4 Mars",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "bars[4]",
+        "text": "-108°C #5 Jupiter (1 bar)",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "bars[4]",
+        "text": "-108°C #5 Jupiter (1 bar)",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "jupiter-temp"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "note",
+        "text": "Bars in Kelvin · Jupiter at 1 bar",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "jupiter-temp"
+      },
+      {
+        "sceneId": "outro",
+        "where": "narration[1]",
+        "text": "Follow for the next five.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Temperatures: NASA NSSDCA fact sheets",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Temperatures: NASA NSSDCA fact sheets",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 hottest planets: the closest to the Sun isn't #1 🔥",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 hottest planets: the closest to the Sun isn't #1 🔥",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 108,
+        "raw": "-108",
+        "matchedFact": "jupiter-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 59,
+        "raw": "-59",
+        "matchedFact": "mars-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 15,
+        "raw": "15",
+        "matchedFact": "earth-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 167,
+        "raw": "167",
+        "matchedFact": "mercury-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 464,
+        "raw": "464",
+        "matchedFact": "venus-temp"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.",
+        "number": 297,
+        "raw": "297",
+        "matchedFact": "venus-mercury-diff"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:35:32.979Z",
+    "verdict": "pass",
+    "notes": "Re-review visuals-only (Venus zoom widened to 1.0-1.08), narration/facts unchanged: NSSDCA temperatures and ranking verified."
+  }
+}

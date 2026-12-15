@@ -1,0 +1,714 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "af0d34086dc20d34",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 10.134,
+      "sentences": [
+        {
+          "text": "Monday before dawn, the Moon passes close to Mars.",
+          "start": 0.15,
+          "end": 2.998,
+          "words": [
+            {
+              "w": "Monday",
+              "start": 0.15,
+              "end": 0.506
+            },
+            {
+              "w": "before",
+              "start": 0.506,
+              "end": 0.862
+            },
+            {
+              "w": "dawn,",
+              "start": 0.862,
+              "end": 1.263
+            },
+            {
+              "w": "the",
+              "start": 1.263,
+              "end": 1.485
+            },
+            {
+              "w": "Moon",
+              "start": 1.485,
+              "end": 1.752
+            },
+            {
+              "w": "passes",
+              "start": 1.752,
+              "end": 2.108
+            },
+            {
+              "w": "close",
+              "start": 2.108,
+              "end": 2.42
+            },
+            {
+              "w": "to",
+              "start": 2.42,
+              "end": 2.598
+            },
+            {
+              "w": "Mars.",
+              "start": 2.598,
+              "end": 2.998
+            }
+          ]
+        },
+        {
+          "text": "They come within 5.6 degrees, high in the south-east.",
+          "start": 3.278,
+          "end": 6.585,
+          "words": [
+            {
+              "w": "They",
+              "start": 3.278,
+              "end": 3.584
+            },
+            {
+              "w": "come",
+              "start": 3.584,
+              "end": 3.889
+            },
+            {
+              "w": "within",
+              "start": 3.889,
+              "end": 4.296
+            },
+            {
+              "w": "5.6",
+              "start": 4.296,
+              "end": 4.499
+            },
+            {
+              "w": "degrees,",
+              "start": 4.499,
+              "end": 5.11
+            },
+            {
+              "w": "high",
+              "start": 5.11,
+              "end": 5.415
+            },
+            {
+              "w": "in",
+              "start": 5.415,
+              "end": 5.619
+            },
+            {
+              "w": "the",
+              "start": 5.619,
+              "end": 5.873
+            },
+            {
+              "w": "south-east.",
+              "start": 5.873,
+              "end": 6.585
+            }
+          ]
+        },
+        {
+          "text": "The Moon is seventy-three percent lit at closest approach.",
+          "start": 6.865,
+          "end": 9.854,
+          "words": [
+            {
+              "w": "The",
+              "start": 6.865,
+              "end": 7.082
+            },
+            {
+              "w": "Moon",
+              "start": 7.082,
+              "end": 7.342
+            },
+            {
+              "w": "is",
+              "start": 7.342,
+              "end": 7.515
+            },
+            {
+              "w": "seventy-three",
+              "start": 7.515,
+              "end": 8.121
+            },
+            {
+              "w": "percent",
+              "start": 8.121,
+              "end": 8.511
+            },
+            {
+              "w": "lit",
+              "start": 8.511,
+              "end": 8.728
+            },
+            {
+              "w": "at",
+              "start": 8.728,
+              "end": 8.901
+            },
+            {
+              "w": "closest",
+              "start": 8.901,
+              "end": 9.291
+            },
+            {
+              "w": "approach.",
+              "start": 9.291,
+              "end": 9.854
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "where",
+      "audioFile": "voice/where.wav",
+      "duration": 6.653,
+      "sentences": [
+        {
+          "text": "Look high in the south-east in the small hours of Monday.",
+          "start": 0.15,
+          "end": 3.137,
+          "words": [
+            {
+              "w": "Look",
+              "start": 0.15,
+              "end": 0.406
+            },
+            {
+              "w": "high",
+              "start": 0.406,
+              "end": 0.662
+            },
+            {
+              "w": "in",
+              "start": 0.662,
+              "end": 0.833
+            },
+            {
+              "w": "the",
+              "start": 0.833,
+              "end": 1.046
+            },
+            {
+              "w": "south-east",
+              "start": 1.046,
+              "end": 1.515
+            },
+            {
+              "w": "in",
+              "start": 1.515,
+              "end": 1.686
+            },
+            {
+              "w": "the",
+              "start": 1.686,
+              "end": 1.899
+            },
+            {
+              "w": "small",
+              "start": 1.899,
+              "end": 2.198
+            },
+            {
+              "w": "hours",
+              "start": 2.198,
+              "end": 2.497
+            },
+            {
+              "w": "of",
+              "start": 2.497,
+              "end": 2.668
+            },
+            {
+              "w": "Monday.",
+              "start": 2.668,
+              "end": 3.137
+            }
+          ]
+        },
+        {
+          "text": "The pair sit well up, easy to pick out with the naked eye.",
+          "start": 3.417,
+          "end": 6.373,
+          "words": [
+            {
+              "w": "The",
+              "start": 3.417,
+              "end": 3.611
+            },
+            {
+              "w": "pair",
+              "start": 3.611,
+              "end": 3.845
+            },
+            {
+              "w": "sit",
+              "start": 3.845,
+              "end": 4.039
+            },
+            {
+              "w": "well",
+              "start": 4.039,
+              "end": 4.273
+            },
+            {
+              "w": "up,",
+              "start": 4.273,
+              "end": 4.545
+            },
+            {
+              "w": "easy",
+              "start": 4.545,
+              "end": 4.778
+            },
+            {
+              "w": "to",
+              "start": 4.778,
+              "end": 4.934
+            },
+            {
+              "w": "pick",
+              "start": 4.934,
+              "end": 5.167
+            },
+            {
+              "w": "out",
+              "start": 5.167,
+              "end": 5.362
+            },
+            {
+              "w": "with",
+              "start": 5.362,
+              "end": 5.595
+            },
+            {
+              "w": "the",
+              "start": 5.595,
+              "end": 5.79
+            },
+            {
+              "w": "naked",
+              "start": 5.79,
+              "end": 6.062
+            },
+            {
+              "w": "eye.",
+              "start": 6.062,
+              "end": 6.373
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "venus",
+      "audioFile": "voice/venus.wav",
+      "duration": 10.621,
+      "sentences": [
+        {
+          "text": "On Sunday, Venus reaches its greatest morning elongation.",
+          "start": 0.15,
+          "end": 3.548,
+          "words": [
+            {
+              "w": "On",
+              "start": 0.15,
+              "end": 0.344
+            },
+            {
+              "w": "Sunday,",
+              "start": 0.344,
+              "end": 0.878
+            },
+            {
+              "w": "Venus",
+              "start": 0.878,
+              "end": 1.218
+            },
+            {
+              "w": "reaches",
+              "start": 1.218,
+              "end": 1.655
+            },
+            {
+              "w": "its",
+              "start": 1.655,
+              "end": 1.897
+            },
+            {
+              "w": "greatest",
+              "start": 1.897,
+              "end": 2.383
+            },
+            {
+              "w": "morning",
+              "start": 2.383,
+              "end": 2.82
+            },
+            {
+              "w": "elongation.",
+              "start": 2.82,
+              "end": 3.548
+            }
+          ]
+        },
+        {
+          "text": "It sits forty-seven degrees from the Sun, low in the south-east before dawn.",
+          "start": 3.828,
+          "end": 8.027,
+          "words": [
+            {
+              "w": "It",
+              "start": 3.828,
+              "end": 4.01
+            },
+            {
+              "w": "sits",
+              "start": 4.01,
+              "end": 4.284
+            },
+            {
+              "w": "forty-seven",
+              "start": 4.284,
+              "end": 4.832
+            },
+            {
+              "w": "degrees",
+              "start": 4.832,
+              "end": 5.243
+            },
+            {
+              "w": "from",
+              "start": 5.243,
+              "end": 5.517
+            },
+            {
+              "w": "the",
+              "start": 5.517,
+              "end": 5.745
+            },
+            {
+              "w": "Sun,",
+              "start": 5.745,
+              "end": 6.11
+            },
+            {
+              "w": "low",
+              "start": 6.11,
+              "end": 6.338
+            },
+            {
+              "w": "in",
+              "start": 6.338,
+              "end": 6.521
+            },
+            {
+              "w": "the",
+              "start": 6.521,
+              "end": 6.749
+            },
+            {
+              "w": "south-east",
+              "start": 6.749,
+              "end": 7.251
+            },
+            {
+              "w": "before",
+              "start": 7.251,
+              "end": 7.616
+            },
+            {
+              "w": "dawn.",
+              "start": 7.616,
+              "end": 8.027
+            }
+          ]
+        },
+        {
+          "text": "It is the brightest light in that dawn sky.",
+          "start": 8.307,
+          "end": 10.341,
+          "words": [
+            {
+              "w": "It",
+              "start": 8.307,
+              "end": 8.455
+            },
+            {
+              "w": "is",
+              "start": 8.455,
+              "end": 8.603
+            },
+            {
+              "w": "the",
+              "start": 8.603,
+              "end": 8.788
+            },
+            {
+              "w": "brightest",
+              "start": 8.788,
+              "end": 9.195
+            },
+            {
+              "w": "light",
+              "start": 9.195,
+              "end": 9.454
+            },
+            {
+              "w": "in",
+              "start": 9.454,
+              "end": 9.602
+            },
+            {
+              "w": "that",
+              "start": 9.602,
+              "end": 9.823
+            },
+            {
+              "w": "dawn",
+              "start": 9.823,
+              "end": 10.045
+            },
+            {
+              "w": "sky.",
+              "start": 10.045,
+              "end": 10.341
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "quadrantids",
+      "audioFile": "voice/quadrantids.wav",
+      "duration": 5.492,
+      "sentences": [
+        {
+          "text": "And a meteor shower rounds off the week.",
+          "start": 0.15,
+          "end": 1.986,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.33
+            },
+            {
+              "w": "a",
+              "start": 0.33,
+              "end": 0.438
+            },
+            {
+              "w": "meteor",
+              "start": 0.438,
+              "end": 0.726
+            },
+            {
+              "w": "shower",
+              "start": 0.726,
+              "end": 1.014
+            },
+            {
+              "w": "rounds",
+              "start": 1.014,
+              "end": 1.302
+            },
+            {
+              "w": "off",
+              "start": 1.302,
+              "end": 1.482
+            },
+            {
+              "w": "the",
+              "start": 1.482,
+              "end": 1.662
+            },
+            {
+              "w": "week.",
+              "start": 1.662,
+              "end": 1.986
+            }
+          ]
+        },
+        {
+          "text": "The Quadrantids peak on the night of the third into the fourth.",
+          "start": 2.266,
+          "end": 5.212,
+          "words": [
+            {
+              "w": "The",
+              "start": 2.266,
+              "end": 2.455
+            },
+            {
+              "w": "Quadrantids",
+              "start": 2.455,
+              "end": 2.946
+            },
+            {
+              "w": "peak",
+              "start": 2.946,
+              "end": 3.173
+            },
+            {
+              "w": "on",
+              "start": 3.173,
+              "end": 3.324
+            },
+            {
+              "w": "the",
+              "start": 3.324,
+              "end": 3.512
+            },
+            {
+              "w": "night",
+              "start": 3.512,
+              "end": 3.777
+            },
+            {
+              "w": "of",
+              "start": 3.777,
+              "end": 3.928
+            },
+            {
+              "w": "the",
+              "start": 3.928,
+              "end": 4.117
+            },
+            {
+              "w": "third",
+              "start": 4.117,
+              "end": 4.381
+            },
+            {
+              "w": "into",
+              "start": 4.381,
+              "end": 4.608
+            },
+            {
+              "w": "the",
+              "start": 4.608,
+              "end": 4.797
+            },
+            {
+              "w": "fourth.",
+              "start": 4.797,
+              "end": 5.212
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 6.056,
+      "sentences": [
+        {
+          "text": "Positions calculated for central Europe.",
+          "start": 0.15,
+          "end": 2.331,
+          "words": [
+            {
+              "w": "Positions",
+              "start": 0.15,
+              "end": 0.65
+            },
+            {
+              "w": "calculated",
+              "start": 0.65,
+              "end": 1.195
+            },
+            {
+              "w": "for",
+              "start": 1.195,
+              "end": 1.422
+            },
+            {
+              "w": "central",
+              "start": 1.422,
+              "end": 1.831
+            },
+            {
+              "w": "Europe.",
+              "start": 1.831,
+              "end": 2.331
+            }
+          ]
+        },
+        {
+          "text": "Follow, so you don't miss next week's sky.",
+          "start": 2.611,
+          "end": 4.669,
+          "words": [
+            {
+              "w": "Follow,",
+              "start": 2.611,
+              "end": 3.022
+            },
+            {
+              "w": "so",
+              "start": 3.022,
+              "end": 3.172
+            },
+            {
+              "w": "you",
+              "start": 3.172,
+              "end": 3.359
+            },
+            {
+              "w": "don't",
+              "start": 3.359,
+              "end": 3.621
+            },
+            {
+              "w": "miss",
+              "start": 3.621,
+              "end": 3.846
+            },
+            {
+              "w": "next",
+              "start": 3.846,
+              "end": 4.07
+            },
+            {
+              "w": "week's",
+              "start": 4.07,
+              "end": 4.37
+            },
+            {
+              "w": "sky.",
+              "start": 4.37,
+              "end": 4.669
+            }
+          ]
+        },
+        {
+          "text": "Clear skies.",
+          "start": 4.949,
+          "end": 5.776,
+          "words": [
+            {
+              "w": "Clear",
+              "start": 4.949,
+              "end": 5.29
+            },
+            {
+              "w": "skies.",
+              "start": 5.29,
+              "end": 5.776
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "episodeId": "sky-school-perihelion-speed",
+  "series": "sky-school",
+  "title": "Sky School · Earth's fastest point",
+  "badge": "Sky School · Perihelion speed",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "On the third of January, Earth reached perihelion, its closest point to the Sun.",
+        "That is also when Earth moves fastest in its whole orbit."
+      ],
+      "factIds": [
+        "perihelion-aphelion-2027",
+        "perihelion-speed",
+        "speed-difference"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "≈147.1M km",
+        "label": "from the Sun on 3 January 2027: closest all year",
+        "sourceLine": "computed with astronomy-engine"
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "Gravity's pull is stronger when Earth is closer to the Sun.",
+        "So Earth swings around that closest point at its top speed."
+      ],
+      "factIds": [
+        "perihelion-aphelion-2027",
+        "perihelion-speed",
+        "sun-earth-orbit-data"
+      ],
+      "chips": [
+        {
+          "text": "CLOSEST = FASTEST",
+          "from": 0.4
+        }
+      ],
+      "captions": true,
+      "template": "orbit3d",
+      "params": {
+        "time": "2027-01-03T02:07:00.000Z",
+        "bodies": [
+          "Earth",
+          "Mars"
+        ],
+        "revealAt": 0.2
+      }
+    },
+    {
+      "id": "speed",
+      "narration": [
+        "At perihelion, that speed works out to about thirty kilometres every second."
+      ],
+      "factIds": [
+        "perihelion-speed",
+        "perihelion-aphelion-2027",
+        "sun-earth-orbit-data"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "30.3 km/s",
+        "label": "Earth's speed at perihelion, 3 January 2027",
+        "sourceLine": "vis-viva · NASA Sun GM and Earth semimajor axis"
+      }
+    },
+    {
+      "id": "compare",
+      "narration": [
+        "At aphelion on the fifth of July, Earth manages only about twenty-nine kilometres every second.",
+        "The whole year's speed change is just one kilometre per second."
+      ],
+      "factIds": [
+        "aphelion-speed",
+        "perihelion-aphelion-2027",
+        "speed-difference"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "compare",
+      "params": {
+        "heading": "Earth's orbital speed, km/s",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "3 Jan · perihelion",
+            "value": 30.3,
+            "display": "30.3 km/s"
+          },
+          {
+            "label": "5 July · aphelion",
+            "value": 29.3,
+            "display": "29.3 km/s"
+          }
+        ],
+        "note": "Drawn to scale: about 1 km/s apart."
+      }
+    },
+    {
+      "id": "south",
+      "narration": [
+        "Seasons come from the tilt, not this distance.",
+        "So the southern hemisphere has summer now, while the north has winter."
+      ],
+      "factIds": [
+        "tilt-seasons-south",
+        "earth-tilt",
+        "perihelion-aphelion-2027"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "23.44°",
+        "label": "Earth's axis tilt: the cause of the seasons",
+        "sourceLine": "NASA Space Place · Earth Fact Sheet"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more sky, explained.",
+        "Clear skies."
+      ],
+      "factIds": [],
+      "chips": [],
+      "captions": true,
+      "template": "outro",
+      "params": {
+        "kicker": "Sky School",
+        "cta": "FOLLOW\nFOR MORE\nSKY, EXPLAINED",
+        "footnote": "Speeds computed with vis-viva · NASA fact sheets"
+      }
+    }
+  ],
+  "post": {
+    "title": "Earth just hit its fastest point of the year 🚀",
+    "description": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+    "hashtags": [
+      "#astronomy",
+      "#space",
+      "#science",
+      "#skyschool",
+      "#earth",
+      "#perihelion"
+    ]
+  }
+}

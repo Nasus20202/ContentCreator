@@ -1,0 +1,176 @@
+{
+  "checkedAt": "2026-12-15T21:18:17.046Z",
+  "planHash": "88533158a823a3a7",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[1]",
+        "text": "Its radius would be about nine millimetres.",
+        "number": 9,
+        "raw": "nine",
+        "matchedFact": "earth-radius"
+      },
+      {
+        "sceneId": "hook",
+        "where": "factCard",
+        "text": "9 mm Earth shrunk to a black hole (mass unchanged)",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "earth-radius"
+      },
+      {
+        "sceneId": "moon",
+        "where": "narration[1]",
+        "text": "Its radius would be about 0.11 millimetres.",
+        "number": 0.11,
+        "raw": "0.11",
+        "matchedFact": "moon-radius"
+      },
+      {
+        "sceneId": "moon",
+        "where": "factCard",
+        "text": "0.11 mm the Moon as a black hole (mass unchanged)",
+        "number": 0.11,
+        "raw": "0.11",
+        "matchedFact": "moon-radius"
+      },
+      {
+        "sceneId": "compare",
+        "where": "narration[0]",
+        "text": "Jupiter would need about 2.8 metres.",
+        "number": 2.8,
+        "raw": "2.8",
+        "matchedFact": "jupiter-radius"
+      },
+      {
+        "sceneId": "compare",
+        "where": "narration[1]",
+        "text": "The Sun would need about three kilometres.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "sun-radius"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[0]",
+        "text": "0.11 mm Moon",
+        "number": 0.11,
+        "raw": "0.11",
+        "matchedFact": "moon-radius"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[1]",
+        "text": "9 mm Earth",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "earth-radius"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[2]",
+        "text": "2.8 m Jupiter",
+        "number": 2.8,
+        "raw": "2.8",
+        "matchedFact": "jupiter-radius"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[3]",
+        "text": "3 km Sun",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "sun-radius"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "factCard",
+        "text": "3 km the Sun as a black hole (mass unchanged)",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "sun-radius"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "earth-radius"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 0.0049,
+        "raw": "0.00490",
+        "matchedFact": "moon-gm"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 0.3986,
+        "raw": "0.39860",
+        "matchedFact": "earth-gm"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 126.687,
+        "raw": "126.687",
+        "matchedFact": "jupiter-gm"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 132712,
+        "raw": "132712",
+        "matchedFact": "sun-gm"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 0.11,
+        "raw": "0.11",
+        "matchedFact": "moon-radius"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "earth-radius"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 2.8,
+        "raw": "2.8",
+        "matchedFact": "jupiter-radius"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "sun-radius"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:18:18.914Z",
+    "verdict": "pass",
+    "notes": "Re-review after coverAt-only change: narration, facts and numbers unchanged from prior passing semantic review."
+  }
+}

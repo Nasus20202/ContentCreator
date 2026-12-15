@@ -1,0 +1,761 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "f9057c5cf84a3ab9",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 7.158,
+      "sentences": [
+        {
+          "text": "On December thirtieth, two thousand, Cassini flew past Jupiter.",
+          "start": 0.15,
+          "end": 3.751,
+          "words": [
+            {
+              "w": "On",
+              "start": 0.15,
+              "end": 0.332
+            },
+            {
+              "w": "December",
+              "start": 0.332,
+              "end": 0.788
+            },
+            {
+              "w": "thirtieth,",
+              "start": 0.788,
+              "end": 1.426
+            },
+            {
+              "w": "two",
+              "start": 1.426,
+              "end": 1.654
+            },
+            {
+              "w": "thousand,",
+              "start": 1.654,
+              "end": 2.247
+            },
+            {
+              "w": "Cassini",
+              "start": 2.247,
+              "end": 2.657
+            },
+            {
+              "w": "flew",
+              "start": 2.657,
+              "end": 2.931
+            },
+            {
+              "w": "past",
+              "start": 2.931,
+              "end": 3.204
+            },
+            {
+              "w": "Jupiter.",
+              "start": 3.204,
+              "end": 3.751
+            }
+          ]
+        },
+        {
+          "text": "It did not stop. It used Jupiter as a slingshot.",
+          "start": 4.031,
+          "end": 6.878,
+          "words": [
+            {
+              "w": "It",
+              "start": 4.031,
+              "end": 4.212
+            },
+            {
+              "w": "did",
+              "start": 4.212,
+              "end": 4.438
+            },
+            {
+              "w": "not",
+              "start": 4.438,
+              "end": 4.664
+            },
+            {
+              "w": "stop.",
+              "start": 4.664,
+              "end": 5.07
+            },
+            {
+              "w": "It",
+              "start": 5.07,
+              "end": 5.251
+            },
+            {
+              "w": "used",
+              "start": 5.251,
+              "end": 5.522
+            },
+            {
+              "w": "Jupiter",
+              "start": 5.522,
+              "end": 5.929
+            },
+            {
+              "w": "as",
+              "start": 5.929,
+              "end": 6.11
+            },
+            {
+              "w": "a",
+              "start": 6.11,
+              "end": 6.245
+            },
+            {
+              "w": "slingshot.",
+              "start": 6.245,
+              "end": 6.878
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "close",
+      "audioFile": "voice/close.wav",
+      "duration": 9.124,
+      "sentences": [
+        {
+          "text": "Its closest approach was about 9.7 million kilometres from Jupiter.",
+          "start": 0.15,
+          "end": 4.742,
+          "words": [
+            {
+              "w": "Its",
+              "start": 0.15,
+              "end": 0.441
+            },
+            {
+              "w": "closest",
+              "start": 0.441,
+              "end": 0.964
+            },
+            {
+              "w": "approach",
+              "start": 0.964,
+              "end": 1.545
+            },
+            {
+              "w": "was",
+              "start": 1.545,
+              "end": 1.836
+            },
+            {
+              "w": "about",
+              "start": 1.836,
+              "end": 2.243
+            },
+            {
+              "w": "9.7",
+              "start": 2.243,
+              "end": 2.475
+            },
+            {
+              "w": "million",
+              "start": 2.475,
+              "end": 2.998
+            },
+            {
+              "w": "kilometres",
+              "start": 2.998,
+              "end": 3.696
+            },
+            {
+              "w": "from",
+              "start": 3.696,
+              "end": 4.044
+            },
+            {
+              "w": "Jupiter.",
+              "start": 4.044,
+              "end": 4.742
+            }
+          ]
+        },
+        {
+          "text": "For a spacecraft bound for Saturn, that pass was timed to perfection.",
+          "start": 5.022,
+          "end": 8.844,
+          "words": [
+            {
+              "w": "For",
+              "start": 5.022,
+              "end": 5.244
+            },
+            {
+              "w": "a",
+              "start": 5.244,
+              "end": 5.378
+            },
+            {
+              "w": "spacecraft",
+              "start": 5.378,
+              "end": 5.911
+            },
+            {
+              "w": "bound",
+              "start": 5.911,
+              "end": 6.222
+            },
+            {
+              "w": "for",
+              "start": 6.222,
+              "end": 6.444
+            },
+            {
+              "w": "Saturn,",
+              "start": 6.444,
+              "end": 6.933
+            },
+            {
+              "w": "that",
+              "start": 6.933,
+              "end": 7.2
+            },
+            {
+              "w": "pass",
+              "start": 7.2,
+              "end": 7.466
+            },
+            {
+              "w": "was",
+              "start": 7.466,
+              "end": 7.689
+            },
+            {
+              "w": "timed",
+              "start": 7.689,
+              "end": 8
+            },
+            {
+              "w": "to",
+              "start": 8,
+              "end": 8.177
+            },
+            {
+              "w": "perfection.",
+              "start": 8.177,
+              "end": 8.844
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "boost",
+      "audioFile": "voice/boost.wav",
+      "duration": 7.437,
+      "sentences": [
+        {
+          "text": "Jupiter's gravity accelerated Cassini by about two kilometres per second.",
+          "start": 0.15,
+          "end": 4.528,
+          "words": [
+            {
+              "w": "Jupiter's",
+              "start": 0.15,
+              "end": 0.71
+            },
+            {
+              "w": "gravity",
+              "start": 0.71,
+              "end": 1.168
+            },
+            {
+              "w": "accelerated",
+              "start": 1.168,
+              "end": 1.83
+            },
+            {
+              "w": "Cassini",
+              "start": 1.83,
+              "end": 2.288
+            },
+            {
+              "w": "by",
+              "start": 2.288,
+              "end": 2.492
+            },
+            {
+              "w": "about",
+              "start": 2.492,
+              "end": 2.848
+            },
+            {
+              "w": "two",
+              "start": 2.848,
+              "end": 3.103
+            },
+            {
+              "w": "kilometres",
+              "start": 3.103,
+              "end": 3.714
+            },
+            {
+              "w": "per",
+              "start": 3.714,
+              "end": 3.968
+            },
+            {
+              "w": "second.",
+              "start": 3.968,
+              "end": 4.528
+            }
+          ]
+        },
+        {
+          "text": "That boost set up the long flight on to Saturn.",
+          "start": 4.808,
+          "end": 7.157,
+          "words": [
+            {
+              "w": "That",
+              "start": 4.808,
+              "end": 5.043
+            },
+            {
+              "w": "boost",
+              "start": 5.043,
+              "end": 5.317
+            },
+            {
+              "w": "set",
+              "start": 5.317,
+              "end": 5.513
+            },
+            {
+              "w": "up",
+              "start": 5.513,
+              "end": 5.669
+            },
+            {
+              "w": "the",
+              "start": 5.669,
+              "end": 5.865
+            },
+            {
+              "w": "long",
+              "start": 5.865,
+              "end": 6.1
+            },
+            {
+              "w": "flight",
+              "start": 6.1,
+              "end": 6.413
+            },
+            {
+              "w": "on",
+              "start": 6.413,
+              "end": 6.57
+            },
+            {
+              "w": "to",
+              "start": 6.57,
+              "end": 6.726
+            },
+            {
+              "w": "Saturn.",
+              "start": 6.726,
+              "end": 7.157
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "onward",
+      "audioFile": "voice/onward.wav",
+      "duration": 10.687,
+      "sentences": [
+        {
+          "text": "Cassini kept studying Jupiter for another three months, heading on toward Saturn.",
+          "start": 0.15,
+          "end": 4.471,
+          "words": [
+            {
+              "w": "Cassini",
+              "start": 0.15,
+              "end": 0.547
+            },
+            {
+              "w": "kept",
+              "start": 0.547,
+              "end": 0.811
+            },
+            {
+              "w": "studying",
+              "start": 0.811,
+              "end": 1.252
+            },
+            {
+              "w": "Jupiter",
+              "start": 1.252,
+              "end": 1.649
+            },
+            {
+              "w": "for",
+              "start": 1.649,
+              "end": 1.87
+            },
+            {
+              "w": "another",
+              "start": 1.87,
+              "end": 2.266
+            },
+            {
+              "w": "three",
+              "start": 2.266,
+              "end": 2.575
+            },
+            {
+              "w": "months,",
+              "start": 2.575,
+              "end": 3.06
+            },
+            {
+              "w": "heading",
+              "start": 3.06,
+              "end": 3.457
+            },
+            {
+              "w": "on",
+              "start": 3.457,
+              "end": 3.633
+            },
+            {
+              "w": "toward",
+              "start": 3.633,
+              "end": 3.986
+            },
+            {
+              "w": "Saturn.",
+              "start": 3.986,
+              "end": 4.471
+            }
+          ]
+        },
+        {
+          "text": "In July, two thousand and four, it arrived there.",
+          "start": 4.751,
+          "end": 7.397,
+          "words": [
+            {
+              "w": "In",
+              "start": 4.751,
+              "end": 4.914
+            },
+            {
+              "w": "July,",
+              "start": 4.914,
+              "end": 5.28
+            },
+            {
+              "w": "two",
+              "start": 5.28,
+              "end": 5.484
+            },
+            {
+              "w": "thousand",
+              "start": 5.484,
+              "end": 5.891
+            },
+            {
+              "w": "and",
+              "start": 5.891,
+              "end": 6.094
+            },
+            {
+              "w": "four,",
+              "start": 6.094,
+              "end": 6.461
+            },
+            {
+              "w": "it",
+              "start": 6.461,
+              "end": 6.624
+            },
+            {
+              "w": "arrived",
+              "start": 6.624,
+              "end": 6.99
+            },
+            {
+              "w": "there.",
+              "start": 6.99,
+              "end": 7.397
+            }
+          ]
+        },
+        {
+          "text": "Then a four-year exploration of Saturn was to begin.",
+          "start": 7.677,
+          "end": 10.407,
+          "words": [
+            {
+              "w": "Then",
+              "start": 7.677,
+              "end": 7.937
+            },
+            {
+              "w": "a",
+              "start": 7.937,
+              "end": 8.067
+            },
+            {
+              "w": "four-year",
+              "start": 8.067,
+              "end": 8.5
+            },
+            {
+              "w": "exploration",
+              "start": 8.5,
+              "end": 9.064
+            },
+            {
+              "w": "of",
+              "start": 9.064,
+              "end": 9.237
+            },
+            {
+              "w": "Saturn",
+              "start": 9.237,
+              "end": 9.584
+            },
+            {
+              "w": "was",
+              "start": 9.584,
+              "end": 9.801
+            },
+            {
+              "w": "to",
+              "start": 9.801,
+              "end": 9.974
+            },
+            {
+              "w": "begin.",
+              "start": 9.974,
+              "end": 10.407
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "anniversary",
+      "audioFile": "voice/anniversary.wav",
+      "duration": 7.272,
+      "sentences": [
+        {
+          "text": "This week marks twenty-six years since that flyby.",
+          "start": 0.15,
+          "end": 2.827,
+          "words": [
+            {
+              "w": "This",
+              "start": 0.15,
+              "end": 0.418
+            },
+            {
+              "w": "week",
+              "start": 0.418,
+              "end": 0.685
+            },
+            {
+              "w": "marks",
+              "start": 0.685,
+              "end": 0.998
+            },
+            {
+              "w": "twenty-six",
+              "start": 0.998,
+              "end": 1.488
+            },
+            {
+              "w": "years",
+              "start": 1.488,
+              "end": 1.801
+            },
+            {
+              "w": "since",
+              "start": 1.801,
+              "end": 2.113
+            },
+            {
+              "w": "that",
+              "start": 2.113,
+              "end": 2.38
+            },
+            {
+              "w": "flyby.",
+              "start": 2.38,
+              "end": 2.827
+            }
+          ]
+        },
+        {
+          "text": "A brief swing past Jupiter helped send Cassini all the way to Saturn.",
+          "start": 3.107,
+          "end": 6.992,
+          "words": [
+            {
+              "w": "A",
+              "start": 3.107,
+              "end": 3.244
+            },
+            {
+              "w": "brief",
+              "start": 3.244,
+              "end": 3.564
+            },
+            {
+              "w": "swing",
+              "start": 3.564,
+              "end": 3.884
+            },
+            {
+              "w": "past",
+              "start": 3.884,
+              "end": 4.158
+            },
+            {
+              "w": "Jupiter",
+              "start": 4.158,
+              "end": 4.569
+            },
+            {
+              "w": "helped",
+              "start": 4.569,
+              "end": 4.935
+            },
+            {
+              "w": "send",
+              "start": 4.935,
+              "end": 5.209
+            },
+            {
+              "w": "Cassini",
+              "start": 5.209,
+              "end": 5.621
+            },
+            {
+              "w": "all",
+              "start": 5.621,
+              "end": 5.849
+            },
+            {
+              "w": "the",
+              "start": 5.849,
+              "end": 6.078
+            },
+            {
+              "w": "way",
+              "start": 6.078,
+              "end": 6.306
+            },
+            {
+              "w": "to",
+              "start": 6.306,
+              "end": 6.489
+            },
+            {
+              "w": "Saturn.",
+              "start": 6.489,
+              "end": 6.992
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 4.448,
+      "sentences": [
+        {
+          "text": "Follow for the next mission milestone.",
+          "start": 0.15,
+          "end": 1.96,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.458
+            },
+            {
+              "w": "for",
+              "start": 0.458,
+              "end": 0.651
+            },
+            {
+              "w": "the",
+              "start": 0.651,
+              "end": 0.843
+            },
+            {
+              "w": "next",
+              "start": 0.843,
+              "end": 1.074
+            },
+            {
+              "w": "mission",
+              "start": 1.074,
+              "end": 1.421
+            },
+            {
+              "w": "milestone.",
+              "start": 1.421,
+              "end": 1.96
+            }
+          ]
+        },
+        {
+          "text": "One spacecraft milestone at a time.",
+          "start": 2.24,
+          "end": 4.168,
+          "words": [
+            {
+              "w": "One",
+              "start": 2.24,
+              "end": 2.459
+            },
+            {
+              "w": "spacecraft",
+              "start": 2.459,
+              "end": 2.985
+            },
+            {
+              "w": "milestone",
+              "start": 2.985,
+              "end": 3.467
+            },
+            {
+              "w": "at",
+              "start": 3.467,
+              "end": 3.642
+            },
+            {
+              "w": "a",
+              "start": 3.642,
+              "end": 3.774
+            },
+            {
+              "w": "time.",
+              "start": 3.774,
+              "end": 4.168
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

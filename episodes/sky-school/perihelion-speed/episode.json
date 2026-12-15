@@ -1,0 +1,20 @@
+{
+  "id": "sky-school-perihelion-speed",
+  "series": "sky-school",
+  "createdAt": "2026-12-15T20:59:35.322Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "18492d0cd53f83f5",
+    "factcheckedPlan": "18492d0cd53f83f5",
+    "narration": "182cdfab1ec717eb",
+    "video": "b5c7ef75565f7319efddd6653ff3776da839edb6e1445b15ffdcf0f87b270a07"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:22:27.168Z",
+      "videoSha256": "b5c7ef75565f7319efddd6653ff3776da839edb6e1445b15ffdcf0f87b270a07"
+    }
+  ]
+}

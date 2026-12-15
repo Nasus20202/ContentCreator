@@ -1,0 +1,133 @@
+{
+  "facts": [
+    {
+      "id": "jupiter-temp",
+      "statement": "Jupiter has no solid surface; NASA NSSDCA lists its temperature at 1 bar as 165 K (minus 108 degrees Celsius), the level where pressure is about one bar.",
+      "values": [
+        165,
+        -108,
+        1
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html",
+        "title": "Jupiter Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "mars-temp",
+      "statement": "Mars average temperature is about 214 K (minus 59 degrees Celsius).",
+      "values": [
+        214,
+        -59
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+        "title": "Mars Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "earth-temp",
+      "statement": "Earth average temperature is 288 K (15 degrees Celsius).",
+      "values": [
+        288,
+        15
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "title": "Earth Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "mercury-temp",
+      "statement": "Mercury average temperature is 440 K (167 degrees Celsius); its atmosphere is essentially a vacuum exosphere.",
+      "values": [
+        440,
+        167
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html",
+        "title": "Mercury Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "venus-temp",
+      "statement": "Venus average temperature is 737 K (464 degrees Celsius), with surface pressure 92 bars and an atmosphere 96.5 percent carbon dioxide by volume.",
+      "values": [
+        737,
+        464,
+        92,
+        96.5
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
+        "title": "Venus Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "venus-greenhouse",
+      "statement": "Venus's thick atmosphere traps heat in a runaway greenhouse effect, making it the hottest planet in the solar system even though Mercury is closer to the Sun.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/venus/venus-facts/",
+        "title": "Venus: Facts",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "ranking",
+      "statement": "Ranked hottest to coldest among these five by mean temperature: 1 Venus 737 K, 2 Mercury 440 K, 3 Earth 288 K, 4 Mars 214 K, 5 Jupiter (1 bar) 165 K.",
+      "values": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "source": {
+        "type": "computed",
+        "method": "sort NSSDCA average temperatures descending",
+        "inputs": {
+          "Venus_K": 737,
+          "Mercury_K": 440,
+          "Earth_K": 288,
+          "Mars_K": 214,
+          "Jupiter_1bar_K": 165
+        }
+      }
+    },
+    {
+      "id": "venus-mercury-diff",
+      "statement": "Venus at 464 degrees Celsius is about 297 degrees Celsius hotter than Mercury at 167 degrees Celsius, roughly three hundred degrees.",
+      "values": [
+        297,
+        300
+      ],
+      "source": {
+        "type": "computed",
+        "method": "464 - 167 = 297 Celsius from NSSDCA average temperatures",
+        "inputs": {
+          "venus_C": 464,
+          "mercury_C": 167,
+          "diff": 297
+        }
+      }
+    }
+  ]
+}

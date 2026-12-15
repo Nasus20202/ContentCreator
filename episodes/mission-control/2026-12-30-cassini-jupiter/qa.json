@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-15T21:07:08.050Z",
+  "videoSha256": "14fc1dea82ac09bfc9d386ded9f0692632a94372f1b66ca5debbe768a340970b",
+  "automated": [
+    {
+      "name": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video-codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "name": "audio-present",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "49.40 s (limit 60 s)"
+    },
+    {
+      "name": "duration-matches-timeline",
+      "ok": true,
+      "detail": "video 49.40 s vs timeline 49.33 s"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-14.2 LUFS (target -18…-11)"
+    },
+    {
+      "name": "true-peak",
+      "ok": true,
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "no-black-gaps",
+      "ok": true,
+      "detail": "none"
+    }
+  ],
+  "frames": [
+    {
+      "file": "qa/00-hook-0.jpg",
+      "sceneId": "hook",
+      "tSec": 0.75
+    },
+    {
+      "file": "qa/00-hook-1.jpg",
+      "sceneId": "hook",
+      "tSec": 4.63
+    },
+    {
+      "file": "qa/00-hook-2.jpg",
+      "sceneId": "hook",
+      "tSec": 7.33
+    },
+    {
+      "file": "qa/01-close-0.jpg",
+      "sceneId": "close",
+      "tSec": 8.18
+    },
+    {
+      "file": "qa/01-close-1.jpg",
+      "sceneId": "close",
+      "tSec": 13.06
+    },
+    {
+      "file": "qa/01-close-2.jpg",
+      "sceneId": "close",
+      "tSec": 16.73
+    },
+    {
+      "file": "qa/02-boost-0.jpg",
+      "sceneId": "boost",
+      "tSec": 17.58
+    },
+    {
+      "file": "qa/02-boost-1.jpg",
+      "sceneId": "boost",
+      "tSec": 22.24
+    },
+    {
+      "file": "qa/02-boost-2.jpg",
+      "sceneId": "boost",
+      "tSec": 24.43
+    },
+    {
+      "file": "qa/03-onward-0.jpg",
+      "sceneId": "onward",
+      "tSec": 25.28
+    },
+    {
+      "file": "qa/03-onward-1.jpg",
+      "sceneId": "onward",
+      "tSec": 29.88
+    },
+    {
+      "file": "qa/03-onward-2.jpg",
+      "sceneId": "onward",
+      "tSec": 32.81
+    },
+    {
+      "file": "qa/03-onward-3.jpg",
+      "sceneId": "onward",
+      "tSec": 35.4
+    },
+    {
+      "file": "qa/04-anniversary-0.jpg",
+      "sceneId": "anniversary",
+      "tSec": 36.25
+    },
+    {
+      "file": "qa/04-anniversary-1.jpg",
+      "sceneId": "anniversary",
+      "tSec": 39.21
+    },
+    {
+      "file": "qa/04-anniversary-2.jpg",
+      "sceneId": "anniversary",
+      "tSec": 42.93
+    },
+    {
+      "file": "qa/05-outro-0.jpg",
+      "sceneId": "outro",
+      "tSec": 43.78
+    },
+    {
+      "file": "qa/05-outro-1.jpg",
+      "sceneId": "outro",
+      "tSec": 45.87
+    },
+    {
+      "file": "qa/05-outro-2.jpg",
+      "sceneId": "outro",
+      "tSec": 49.23
+    },
+    {
+      "file": "qa/cover.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    },
+    {
+      "file": "qa/cover-grid.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    }
+  ],
+  "visualReview": {
+    "actor": "claude",
+    "at": "2026-12-15T21:07:51.688Z",
+    "verdict": "pass",
+    "notes": "Read all 21 frames plus cover and cover-grid. Hook: clean Jupiter portrait, title legible inside 3:4 crop, no captions/credit on cover. Close/boost/onward/anniversary: captions fully visible and in safe zone, chips sequential with no overlap (9.7M km, then three-months/Saturn 2004 swap), 2 km/s factCard clear, credits visible on both image scenes, farewell crescent well composed. Outro clean. No cut-off labels. Stills cannot judge motion/voice/music mix by ear."
+  }
+}

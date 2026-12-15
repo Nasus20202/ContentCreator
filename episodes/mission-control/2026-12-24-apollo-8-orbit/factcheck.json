@@ -1,0 +1,336 @@
+{
+  "checkedAt": "2026-12-15T21:02:26.491Z",
+  "planHash": "5bf14041de31ab9a",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "Tomorrow marks fifty-eight years since a spacecraft went silent behind the Moon.",
+        "number": 58,
+        "raw": "fifty eight",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "24 DEC 1968 · BEHIND THE MOON",
+        "number": 24,
+        "raw": "24",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "hook",
+        "where": "chips[0]",
+        "text": "24 DEC 1968 · BEHIND THE MOON",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "launch",
+        "where": "narration[0]",
+        "text": "Apollo Eight launched on the twenty-first of December.",
+        "number": 21,
+        "raw": "twenty-first",
+        "matchedFact": "crew-launch"
+      },
+      {
+        "sceneId": "launch",
+        "where": "chips[0]",
+        "text": "21 DEC 1968",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "crew-launch"
+      },
+      {
+        "sceneId": "launch",
+        "where": "chips[0]",
+        "text": "21 DEC 1968",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "crew-launch"
+      },
+      {
+        "sceneId": "burn",
+        "where": "narration[1]",
+        "text": "It was due to burn for just over four minutes, slowing the spacecraft into lunar orbit.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "loi-burn"
+      },
+      {
+        "sceneId": "burn",
+        "where": "chips[0]",
+        "text": "LOI BURN · 09:59 UTC",
+        "number": 9,
+        "raw": "09:59",
+        "matchedFact": "loi-burn"
+      },
+      {
+        "sceneId": "burn",
+        "where": "chips[0]",
+        "text": "LOI BURN · 09:59 UTC",
+        "number": 59,
+        "raw": "09:59",
+        "matchedFact": "loi-burn"
+      },
+      {
+        "sceneId": "wait",
+        "where": "narration[0]",
+        "text": "For thirty-two minutes and thirty-seven seconds, Houston heard nothing.",
+        "number": 32,
+        "raw": "thirty two",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "wait",
+        "where": "narration[0]",
+        "text": "For thirty-two minutes and thirty-seven seconds, Houston heard nothing.",
+        "number": 37,
+        "raw": "thirty seven",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "wait",
+        "where": "narration[1]",
+        "text": "If the engine never fired, Apollo Eight was already heading home.",
+        "number": 8,
+        "raw": "eight",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "wait",
+        "where": "chips[0]",
+        "text": "32 MIN 37 S OF SILENCE",
+        "number": 32,
+        "raw": "32",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "wait",
+        "where": "chips[0]",
+        "text": "32 MIN 37 S OF SILENCE",
+        "number": 37,
+        "raw": "37",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "orbit",
+        "where": "narration[0]",
+        "text": "Then Lovell called Houston: burn complete, in orbit seventy to one hundred ninety-three miles above the Moon.",
+        "number": 70,
+        "raw": "seventy",
+        "matchedFact": "outcome-orbit"
+      },
+      {
+        "sceneId": "orbit",
+        "where": "narration[0]",
+        "text": "Then Lovell called Houston: burn complete, in orbit seventy to one hundred ninety-three miles above the Moon.",
+        "number": 193,
+        "raw": "one hundred ninety three",
+        "matchedFact": "outcome-orbit"
+      },
+      {
+        "sceneId": "orbit",
+        "where": "factCard",
+        "text": "70 × 193 mi Apollo 8's first lunar orbit, miles above the surface",
+        "number": 70,
+        "raw": "70",
+        "matchedFact": "outcome-orbit"
+      },
+      {
+        "sceneId": "orbit",
+        "where": "factCard",
+        "text": "70 × 193 mi Apollo 8's first lunar orbit, miles above the surface",
+        "number": 193,
+        "raw": "193",
+        "matchedFact": "outcome-orbit"
+      },
+      {
+        "sceneId": "twenty-hours",
+        "where": "narration[0]",
+        "text": "For twenty hours they circled the Moon, vanishing behind it again and again.",
+        "number": 20,
+        "raw": "twenty",
+        "matchedFact": "twenty-hours"
+      },
+      {
+        "sceneId": "twenty-hours",
+        "where": "chips[0]",
+        "text": "20 HOURS IN LUNAR ORBIT",
+        "number": 20,
+        "raw": "20",
+        "matchedFact": "twenty-hours"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Mission Control FOLLOW\nFOR MORE\nMISSION STORIES Source: NASA · Apollo 8",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 24,
+        "raw": "24",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 58,
+        "raw": "58",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 1968,
+        "raw": "1968",
+        "matchedFact": "anniversary"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "crew-launch"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "loi-burn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 9,
+        "raw": "09:59",
+        "matchedFact": "loi-burn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 59,
+        "raw": "09:59",
+        "matchedFact": "loi-burn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 32,
+        "raw": "32",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 37,
+        "raw": "37",
+        "matchedFact": "silence"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 70,
+        "raw": "70",
+        "matchedFact": "outcome-orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 193,
+        "raw": "193",
+        "matchedFact": "outcome-orbit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 20,
+        "raw": "20",
+        "matchedFact": "twenty-hours"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "apollo8"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:02:32.080Z",
+    "verdict": "pass",
+    "notes": "Semantic check: publish assumed Wed 23 Dec 2026, so 24 Dec anniversary is tomorrow and 2026-1968=58 years correct. LOI behind far side, just over 4 min burn (4m02s per NASA mission details; 09:59 UTC rounded to minute), 32m37s silence if successful vs heading home if engine never fired, Lovell burn-complete call, initial 70x193 mile orbit, 20 hours in lunar orbit — all verified against NASA mission page, mission details and history article fetched 2026-12-15. No Earthrise retelling."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "episodeId": "weird-physics-black-hole-sizes",
+  "series": "weird-physics",
+  "title": "Weird Physics · How small can a black hole be?",
+  "badge": "Weird Physics · Black hole sizes",
+  "voice": { "id": "af_heart", "speed": 1.06 },
+  "music": { "enabled": true, "volume": 0.15 },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Shrink Earth, keeping its mass, until even light cannot escape it.",
+        "Its radius would be about nine millimetres.",
+        "Anything can become a black hole, if you squeeze it hard enough."
+      ],
+      "factIds": ["earth-radius", "schwarzschild", "earth-gm"],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "9 mm",
+        "label": "Earth shrunk to a black hole (mass unchanged)",
+        "sourceLine": "computed from NASA Earth data"
+      }
+    },
+    {
+      "id": "moon",
+      "narration": [
+        "The Moon needs the same trick, only smaller.",
+        "Its radius would be about 0.11 millimetres.",
+        "The Moon's gravity is weak, so the squeeze has to go furthest."
+      ],
+      "factIds": ["moon-radius", "moon-gm", "schwarzschild"],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "0.11 mm",
+        "label": "the Moon as a black hole (mass unchanged)",
+        "sourceLine": "computed from NASA Moon data"
+      }
+    },
+    {
+      "id": "compare",
+      "narration": [
+        "Jupiter would need about 2.8 metres.",
+        "The Sun would need about three kilometres.",
+        "Put them on one straight scale and the small ones disappear.",
+        "Same masses, wildly smaller bodies."
+      ],
+      "factIds": ["jupiter-radius", "sun-radius", "moon-radius", "earth-radius", "jupiter-gm", "sun-gm", "moon-gm", "earth-gm", "schwarzschild"],
+      "chips": [],
+      "captions": true,
+      "template": "compare",
+      "params": {
+        "heading": "Schwarzschild radius",
+        "scale": "log",
+        "bars": [
+          { "label": "Moon", "value": 109.04, "display": "0.11 mm" },
+          { "label": "Earth", "value": 8870.05, "display": "9 mm" },
+          { "label": "Jupiter", "value": 2819166, "display": "2.8 m" },
+          { "label": "Sun", "value": 2953240300, "display": "3 km" }
+        ],
+        "note": "Log scale · radius · mass unchanged"
+      }
+    },
+    {
+      "id": "payoff",
+      "narration": [
+        "Because the radius grows in step with the mass.",
+        "Jupiter is far more massive than Earth, so its radius is far larger.",
+        "More mass means a proportionally larger black-hole radius."
+      ],
+      "factIds": ["sun-radius", "schwarzschild", "sun-gm", "jupiter-radius", "earth-radius"],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "3 km",
+        "label": "the Sun as a black hole (mass unchanged)",
+        "sourceLine": "computed from NASA Sun data"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more weird physics.",
+        "One impossible size at a time."
+      ],
+      "factIds": [],
+      "chips": [],
+      "captions": true,
+      "template": "outro",
+      "params": {
+        "kicker": "Weird Physics",
+        "cta": "FOLLOW\nFOR MORE\nWEIRD PHYSICS",
+        "footnote": "Idealised: shrink keeping mass · inputs: NASA fact sheets"
+      }
+    }
+  ],
+  "post": {
+    "title": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍",
+    "description": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.",
+    "hashtags": ["#physics", "#science", "#space", "#weirdphysics", "#blackhole"],
+    "coverAt": 0.9
+  }
+}

@@ -1,0 +1,687 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "182cdfab1ec717eb",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 8.112,
+      "sentences": [
+        {
+          "text": "On the third of January, Earth reached perihelion, its closest point to the Sun.",
+          "start": 0.15,
+          "end": 4.565,
+          "words": [
+            {
+              "w": "On",
+              "start": 0.15,
+              "end": 0.325
+            },
+            {
+              "w": "the",
+              "start": 0.325,
+              "end": 0.543
+            },
+            {
+              "w": "third",
+              "start": 0.543,
+              "end": 0.849
+            },
+            {
+              "w": "of",
+              "start": 0.849,
+              "end": 1.024
+            },
+            {
+              "w": "January,",
+              "start": 1.024,
+              "end": 1.549
+            },
+            {
+              "w": "Earth",
+              "start": 1.549,
+              "end": 1.855
+            },
+            {
+              "w": "reached",
+              "start": 1.855,
+              "end": 2.248
+            },
+            {
+              "w": "perihelion,",
+              "start": 2.248,
+              "end": 2.904
+            },
+            {
+              "w": "its",
+              "start": 2.904,
+              "end": 3.123
+            },
+            {
+              "w": "closest",
+              "start": 3.123,
+              "end": 3.516
+            },
+            {
+              "w": "point",
+              "start": 3.516,
+              "end": 3.822
+            },
+            {
+              "w": "to",
+              "start": 3.822,
+              "end": 3.997
+            },
+            {
+              "w": "the",
+              "start": 3.997,
+              "end": 4.216
+            },
+            {
+              "w": "Sun.",
+              "start": 4.216,
+              "end": 4.565
+            }
+          ]
+        },
+        {
+          "text": "That is also when Earth moves fastest in its whole orbit.",
+          "start": 4.845,
+          "end": 7.832,
+          "words": [
+            {
+              "w": "That",
+              "start": 4.845,
+              "end": 5.098
+            },
+            {
+              "w": "is",
+              "start": 5.098,
+              "end": 5.266
+            },
+            {
+              "w": "also",
+              "start": 5.266,
+              "end": 5.518
+            },
+            {
+              "w": "when",
+              "start": 5.518,
+              "end": 5.771
+            },
+            {
+              "w": "Earth",
+              "start": 5.771,
+              "end": 6.065
+            },
+            {
+              "w": "moves",
+              "start": 6.065,
+              "end": 6.36
+            },
+            {
+              "w": "fastest",
+              "start": 6.36,
+              "end": 6.738
+            },
+            {
+              "w": "in",
+              "start": 6.738,
+              "end": 6.906
+            },
+            {
+              "w": "its",
+              "start": 6.906,
+              "end": 7.117
+            },
+            {
+              "w": "whole",
+              "start": 7.117,
+              "end": 7.411
+            },
+            {
+              "w": "orbit.",
+              "start": 7.411,
+              "end": 7.832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 6.958,
+      "sentences": [
+        {
+          "text": "Gravity's pull is stronger when Earth is closer to the Sun.",
+          "start": 0.15,
+          "end": 3.282,
+          "words": [
+            {
+              "w": "Gravity's",
+              "start": 0.15,
+              "end": 0.622
+            },
+            {
+              "w": "pull",
+              "start": 0.622,
+              "end": 0.879
+            },
+            {
+              "w": "is",
+              "start": 0.879,
+              "end": 1.051
+            },
+            {
+              "w": "stronger",
+              "start": 1.051,
+              "end": 1.48
+            },
+            {
+              "w": "when",
+              "start": 1.48,
+              "end": 1.738
+            },
+            {
+              "w": "Earth",
+              "start": 1.738,
+              "end": 2.038
+            },
+            {
+              "w": "is",
+              "start": 2.038,
+              "end": 2.21
+            },
+            {
+              "w": "closer",
+              "start": 2.21,
+              "end": 2.553
+            },
+            {
+              "w": "to",
+              "start": 2.553,
+              "end": 2.725
+            },
+            {
+              "w": "the",
+              "start": 2.725,
+              "end": 2.939
+            },
+            {
+              "w": "Sun.",
+              "start": 2.939,
+              "end": 3.282
+            }
+          ]
+        },
+        {
+          "text": "So Earth swings around that closest point at its top speed.",
+          "start": 3.562,
+          "end": 6.678,
+          "words": [
+            {
+              "w": "So",
+              "start": 3.562,
+              "end": 3.733
+            },
+            {
+              "w": "Earth",
+              "start": 3.733,
+              "end": 4.032
+            },
+            {
+              "w": "swings",
+              "start": 4.032,
+              "end": 4.373
+            },
+            {
+              "w": "around",
+              "start": 4.373,
+              "end": 4.715
+            },
+            {
+              "w": "that",
+              "start": 4.715,
+              "end": 4.971
+            },
+            {
+              "w": "closest",
+              "start": 4.971,
+              "end": 5.355
+            },
+            {
+              "w": "point",
+              "start": 5.355,
+              "end": 5.654
+            },
+            {
+              "w": "at",
+              "start": 5.654,
+              "end": 5.825
+            },
+            {
+              "w": "its",
+              "start": 5.825,
+              "end": 6.038
+            },
+            {
+              "w": "top",
+              "start": 6.038,
+              "end": 6.252
+            },
+            {
+              "w": "speed.",
+              "start": 6.252,
+              "end": 6.678
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "speed",
+      "audioFile": "voice/speed.wav",
+      "duration": 4.724,
+      "sentences": [
+        {
+          "text": "At perihelion, that speed works out to about thirty kilometres every second.",
+          "start": 0.15,
+          "end": 4.444,
+          "words": [
+            {
+              "w": "At",
+              "start": 0.15,
+              "end": 0.335
+            },
+            {
+              "w": "perihelion,",
+              "start": 0.335,
+              "end": 1.027
+            },
+            {
+              "w": "that",
+              "start": 1.027,
+              "end": 1.304
+            },
+            {
+              "w": "speed",
+              "start": 1.304,
+              "end": 1.627
+            },
+            {
+              "w": "works",
+              "start": 1.627,
+              "end": 1.951
+            },
+            {
+              "w": "out",
+              "start": 1.951,
+              "end": 2.181
+            },
+            {
+              "w": "to",
+              "start": 2.181,
+              "end": 2.366
+            },
+            {
+              "w": "about",
+              "start": 2.366,
+              "end": 2.689
+            },
+            {
+              "w": "thirty",
+              "start": 2.689,
+              "end": 3.059
+            },
+            {
+              "w": "kilometres",
+              "start": 3.059,
+              "end": 3.613
+            },
+            {
+              "w": "every",
+              "start": 3.613,
+              "end": 3.936
+            },
+            {
+              "w": "second.",
+              "start": 3.936,
+              "end": 4.444
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "compare",
+      "audioFile": "voice/compare.wav",
+      "duration": 9.785,
+      "sentences": [
+        {
+          "text": "At aphelion on the fifth of July, Earth manages only about twenty-nine kilometres every second.",
+          "start": 0.15,
+          "end": 5.855,
+          "words": [
+            {
+              "w": "At",
+              "start": 0.15,
+              "end": 0.35
+            },
+            {
+              "w": "aphelion",
+              "start": 0.35,
+              "end": 0.851
+            },
+            {
+              "w": "on",
+              "start": 0.851,
+              "end": 1.051
+            },
+            {
+              "w": "the",
+              "start": 1.051,
+              "end": 1.301
+            },
+            {
+              "w": "fifth",
+              "start": 1.301,
+              "end": 1.651
+            },
+            {
+              "w": "of",
+              "start": 1.651,
+              "end": 1.851
+            },
+            {
+              "w": "July,",
+              "start": 1.851,
+              "end": 2.302
+            },
+            {
+              "w": "Earth",
+              "start": 2.302,
+              "end": 2.652
+            },
+            {
+              "w": "manages",
+              "start": 2.652,
+              "end": 3.103
+            },
+            {
+              "w": "only",
+              "start": 3.103,
+              "end": 3.403
+            },
+            {
+              "w": "about",
+              "start": 3.403,
+              "end": 3.753
+            },
+            {
+              "w": "twenty-nine",
+              "start": 3.753,
+              "end": 4.354
+            },
+            {
+              "w": "kilometres",
+              "start": 4.354,
+              "end": 4.954
+            },
+            {
+              "w": "every",
+              "start": 4.954,
+              "end": 5.304
+            },
+            {
+              "w": "second.",
+              "start": 5.304,
+              "end": 5.855
+            }
+          ]
+        },
+        {
+          "text": "The whole year's speed change is just one kilometre per second.",
+          "start": 6.135,
+          "end": 9.505,
+          "words": [
+            {
+              "w": "The",
+              "start": 6.135,
+              "end": 6.354
+            },
+            {
+              "w": "whole",
+              "start": 6.354,
+              "end": 6.66
+            },
+            {
+              "w": "year's",
+              "start": 6.66,
+              "end": 7.01
+            },
+            {
+              "w": "speed",
+              "start": 7.01,
+              "end": 7.317
+            },
+            {
+              "w": "change",
+              "start": 7.317,
+              "end": 7.667
+            },
+            {
+              "w": "is",
+              "start": 7.667,
+              "end": 7.842
+            },
+            {
+              "w": "just",
+              "start": 7.842,
+              "end": 8.105
+            },
+            {
+              "w": "one",
+              "start": 8.105,
+              "end": 8.323
+            },
+            {
+              "w": "kilometre",
+              "start": 8.323,
+              "end": 8.805
+            },
+            {
+              "w": "per",
+              "start": 8.805,
+              "end": 9.024
+            },
+            {
+              "w": "second.",
+              "start": 9.024,
+              "end": 9.505
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "south",
+      "audioFile": "voice/south.wav",
+      "duration": 6.37,
+      "sentences": [
+        {
+          "text": "Seasons come from the tilt, not this distance.",
+          "start": 0.15,
+          "end": 2.497,
+          "words": [
+            {
+              "w": "Seasons",
+              "start": 0.15,
+              "end": 0.508
+            },
+            {
+              "w": "come",
+              "start": 0.508,
+              "end": 0.747
+            },
+            {
+              "w": "from",
+              "start": 0.747,
+              "end": 0.985
+            },
+            {
+              "w": "the",
+              "start": 0.985,
+              "end": 1.184
+            },
+            {
+              "w": "tilt,",
+              "start": 1.184,
+              "end": 1.542
+            },
+            {
+              "w": "not",
+              "start": 1.542,
+              "end": 1.741
+            },
+            {
+              "w": "this",
+              "start": 1.741,
+              "end": 1.98
+            },
+            {
+              "w": "distance.",
+              "start": 1.98,
+              "end": 2.497
+            }
+          ]
+        },
+        {
+          "text": "So the southern hemisphere has summer now, while the north has winter.",
+          "start": 2.777,
+          "end": 6.09,
+          "words": [
+            {
+              "w": "So",
+              "start": 2.777,
+              "end": 2.929
+            },
+            {
+              "w": "the",
+              "start": 2.929,
+              "end": 3.119
+            },
+            {
+              "w": "southern",
+              "start": 3.119,
+              "end": 3.5
+            },
+            {
+              "w": "hemisphere",
+              "start": 3.5,
+              "end": 3.957
+            },
+            {
+              "w": "has",
+              "start": 3.957,
+              "end": 4.148
+            },
+            {
+              "w": "summer",
+              "start": 4.148,
+              "end": 4.452
+            },
+            {
+              "w": "now,",
+              "start": 4.452,
+              "end": 4.757
+            },
+            {
+              "w": "while",
+              "start": 4.757,
+              "end": 5.024
+            },
+            {
+              "w": "the",
+              "start": 5.024,
+              "end": 5.214
+            },
+            {
+              "w": "north",
+              "start": 5.214,
+              "end": 5.481
+            },
+            {
+              "w": "has",
+              "start": 5.481,
+              "end": 5.671
+            },
+            {
+              "w": "winter.",
+              "start": 5.671,
+              "end": 6.09
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.421,
+      "sentences": [
+        {
+          "text": "Follow for more sky, explained.",
+          "start": 0.15,
+          "end": 2.033,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.518
+            },
+            {
+              "w": "for",
+              "start": 0.518,
+              "end": 0.747
+            },
+            {
+              "w": "more",
+              "start": 0.747,
+              "end": 1.023
+            },
+            {
+              "w": "sky,",
+              "start": 1.023,
+              "end": 1.39
+            },
+            {
+              "w": "explained.",
+              "start": 1.39,
+              "end": 2.033
+            }
+          ]
+        },
+        {
+          "text": "Clear skies.",
+          "start": 2.313,
+          "end": 3.141,
+          "words": [
+            {
+              "w": "Clear",
+              "start": 2.313,
+              "end": 2.654
+            },
+            {
+              "w": "skies.",
+              "start": 2.654,
+              "end": 3.141
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

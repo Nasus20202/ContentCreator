@@ -1,0 +1,240 @@
+{
+  "checkedAt": "2026-12-15T21:19:30.129Z",
+  "planHash": "18492d0cd53f83f5",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "On the third of January, Earth reached perihelion, its closest point to the Sun.",
+        "number": 3,
+        "raw": "third",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "hook",
+        "where": "factCard",
+        "text": "≈147.1M km from the Sun on 3 January 2027: closest all year",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "hook",
+        "where": "factCard",
+        "text": "≈147.1M km from the Sun on 3 January 2027: closest all year",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "speed",
+        "where": "narration[0]",
+        "text": "At perihelion, that speed works out to about thirty kilometres every second.",
+        "number": 30,
+        "raw": "thirty",
+        "matchedFact": "perihelion-speed"
+      },
+      {
+        "sceneId": "speed",
+        "where": "factCard",
+        "text": "30.3 km/s Earth's speed at perihelion, 3 January 2027",
+        "number": 30.3,
+        "raw": "30.3",
+        "matchedFact": "perihelion-speed"
+      },
+      {
+        "sceneId": "speed",
+        "where": "factCard",
+        "text": "30.3 km/s Earth's speed at perihelion, 3 January 2027",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "speed",
+        "where": "factCard",
+        "text": "30.3 km/s Earth's speed at perihelion, 3 January 2027",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "compare",
+        "where": "narration[0]",
+        "text": "At aphelion on the fifth of July, Earth manages only about twenty-nine kilometres every second.",
+        "number": 5,
+        "raw": "fifth",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "compare",
+        "where": "narration[0]",
+        "text": "At aphelion on the fifth of July, Earth manages only about twenty-nine kilometres every second.",
+        "number": 29,
+        "raw": "twenty nine",
+        "matchedFact": "aphelion-speed"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[0]",
+        "text": "30.3 km/s 3 Jan · perihelion",
+        "number": 30.3,
+        "raw": "30.3",
+        "matchedFact": "speed-difference"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[0]",
+        "text": "30.3 km/s 3 Jan · perihelion",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[1]",
+        "text": "29.3 km/s 5 July · aphelion",
+        "number": 29.3,
+        "raw": "29.3",
+        "matchedFact": "aphelion-speed"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[1]",
+        "text": "29.3 km/s 5 July · aphelion",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "compare",
+        "where": "note",
+        "text": "Drawn to scale: about 1 km/s apart.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "speed-difference"
+      },
+      {
+        "sceneId": "south",
+        "where": "factCard",
+        "text": "23.44° Earth's axis tilt: the cause of the seasons",
+        "number": 23.44,
+        "raw": "23.44°",
+        "matchedFact": "earth-tilt"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 147.1,
+        "raw": "147.1",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 30.3,
+        "raw": "30.3",
+        "matchedFact": "perihelion-speed"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 152.1,
+        "raw": "152.1",
+        "matchedFact": "perihelion-aphelion-2027"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 29.3,
+        "raw": "29.3",
+        "matchedFact": "aphelion-speed"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "speed-difference"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 23.44,
+        "raw": "23.44°",
+        "matchedFact": "earth-tilt"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "speed-difference"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 132712,
+        "raw": "132712",
+        "matchedFact": "sun-earth-orbit-data"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.",
+        "number": 149.598,
+        "raw": "149.598",
+        "matchedFact": "sun-earth-orbit-data"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:19:32.290Z",
+    "verdict": "pass",
+    "notes": "Re-verified after cover fix: narration and all numbers unchanged from previous semantic review (astronomy-engine distances, python vis-viva speeds, NASA tilt/seasons facts); hook value approx sign only affects count-up animation, 147.1M km still backed by perihelion-aphelion-2027 fact."
+  }
+}

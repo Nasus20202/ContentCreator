@@ -1,0 +1,45 @@
+{
+  "facts": [
+    {
+      "id": "phases-angle",
+      "statement": "Moon phases: Sun always lights one half of the Moon; as the Moon orbits Earth, our view of the lit part changes, producing new, crescent, quarter, gibbous and full appearances. The Moon takes about 27.3 days to orbit Earth.",
+      "values": [
+        27.3,
+        27
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://spaceplace.nasa.gov/moon-phases/en/",
+        "title": "What Are the Moon's Phases?",
+        "publisher": "NASA Space Place",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "eclipse-shadow",
+      "statement": "A lunar eclipse happens when Earth gets in the way of Sunlight hitting the Moon and Earth's shadow covers the Moon. It does not happen every month because the Moon's path around Earth is tilted, so the Moon does not always pass through Earth's shadow.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://spaceplace.nasa.gov/eclipses/en/",
+        "title": "Lunar Eclipses and Solar Eclipses",
+        "publisher": "NASA Space Place",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "eight-phases",
+      "statement": "There are eight Moon phases listed by NASA Space Place: new, waxing crescent, first quarter, waxing gibbous, full, waning gibbous, third quarter and waning crescent.",
+      "values": [
+        8
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://spaceplace.nasa.gov/moon-phases/en/",
+        "title": "What Are the Moon's Phases?",
+        "publisher": "NASA Space Place",
+        "accessed": "2026-12-15"
+      }
+    }
+  ]
+}

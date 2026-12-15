@@ -1,0 +1,129 @@
+{
+  "facts": [
+    {
+      "id": "perihelion-aphelion-2027",
+      "statement": "Earth perihelion (closest to Sun) is 3 January 2027 at 147.1 million km (147104259 km); aphelion (farthest) is 5 July 2027 at 152.1 million km (152100475 km).",
+      "values": [
+        3,
+        2027,
+        147.1,
+        147104259,
+        5,
+        152.1,
+        152100475
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2 SearchPlanetApsis (verified by running node astronomy-engine)",
+        "inputs": {
+          "perihelionUtc": "2027-01-03T02:07:42Z",
+          "perihelionKm": 147104259,
+          "aphelionUtc": "2027-07-05T05:04:15Z",
+          "aphelionKm": 152100475
+        }
+      }
+    },
+    {
+      "id": "sun-earth-orbit-data",
+      "statement": "NASA Sun fact sheet GM Sun = 132712 x10^6 km^3/s^2; NASA Earth fact sheet semimajor axis = 149.598 million km, listed max orbital velocity 30.29 km/s and min 29.29 km/s.",
+      "values": [
+        132712,
+        149.598,
+        149.6,
+        30.29,
+        29.29
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html",
+        "title": "Sun Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "perihelion-speed",
+      "statement": "Earth orbital speed at 2027 perihelion is about 30.3 km/s (computed vis-viva 30.285 km/s).",
+      "values": [
+        30.3,
+        30.29,
+        30.285
+      ],
+      "source": {
+        "type": "computed",
+        "method": "vis-viva v=sqrt(GM*(2/r-1/a))",
+        "inputs": {
+          "GM_sun_km3_s2": 132712000000,
+          "a_km": 149598000,
+          "r_perihelion_km": 147104259,
+          "v_perihelion_km_s": 30.2853
+        }
+      }
+    },
+    {
+      "id": "aphelion-speed",
+      "statement": "Earth orbital speed at 2027 aphelion is about 29.3 km/s (computed vis-viva 29.290 km/s).",
+      "values": [
+        29.3,
+        29.29,
+        29.291
+      ],
+      "source": {
+        "type": "computed",
+        "method": "vis-viva v=sqrt(GM*(2/r-1/a))",
+        "inputs": {
+          "GM_sun_km3_s2": 132712000000,
+          "a_km": 149598000,
+          "r_aphelion_km": 152100475,
+          "v_aphelion_km_s": 29.2905
+        }
+      }
+    },
+    {
+      "id": "speed-difference",
+      "statement": "Earth is about 1 km/s faster at perihelion than at aphelion (30.285 minus 29.290 = 0.995 km/s).",
+      "values": [
+        1,
+        0.995,
+        30.285,
+        29.29
+      ],
+      "source": {
+        "type": "computed",
+        "method": "subtract vis-viva perihelion and aphelion speeds",
+        "inputs": {
+          "v_perihelion_km_s": 30.2853,
+          "v_aphelion_km_s": 29.2905,
+          "difference_km_s": 0.9948
+        }
+      }
+    },
+    {
+      "id": "tilt-seasons-south",
+      "statement": "Earth tilted axis causes seasons; poles experience opposite season timing, South Pole tilts toward Sun around December, so southern hemisphere has summer in January while northern hemisphere has winter, even though perihelion occurs in January.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://spaceplace.nasa.gov/seasons/en/",
+        "title": "What Causes the Seasons?",
+        "publisher": "NASA Space Place",
+        "accessed": "2026-12-15"
+      }
+    },
+    {
+      "id": "earth-tilt",
+      "statement": "Earth obliquity to orbit is 23.44 degrees.",
+      "values": [
+        23.44,
+        23
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html",
+        "title": "Earth Fact Sheet",
+        "publisher": "NASA NSSDCA",
+        "accessed": "2026-12-15"
+      }
+    }
+  ]
+}

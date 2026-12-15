@@ -1,0 +1,181 @@
+{
+  "episodeId": "sky-school-winter-constellations",
+  "series": "sky-school",
+  "title": "Sky School · Why Orion rules winter",
+  "badge": "Sky School · Winter constellations",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.14
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "In the Northern Hemisphere in January, Orion dominates the evening sky.",
+        "They look made for winter.",
+        "In July, those same stars sit in the daytime sky."
+      ],
+      "factIds": [
+        "orion-winter",
+        "orion-jan-jul-computed"
+      ],
+      "chips": [
+        {
+          "text": "REAL PHOTO · ORION HEAD TO TOE",
+          "from": 3.4
+        }
+      ],
+      "title": {
+        "kicker": "Sky School",
+        "title": "Orion owns the winter sky",
+        "from": 0.1,
+        "to": 3.2
+      },
+      "captions": true,
+      "template": "image",
+      "params": {
+        "assetId": "orion-wide",
+        "zoom": [
+          1.0,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ]
+      }
+    },
+    {
+      "id": "summer",
+      "narration": [
+        "The stars have not gone anywhere. Earth has moved.",
+        "Six months earlier, we were on the opposite side of the Sun.",
+        "Same stars. Different side of the Sun."
+      ],
+      "factIds": [
+        "orion-jan-jul-computed",
+        "half-year-opposite"
+      ],
+      "chips": [
+        {
+          "text": "JULY · EARTH ON THE SUMMER SIDE",
+          "from": 0.3
+        }
+      ],
+      "captions": true,
+      "template": "orbit3d",
+      "params": {
+        "time": "2026-07-15T18:00:00.000Z",
+        "bodies": [
+          "Earth",
+          "Mars"
+        ],
+        "lineOfSight": {
+          "to": "Mars"
+        },
+        "revealAt": {
+          "sentence": 0,
+          "edge": "end",
+          "offset": -0.2
+        }
+      }
+    },
+    {
+      "id": "orbit",
+      "narration": [
+        "Earth takes about 365 days to orbit the Sun once.",
+        "Halfway around that journey, night points at completely different stars.",
+        "No stars moved to make winter happen."
+      ],
+      "factIds": [
+        "earth-year-orbit",
+        "half-year-opposite"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "factCard",
+      "params": {
+        "value": "365 days",
+        "label": "for Earth to orbit the Sun once",
+        "sourceLine": "NASA Space Place · years on other planets"
+      }
+    },
+    {
+      "id": "close",
+      "narration": [
+        "That is why Orion, and the other January-evening constellations, crowd the night.",
+        "In summer they are up with the Sun, washed out by daylight.",
+        "Earth carried our view of the night sky all the way around."
+      ],
+      "factIds": [
+        "orion-winter",
+        "orion-jan-jul-computed",
+        "half-year-opposite"
+      ],
+      "chips": [
+        {
+          "text": "JANUARY · OPPOSITE SIDE OF THE SUN",
+          "from": 0.3
+        }
+      ],
+      "captions": true,
+      "template": "orbit3d",
+      "params": {
+        "time": "2027-01-15T18:00:00.000Z",
+        "bodies": [
+          "Earth",
+          "Mars"
+        ],
+        "lineOfSight": {
+          "to": "Mars"
+        },
+        "revealAt": {
+          "sentence": 0,
+          "edge": "end",
+          "offset": -0.2
+        }
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Sky computed for central Europe.",
+        "Look south-east on a clear January evening."
+      ],
+      "factIds": [
+        "orion-jan-jul-computed"
+      ],
+      "chips": [],
+      "captions": true,
+      "template": "outro",
+      "params": {
+        "kicker": "Sky School",
+        "cta": "Follow\nfor more\nsky, explained",
+        "footnote": "Computed for central Europe · 50°N 15°E"
+      }
+    }
+  ],
+  "post": {
+    "title": "Why Orion owns the winter sky — we moved, not the stars ✨",
+    "description": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#astronomy",
+      "#space",
+      "#science",
+      "#nightsky",
+      "#orion",
+      "#winter"
+    ]
+  }
+}

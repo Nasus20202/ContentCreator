@@ -1,0 +1,104 @@
+{
+  "checkedAt": "2026-12-15T21:30:10.932Z",
+  "planHash": "156961bc9511bac1",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "Three towers of gas and dust, sixty-five hundred light-years away.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "three-pillars"
+      },
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "Three towers of gas and dust, sixty-five hundred light-years away.",
+        "number": 6500,
+        "raw": "sixty five hundred",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "how",
+        "where": "narration[0]",
+        "text": "NASA's Webb telescope took this in infrared in 2022.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "scale",
+        "where": "narration[0]",
+        "text": "Hubble made the Pillars famous in 1995.",
+        "number": 1995,
+        "raw": "1995",
+        "matchedFact": "hubble"
+      },
+      {
+        "sceneId": "scale",
+        "where": "factCard",
+        "text": "6,500 ly to the Eagle Nebula, home of the Pillars",
+        "number": 6500,
+        "raw": "6500",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "wide",
+        "where": "narration[0]",
+        "text": "The whole frame spans about eight light-years across.",
+        "number": 8,
+        "raw": "eight",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "wide",
+        "where": "chips[0]",
+        "text": "ABOUT 8 LIGHT-YEARS ACROSS",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.",
+        "number": 6500,
+        "raw": "6500",
+        "matchedFact": "distance"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.",
+        "number": 1995,
+        "raw": "1995",
+        "matchedFact": "hubble"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The Pillars of Creation, within the Eagle Nebula 6,500 light-years away, are towers of cool gas and dust where new stars form. Webb's near-infrared NIRCam view, released in October 2022, shows the dust as semi-transparent: the bright red orbs along the pillar edges are newly formed stars bursting out, and the wavy red lines are jets from stars still forming. Hubble made the Pillars famous in 1995; in infrared, Webb identifies far more precise counts of the new stars. The whole frame spans about 8 light-years across. Colours represent infrared wavelengths.\n\nSources:\nNASA Science, NASA's Webb Takes Star-Filled Portrait of Pillars of Creation: https://science.nasa.gov/missions/webb/nasas-webb-takes-star-filled-portrait-of-pillars-of-creation/\nNASA Science, Pillars of Creation (NIRCam Image): https://science.nasa.gov/asset/webb/pillars-of-creation-nircam-image/\n\nImage: NASA, ESA, CSA, STScI (official NASA Science asset rendition, converted to JPEG). Narration uses a synthetic voice.",
+        "number": 8,
+        "raw": "8",
+        "matchedFact": "distance"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:30:12.449Z",
+    "verdict": "pass",
+    "notes": "Semantic re-check (visual fix only, narration unchanged): Webb NIRCam 2022 infrared semi-transparent dust, red orbs = new stars, wavy jets, Hubble 1995, 6,500 ly and ~8 ly frame - unchanged and verified against NASA pages. Find-scene focus moved to red-tipped second pillar (0.84,0.34) after QA showed marker circle in empty space between pillars."
+  }
+}

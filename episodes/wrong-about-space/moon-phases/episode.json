@@ -1,0 +1,20 @@
+{
+  "id": "wrong-about-space-moon-phases",
+  "series": "wrong-about-space",
+  "createdAt": "2026-12-15T20:59:29.789Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "881cfe47ca0cd573",
+    "factcheckedPlan": "881cfe47ca0cd573",
+    "narration": "ef338205a488652e",
+    "video": "bad201ce718d1b1ebbfb811ce98f2c1a27edffbfa9c15fc881f3185209961e3d"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:14:41.163Z",
+      "videoSha256": "bad201ce718d1b1ebbfb811ce98f2c1a27edffbfa9c15fc881f3185209961e3d"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "checkedAt": "2026-12-15T21:28:21.410Z",
+  "videoSha256": "abcde169953b7196487c71aca9cadb5142813286ebe65ecae6dc4946c3adddb7",
+  "automated": [
+    {
+      "name": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video-codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "name": "audio-present",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "48.30 s (limit 60 s)"
+    },
+    {
+      "name": "duration-matches-timeline",
+      "ok": true,
+      "detail": "video 48.30 s vs timeline 48.23 s"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-17.1 LUFS (target -18…-11)"
+    },
+    {
+      "name": "true-peak",
+      "ok": true,
+      "detail": "-6.4 dBFS"
+    },
+    {
+      "name": "no-black-gaps",
+      "ok": true,
+      "detail": "none"
+    }
+  ],
+  "frames": [
+    {
+      "file": "qa/00-hook-0.jpg",
+      "sceneId": "hook",
+      "tSec": 0.75
+    },
+    {
+      "file": "qa/00-hook-1.jpg",
+      "sceneId": "hook",
+      "tSec": 5.14
+    },
+    {
+      "file": "qa/00-hook-2.jpg",
+      "sceneId": "hook",
+      "tSec": 6.7
+    },
+    {
+      "file": "qa/00-hook-3.jpg",
+      "sceneId": "hook",
+      "tSec": 9.53
+    },
+    {
+      "file": "qa/01-summer-0.jpg",
+      "sceneId": "summer",
+      "tSec": 10.38
+    },
+    {
+      "file": "qa/01-summer-1.jpg",
+      "sceneId": "summer",
+      "tSec": 13.37
+    },
+    {
+      "file": "qa/01-summer-2.jpg",
+      "sceneId": "summer",
+      "tSec": 16.75
+    },
+    {
+      "file": "qa/01-summer-3.jpg",
+      "sceneId": "summer",
+      "tSec": 18.8
+    },
+    {
+      "file": "qa/02-orbit-0.jpg",
+      "sceneId": "orbit",
+      "tSec": 19.65
+    },
+    {
+      "file": "qa/02-orbit-1.jpg",
+      "sceneId": "orbit",
+      "tSec": 23.82
+    },
+    {
+      "file": "qa/02-orbit-2.jpg",
+      "sceneId": "orbit",
+      "tSec": 27.91
+    },
+    {
+      "file": "qa/02-orbit-3.jpg",
+      "sceneId": "orbit",
+      "tSec": 29.73
+    },
+    {
+      "file": "qa/03-close-0.jpg",
+      "sceneId": "close",
+      "tSec": 30.58
+    },
+    {
+      "file": "qa/03-close-1.jpg",
+      "sceneId": "close",
+      "tSec": 35.57
+    },
+    {
+      "file": "qa/03-close-2.jpg",
+      "sceneId": "close",
+      "tSec": 38.73
+    },
+    {
+      "file": "qa/03-close-3.jpg",
+      "sceneId": "close",
+      "tSec": 41.4
+    },
+    {
+      "file": "qa/04-outro-0.jpg",
+      "sceneId": "outro",
+      "tSec": 42.25
+    },
+    {
+      "file": "qa/04-outro-1.jpg",
+      "sceneId": "outro",
+      "tSec": 44.31
+    },
+    {
+      "file": "qa/04-outro-2.jpg",
+      "sceneId": "outro",
+      "tSec": 48.13
+    },
+    {
+      "file": "qa/cover.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    },
+    {
+      "file": "qa/cover-grid.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    }
+  ],
+  "visualReview": {
+    "actor": "claude",
+    "at": "2026-12-15T21:31:11.002Z",
+    "verdict": "pass",
+    "notes": "Read all 21 frames + cover: hook is bright Commons Orion Head to Toe photo with CC BY-SA credit on screen, Northern Hemisphere in narration; July orbit3d Earth bottom-left vs January top-right opposite the Sun, chips sequential, Earth labels legible; 365-day factCard clean; outro states computed for central Europe 50N15E. No overlaps/cut-offs. Note: skyView unavailable (no location on episode record, no CLI to add, hand-edit forbidden) - orbit3d+photo fallback recorded in decisions."
+  }
+}

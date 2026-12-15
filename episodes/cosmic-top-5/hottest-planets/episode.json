@@ -1,0 +1,20 @@
+{
+  "id": "cosmic-top-5-hottest-planets",
+  "series": "cosmic-top-5",
+  "createdAt": "2026-12-15T20:59:31.368Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "cc3e36456d8cfd23",
+    "factcheckedPlan": "cc3e36456d8cfd23",
+    "narration": "d5f10cc5dd248361",
+    "video": "8025b510e34477ac568eacabb6e5c727689e322a41c456206a754ccbdb073eeb"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:38:06.311Z",
+      "videoSha256": "8025b510e34477ac568eacabb6e5c727689e322a41c456206a754ccbdb073eeb"
+    }
+  ]
+}

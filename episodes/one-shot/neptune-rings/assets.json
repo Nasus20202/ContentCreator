@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "id": "neptune-webb",
+      "kind": "image",
+      "file": "assets/neptune-webb.png",
+      "sha256": "0c04024ecd61870bf260996e66fb934df2380f8d101483e1bc535dff734f8b35",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "pageUrl": "https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/",
+        "title": "New Webb Image Captures Clearest View of Neptune's Rings in Decades",
+        "credit": "NASA, ESA, CSA, STScI",
+        "license": "CC BY 4.0",
+        "derivation": "downloaded 1600x1600 PNG from the NASA Science release page image, unaltered; licence per ESA/Webb usage terms for this release"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:22:40.627Z"
+    }
+  ]
+}

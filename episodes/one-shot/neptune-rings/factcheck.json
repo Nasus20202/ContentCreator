@@ -1,0 +1,200 @@
+{
+  "checkedAt": "2026-12-15T21:29:06.477Z",
+  "planHash": "0be5c18414f6b281",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "how",
+        "where": "narration[0]",
+        "text": "NASA's Webb telescope released this view in September 2022.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "find",
+        "where": "narration[1]",
+        "text": "Some of those rings had not been detected since Voyager 2 flew by in 1989.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "voyager-1989"
+      },
+      {
+        "sceneId": "find",
+        "where": "narration[1]",
+        "text": "Some of those rings had not been detected since Voyager 2 flew by in 1989.",
+        "number": 1989,
+        "raw": "1989",
+        "matchedFact": "voyager-1989"
+      },
+      {
+        "sceneId": "find",
+        "where": "narration[2]",
+        "text": "This is the clearest view in more than thirty years.",
+        "number": 30,
+        "raw": "thirty",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "find",
+        "where": "chips[0]",
+        "text": "RINGS HIDDEN SINCE 1989",
+        "number": 1989,
+        "raw": "1989",
+        "matchedFact": "voyager-1989"
+      },
+      {
+        "sceneId": "scale",
+        "where": "narration[0]",
+        "text": "Neptune is thirty times farther from the Sun than Earth.",
+        "number": 30,
+        "raw": "thirty",
+        "matchedFact": "sun-distance"
+      },
+      {
+        "sceneId": "scale",
+        "where": "bars[1]",
+        "text": "30x farther Neptune",
+        "number": 30,
+        "raw": "30x",
+        "matchedFact": "sun-distance"
+      },
+      {
+        "sceneId": "wide",
+        "where": "narration[0]",
+        "text": "Webb also captured seven of Neptune's fourteen known moons.",
+        "number": 7,
+        "raw": "seven",
+        "matchedFact": "moons"
+      },
+      {
+        "sceneId": "wide",
+        "where": "narration[0]",
+        "text": "Webb also captured seven of Neptune's fourteen known moons.",
+        "number": 14,
+        "raw": "fourteen",
+        "matchedFact": "moons"
+      },
+      {
+        "sceneId": "wide",
+        "where": "narration[1]",
+        "text": "And Triton, covered in frozen nitrogen, reflects about 70 percent of the sunlight hitting it.",
+        "number": 70,
+        "raw": "70",
+        "matchedFact": "triton"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "One Shot FOLLOW\nFOR ONE PHOTO\nA WEEK Image: NASA, ESA, CSA, STScI · CC BY 4.0",
+        "number": 4,
+        "raw": "4.0",
+        "matchedFact": "image-licence"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 30,
+        "raw": "30",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "voyager-1989"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 1989,
+        "raw": "1989",
+        "matchedFact": "voyager-1989"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 21,
+        "raw": "21",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 2022,
+        "raw": "2022",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 0.6,
+        "raw": "0.6",
+        "matchedFact": "infrared"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "infrared"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 7,
+        "raw": "seven",
+        "matchedFact": "moons"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "moons"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 70,
+        "raw": "70",
+        "matchedFact": "triton"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 30,
+        "raw": "30",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The bright spiky point in Webb's Neptune portrait is not a star: it is Triton, Neptune's large moon, outshining the planet. The ringed planet low in the frame had not had its rings seen this clearly in more than 30 years — some had not been detected since Voyager 2 flew by in 1989. NASA released the image on 21 September 2022. Webb's NIRCam works at 0.6 to 5 microns, so Neptune does not appear blue here; methane absorbs the infrared light. Webb captured seven of Neptune's 14 known moons, and frozen Triton reflects about 70 percent of the sunlight hitting it. Neptune sits 30 times farther from the Sun than Earth.\n\nSource:\nNASA Science, New Webb Image Captures Clearest View of Neptune's Rings in Decades: https://science.nasa.gov/missions/webb/new-webb-image-captures-clearest-view-of-neptunes-rings-in-decades/\n\nImage: NASA, ESA, CSA, STScI (CC BY 4.0). Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4.0",
+        "matchedFact": "image-licence"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-15T21:29:07.358Z",
+    "verdict": "pass",
+    "notes": "Re-review after visual-only chip removal: narration and facts unchanged from prior passing semantic review against NASA release page."
+  }
+}

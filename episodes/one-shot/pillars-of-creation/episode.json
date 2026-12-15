@@ -1,0 +1,20 @@
+{
+  "id": "one-shot-pillars-of-creation",
+  "series": "one-shot",
+  "createdAt": "2026-12-15T20:59:29.007Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "156961bc9511bac1",
+    "factcheckedPlan": "156961bc9511bac1",
+    "narration": "cd487a32229723c6",
+    "video": "9eff1ae0e959ecfe5efe53ee5e628b1c1b84e40aa596d4b9dfbe3247df9184b4"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-15T21:33:17.429Z",
+      "videoSha256": "9eff1ae0e959ecfe5efe53ee5e628b1c1b84e40aa596d4b9dfbe3247df9184b4"
+    }
+  ]
+}

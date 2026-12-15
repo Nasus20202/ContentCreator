@@ -1,0 +1,36 @@
+{
+  "assets": [
+    {
+      "id": "jupiter-portrait",
+      "kind": "image",
+      "file": "assets/jupiter-portrait.jpg",
+      "sha256": "6a4bb6bc21471fbc86e87a08b0ececcaea3db95260e6552890fc1b1b5355264a",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA04866/PIA04866~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA04866",
+        "title": "Cassini Jupiter Portrait",
+        "credit": "NASA / JPL / Space Science Institute",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:01:20.778Z"
+    },
+    {
+      "id": "jupiter-farewell",
+      "kind": "image",
+      "file": "assets/jupiter-farewell.jpg",
+      "sha256": "da069038ab48e1d0e6ce897717d536cd6643221b2a9ee1a162cc0267a25e8d52",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA03451/PIA03451~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA03451",
+        "title": "Cassini Farewell to Jupiter",
+        "credit": "NASA / JPL / University of Arizona",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-15T21:01:22.246Z"
+    }
+  ]
+}
