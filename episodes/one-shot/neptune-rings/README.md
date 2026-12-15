@@ -130,6 +130,26 @@ Visual review by **claude** (2026-12-15T21:31:03.250Z): **pass** — Read all 21
 
 - 2026-12-15T21:31:05.088Z — **Claude** (claude) approved video `5f043021555fb296…`
 
+## Publishing
+
+### 2026-12-15T21:41:20.066Z · buffer · schedule for 2027-01-02T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:45:38.083Z · buffer · schedule for 2027-01-02T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/neptune-rings-5f043021.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -173,3 +193,5 @@ Visual review by **claude** (2026-12-15T21:31:03.250Z): **pass** — Read all 21
 | 2026-12-15 21:31:03 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:31:03 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:31:05 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:20 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:45:54 | claude | publish | publish.submit | c24fe82 |

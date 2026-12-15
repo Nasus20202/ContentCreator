@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:09.071Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-20T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "8b0d6659fd9d98fe7c6ff939c24ba04d07082126ac0e07a6001db6a9b291b5da",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #asteroids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-20T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The asteroid belt is mostly empty space ☄️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The asteroid belt is mostly empty space ☄️\n\nThere are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #asteroids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-20T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The asteroid belt is mostly empty space ☄️\n\nThere are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network\nNASA Asteroid Facts\nNASA, Pioneer 10\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #asteroids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-20T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:42:03.363Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-20T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "8b0d6659fd9d98fe7c6ff939c24ba04d07082126ac0e07a6001db6a9b291b5da",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b43514db818070109966",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "There are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #asteroids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-20T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/asteroid-belt-8b0d6659.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The asteroid belt is mostly empty space ☄️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b4367444e4116f137d1a",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The asteroid belt is mostly empty space ☄️\n\nThere are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network: https://nightsky.jpl.nasa.gov/documents/808/ScaleAsteroidBelt.pdf\nNASA Asteroid Facts: https://science.nasa.gov/solar-system/asteroids/facts/\nNASA, Pioneer 10: https://www.nasa.gov/history/50-years-ago-pioneer-10-launches-to-explore-jupiter/\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #asteroids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-20T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/asteroid-belt-8b0d6659.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b4376d7526aeaf8d1acd",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The asteroid belt is mostly empty space ☄️\n\nThere are estimated to be 1.1 to 1.9 million asteroids larger than 1 km in the main belt, yet on average they're more than three times the Earth–Moon distance apart. A spacecraft has less than a one in a billion chance of hitting one by accident. Pioneer 10 crossed the belt in 1972–1973 unharmed.\n\nSources:\nNASA/JPL Night Sky Network\nNASA Asteroid Facts\nNASA, Pioneer 10\n\nImages: NASA / JPL / USGS (Gaspra), NASA / JPL-Caltech / UCLA / MPS / DLR / IDA (Vesta). Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #asteroids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-20T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/asteroid-belt-8b0d6659.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/asteroid-belt-8b0d6659.mp4"
+      }
+    }
+  ]
+}

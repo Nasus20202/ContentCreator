@@ -148,6 +148,26 @@ Visual review by **claude** (2026-12-15T21:22:26.345Z): **pass** — Read all 19
 
 - 2026-12-15T21:22:27.168Z — **Claude** (claude) approved video `b5c7ef75565f7319…`
 
+## Publishing
+
+### 2026-12-15T21:41:21.724Z · buffer · schedule for 2027-01-04T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:46:06.186Z · buffer · schedule for 2027-01-04T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/perihelion-speed-b5c7ef75.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -204,3 +224,5 @@ Visual review by **claude** (2026-12-15T21:22:26.345Z): **pass** — Read all 19
 | 2026-12-15 21:22:26 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:22:26 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:22:27 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:21 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:46:17 | claude | publish | publish.submit | c24fe82 |

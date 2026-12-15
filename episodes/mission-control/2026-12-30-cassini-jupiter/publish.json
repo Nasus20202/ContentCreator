@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:17.451Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-30T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "14fc1dea82ac09bfc9d386ded9f0692632a94372f1b66ca5debbe768a340970b",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.\n\n#space #nasa #spaceexploration #science #cassini #jupiter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-30T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐\n\nOn 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.\n\n#space #nasa #spaceexploration #science #cassini #jupiter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-30T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐\n\nOn 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status\nNASA Science, Mission Status\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.\n\n#space #nasa #spaceexploration #science #cassini #jupiter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-30T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:45:04.661Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-30T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "14fc1dea82ac09bfc9d386ded9f0692632a94372f1b66ca5debbe768a340970b",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "On 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.\n\n#space #nasa #spaceexploration #science #cassini #jupiter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-30T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-30-cassini-jupiter-14fc1dea.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐\n\nOn 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status: https://www.jpl.nasa.gov/news/cassini-mission-status/\nNASA Science, Mission Status: https://science.nasa.gov/missions/cassini/mission-status/\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.\n\n#space #nasa #spaceexploration #science #cassini #jupiter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-30T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-30-cassini-jupiter-14fc1dea.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐\n\nOn 30 December 2000, NASA's Cassini spacecraft made its closest approach to Jupiter, passing about 9.7 million kilometres away. Jupiter's gravity accelerated Cassini by about 2 kilometres per second, sending it on toward Saturn, which it reached in July 2004 for a planned four-year exploration of the planet and its moons. Cassini kept studying the Jupiter system for another three months after the flyby. This week marks 26 years since the flyby.\n\nSources:\nNASA Jet Propulsion Laboratory, Cassini Mission Status\nNASA Science, Mission Status\n\nImages: NASA/JPL/Space Science Institute (Jupiter portrait); NASA/JPL/University of Arizona (farewell crescent). Narration uses a synthetic voice.\n\n#space #nasa #spaceexploration #science #cassini #jupiter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-30T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-30-cassini-jupiter-14fc1dea.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-30-cassini-jupiter-14fc1dea.mp4"
+      }
+    }
+  ]
+}

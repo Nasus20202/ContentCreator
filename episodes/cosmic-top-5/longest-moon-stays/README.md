@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | cosmic-top-5-longest-moon-stays |
 | Series | cosmic-top-5 |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-07T19:35:39.672Z |
 | Location | — |
 | Window | — |
@@ -123,6 +123,26 @@ Visual review by **claude** (2026-12-07T19:51:51.802Z): **pass** — Checked all
 
 - 2026-12-07T19:51:52.645Z — **Claude** (claude) approved video `79888e764874b88c…`
 
+## Publishing
+
+### 2026-12-15T21:41:10.725Z · buffer · schedule for 2026-12-22T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:42:30.346Z · buffer · schedule for 2026-12-22T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/longest-moon-stays-79888e76.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b45614db81807010a142 |  |
+| tiktok | submitted | 6b21b45746f727e241b4ab08 |  |
+| instagram | submitted | 6b21b457f937fbcbddc90fc8 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -169,3 +189,6 @@ Visual review by **claude** (2026-12-07T19:51:51.802Z): **pass** — Checked all
 | 2026-12-07 19:51:51 | claude | qa | qa.review | cf025fc |
 | 2026-12-07 19:51:51 | claude | qa-passed | stage.advance | cf025fc |
 | 2026-12-07 19:51:52 | claude | approved | stage.advance | cf025fc |
+| 2026-12-15 21:41:10 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:42:47 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:42:47 | claude | published | stage.advance | c24fe82 |

@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:09.892Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-21T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "20b66cf3539b46ee498f08843accb5cdd5da14744e98ce9a20945ac2a40f689e",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #solstice #wintersolstice",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-21T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Today's noon shadow was the longest of the year ☀️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Today's noon shadow was the longest of the year ☀️\n\n21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #solstice #wintersolstice",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-21T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Today's noon shadow was the longest of the year ☀️\n\n21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #solstice #wintersolstice",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-21T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:42:16.442Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-21T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "20b66cf3539b46ee498f08843accb5cdd5da14744e98ce9a20945ac2a40f689e",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b4447444e4116f13812c",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #solstice #wintersolstice",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-21T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/solstice-shadow-eu-central-20b66cf3.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Today's noon shadow was the longest of the year ☀️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b4446d7526aeaf8d276d",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Today's noon shadow was the longest of the year ☀️\n\n21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #solstice #wintersolstice",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-21T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/solstice-shadow-eu-central-20b66cf3.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b4456d7526aeaf8d2775",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Today's noon shadow was the longest of the year ☀️\n\n21 December 2026, central Europe (50°N, 15°E): the noon Sun is only about 17° high (63° in June), so a 1.7 m person casts a shadow about 5.7 m long, roughly seven times the June one (0.85 m). The Sun is up 8 h 4 min, against 16 h 22 min in June. The solstice is at 21:50 CET (20:50 UTC).\n\nPositions computed with astronomy-engine; flat ground assumed. Image: NASA (Apollo 17, December 1972). Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #solstice #wintersolstice",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-21T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/solstice-shadow-eu-central-20b66cf3.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/solstice-shadow-eu-central-20b66cf3.mp4"
+      }
+    }
+  ]
+}

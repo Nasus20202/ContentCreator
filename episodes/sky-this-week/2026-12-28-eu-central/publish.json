@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:13.232Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-25T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "a59edade138ef2a22b143e1767b7e6322def3cd18c4d5abcfeae0b7cfdc7cee3",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.\n\n#astronomy #stargazing #nightsky #space #mars #venus #quadrantids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-25T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Moon meets Mars before dawn on Monday 🌕♂️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Moon meets Mars before dawn on Monday 🌕♂️\n\nOn Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.\n\n#astronomy #stargazing #nightsky #space #mars #venus #quadrantids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-25T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Moon meets Mars before dawn on Monday 🌕♂️\n\nOn Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.\n\n#astronomy #stargazing #nightsky #space #mars #venus #quadrantids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-25T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:43:26.584Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-25T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "a59edade138ef2a22b143e1767b7e6322def3cd18c4d5abcfeae0b7cfdc7cee3",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b489f937fbcbddc918a9",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "On Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.\n\n#astronomy #stargazing #nightsky #space #mars #venus #quadrantids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-25T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-28-eu-central-a59edade.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Moon meets Mars before dawn on Monday 🌕♂️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b48a14db81807010ab9b",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Moon meets Mars before dawn on Monday 🌕♂️\n\nOn Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.\n\n#astronomy #stargazing #nightsky #space #mars #venus #quadrantids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-25T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-28-eu-central-a59edade.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b48af937fbcbddc918ac",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Moon meets Mars before dawn on Monday 🌕♂️\n\nOn Monday 28 December before dawn, the Moon passes 5.6° from Mars, high in the south-east in the small hours, easy to pick out with the naked eye; the Moon is 73% lit at closest approach. On Sunday 3 January Venus reaches its greatest morning elongation, sitting 47° from the Sun low in the south-east before dawn. The Quadrantids meteor shower peaks on the night of 3-4 January.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.\n\n#astronomy #stargazing #nightsky #space #mars #venus #quadrantids",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-25T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-28-eu-central-a59edade.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-28-eu-central-a59edade.mp4"
+      }
+    }
+  ]
+}

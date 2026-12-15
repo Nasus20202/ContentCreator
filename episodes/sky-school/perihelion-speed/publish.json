@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:21.724Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2027-01-04T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "b5c7ef75565f7319efddd6653ff3776da839edb6e1445b15ffdcf0f87b270a07",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.\n\n#astronomy #space #science #skyschool #earth #perihelion",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-04T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Earth just hit its fastest point of the year 🚀",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Earth just hit its fastest point of the year 🚀\n\nEarth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.\n\n#astronomy #space #science #skyschool #earth #perihelion",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-04T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Earth just hit its fastest point of the year 🚀\n\nEarth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet\nNASA NSSDCA Earth Fact Sheet\nNASA Space Place, What Causes the Seasons?\n\nNarration uses a synthetic voice.\n\n#astronomy #space #science #skyschool #earth #perihelion",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-04T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:46:06.186Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2027-01-04T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "b5c7ef75565f7319efddd6653ff3776da839edb6e1445b15ffdcf0f87b270a07",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Earth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.\n\n#astronomy #space #science #skyschool #earth #perihelion",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-04T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/perihelion-speed-b5c7ef75.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Earth just hit its fastest point of the year 🚀",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Earth just hit its fastest point of the year 🚀\n\nEarth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA Space Place, What Causes the Seasons?: https://spaceplace.nasa.gov/seasons/en/\n\nNarration uses a synthetic voice.\n\n#astronomy #space #science #skyschool #earth #perihelion",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-04T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/perihelion-speed-b5c7ef75.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Earth just hit its fastest point of the year 🚀\n\nEarth reached perihelion on 3 January 2027, 147.1 million km from the Sun, and its orbital speed there is about 30.3 km/s. At aphelion on 5 July 2027 (152.1 million km) it is about 29.3 km/s — a difference of only about 1 km/s. Seasons come from Earth's 23.44° axial tilt, not distance, so the southern hemisphere has summer in January while the north has winter.\n\nSpeeds computed with the vis-viva equation v = sqrt(GM(2/r − 1/a)), using GM for the Sun (132712 ×10^6 km³/s²) and Earth's semimajor axis (149.598 million km) from the NASA fact sheets; perihelion/aphelion distances computed with astronomy-engine.\n\nSources:\nNASA NSSDCA Sun Fact Sheet\nNASA NSSDCA Earth Fact Sheet\nNASA Space Place, What Causes the Seasons?\n\nNarration uses a synthetic voice.\n\n#astronomy #space #science #skyschool #earth #perihelion",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-04T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/perihelion-speed-b5c7ef75.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/perihelion-speed-b5c7ef75.mp4"
+      }
+    }
+  ]
+}

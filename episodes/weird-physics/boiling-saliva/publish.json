@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:12.391Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-24T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "68c947fdeaa2ccb48263194f4280021b1661d5342ba028fff7b09b5f9efa3815",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #pressure",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-24T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "19 km up, your saliva boils at body temperature 🌡️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "19 km up, your saliva boils at body temperature 🌡️\n\nWater boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #pressure",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-24T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "19 km up, your saliva boils at body temperature 🌡️\n\nWater boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude\nNASA, Why Do We Really Need Pressure Suits?\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #pressure",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-24T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:43:10.026Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-24T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "68c947fdeaa2ccb48263194f4280021b1661d5342ba028fff7b09b5f9efa3815",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b47c14db81807010a884",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Water boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #pressure",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-24T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/boiling-saliva-68c947fd.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "19 km up, your saliva boils at body temperature 🌡️",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b47c46f727e241b4aff1",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "19 km up, your saliva boils at body temperature 🌡️\n\nWater boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude: https://www.nasa.gov/wp-content/uploads/2023/03/dressing-for-altitude-ebook-tagged.pdf\nNASA, Why Do We Really Need Pressure Suits?: https://www.nasa.gov/wp-content/uploads/2023/05/dressing-for-altitude-nov-2017.pdf\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #pressure",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-24T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/boiling-saliva-68c947fd.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b47d14db81807010a886",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "19 km up, your saliva boils at body temperature 🌡️\n\nWater boils at 100 °C at sea level, but the boiling point falls with air pressure. Around 19 km (the Armstrong line) it reaches body temperature, about 37 °C: saliva and tears boil, while blood inside the body does not. In 1965 a NASA test subject exposed to near vacuum in a leaking suit stayed conscious for about 14 seconds and was repressurised in time.\n\nSources:\nNASA, Dressing for Altitude\nNASA, Why Do We Really Need Pressure Suits?\n\nImages: NASA / AFRC (ER-2), NASA / JSC (test chamber). Narration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #pressure",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-24T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/boiling-saliva-68c947fd.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/boiling-saliva-68c947fd.mp4"
+      }
+    }
+  ]
+}

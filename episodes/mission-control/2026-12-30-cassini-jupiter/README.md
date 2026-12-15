@@ -123,6 +123,26 @@ Visual review by **claude** (2026-12-15T21:07:51.688Z): **pass** — Read all 21
 
 - 2026-12-15T21:07:52.971Z — **Claude** (claude) approved video `14fc1dea82ac09bf…`
 
+## Publishing
+
+### 2026-12-15T21:41:17.451Z · buffer · schedule for 2026-12-30T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:45:04.661Z · buffer · schedule for 2026-12-30T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-30-cassini-jupiter-14fc1dea.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -157,3 +177,5 @@ Visual review by **claude** (2026-12-15T21:07:51.688Z): **pass** — Read all 21
 | 2026-12-15 21:07:51 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:07:51 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:07:52 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:17 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:45:18 | claude | publish | publish.submit | c24fe82 |

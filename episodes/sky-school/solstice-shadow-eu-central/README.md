@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | sky-school-solstice-shadow-eu-central |
 | Series | sky-school |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-07T19:35:38.901Z |
 | Location | central Europe (50°, 15°, Europe/Warsaw) |
 | Window | — |
@@ -108,6 +108,26 @@ Visual review by **claude** (2026-12-07T19:51:50.140Z): **pass** — Checked all
 
 - 2026-12-07T19:51:50.956Z — **Claude** (claude) approved video `20b66cf3539b46ee…`
 
+## Publishing
+
+### 2026-12-15T21:41:09.892Z · buffer · schedule for 2026-12-21T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:42:16.442Z · buffer · schedule for 2026-12-21T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/solstice-shadow-eu-central-20b66cf3.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b4447444e4116f13812c |  |
+| tiktok | submitted | 6b21b4446d7526aeaf8d276d |  |
+| instagram | submitted | 6b21b4456d7526aeaf8d2775 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -140,3 +160,6 @@ Visual review by **claude** (2026-12-07T19:51:50.140Z): **pass** — Checked all
 | 2026-12-07 19:51:50 | claude | qa | qa.review | cf025fc |
 | 2026-12-07 19:51:50 | claude | qa-passed | stage.advance | cf025fc |
 | 2026-12-07 19:51:50 | claude | approved | stage.advance | cf025fc |
+| 2026-12-15 21:41:09 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:42:29 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:42:29 | claude | published | stage.advance | c24fe82 |

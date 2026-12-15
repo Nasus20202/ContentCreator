@@ -158,6 +158,26 @@ Visual review by **claude** (2026-12-15T21:38:05.497Z): **pass** — Read all fr
 
 - 2026-12-15T21:38:06.311Z — **Claude** (claude) approved video `8025b510e34477ac…`
 
+## Publishing
+
+### 2026-12-15T21:41:16.620Z · buffer · schedule for 2026-12-29T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:44:47.224Z · buffer · schedule for 2026-12-29T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/hottest-planets-8025b510.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -213,3 +233,5 @@ Visual review by **claude** (2026-12-15T21:38:05.497Z): **pass** — Read all fr
 | 2026-12-15 21:38:05 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:38:05 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:38:06 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:16 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:45:03 | claude | publish | publish.submit | c24fe82 |

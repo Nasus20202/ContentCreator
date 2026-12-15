@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | mission-control-2026-12-24-apollo-8-orbit |
 | Series | mission-control |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:28.215Z |
 | Location | — |
 | Window | — |
@@ -131,6 +131,26 @@ Visual review by **claude** (2026-12-15T21:08:07.069Z): **pass** — Read all 21
 
 - 2026-12-15T21:08:08.786Z — **Claude** (claude) approved video `11bcc96651a505a9…`
 
+## Publishing
+
+### 2026-12-15T21:41:11.553Z · buffer · schedule for 2026-12-23T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:42:48.854Z · buffer · schedule for 2026-12-23T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-24-apollo-8-orbit-11bcc966.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b46bf937fbcbddc912bf |  |
+| tiktok | submitted | 6b21b46c14db81807010a71e |  |
+| instagram | submitted | 6b21b46d46f727e241b4aca4 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -166,3 +186,6 @@ Visual review by **claude** (2026-12-15T21:08:07.069Z): **pass** — Read all 21
 | 2026-12-15 21:08:07 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:08:07 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:08:08 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:11 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:43:09 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:43:09 | claude | published | stage.advance | c24fe82 |

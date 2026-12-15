@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:20.876Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2027-01-03T15:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "935a44408cd7b5848d67e88e45dd4f0a9ae0f3ecd9e013edf31ec08183ed595a",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.\n\n#quadrantids #tonight #meteorshower #stargazing #nightsky",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-03T15:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Tonight: the Quadrantids, best before dawn Monday 🌠",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Tonight: the Quadrantids, best before dawn Monday 🌠\n\nThe Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.\n\n#quadrantids #tonight #meteorshower #stargazing #nightsky",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-03T15:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Tonight: the Quadrantids, best before dawn Monday 🌠\n\nThe Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.\n\n#quadrantids #tonight #meteorshower #stargazing #nightsky",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-03T15:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:45:55.383Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2027-01-03T15:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "935a44408cd7b5848d67e88e45dd4f0a9ae0f3ecd9e013edf31ec08183ed595a",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "The Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.\n\n#quadrantids #tonight #meteorshower #stargazing #nightsky",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-03T15:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-tonight/2027-01-04-eu-central-935a4440.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Tonight: the Quadrantids, best before dawn Monday 🌠",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Tonight: the Quadrantids, best before dawn Monday 🌠\n\nThe Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.\n\n#quadrantids #tonight #meteorshower #stargazing #nightsky",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-03T15:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-tonight/2027-01-04-eu-central-935a4440.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Tonight: the Quadrantids, best before dawn Monday 🌠\n\nThe Quadrantids are at their best on the night of 3 into 4 January 2027. Their radiant in Bootes climbs in the east, about 70° up before dawn on Monday 4 January. Around 80 meteors an hour is the perfect-sky peak rate (ZHR) — expect only a fraction of that. The Moon is only about 12% lit and low, so it barely interferes.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine; meteor rates from the International Meteor Organization. Narration uses a synthetic voice.\n\n#quadrantids #tonight #meteorshower #stargazing #nightsky",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2027-01-03T15:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-tonight/2027-01-04-eu-central-935a4440.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-tonight/2027-01-04-eu-central-935a4440.mp4"
+      }
+    }
+  ]
+}

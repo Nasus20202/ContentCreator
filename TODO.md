@@ -28,21 +28,16 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
-- 15–17 Dec submitted 2026-12-07 (17:00 UTC), so the queue runs to 17 Dec.
-- Full from 5 to 14 Dec on all three platforms (30 posts, checked in Buffer 2026-12-04), 17:00 UTC except Sky Tonight
-  Geminids (Sun 13 Dec, 15:00 UTC). Geminids radiant, Sky This Week Dec 14 and Sky Tonight are the original renders,
-  published with `--cover-at 1`.
-- [ ] **Fill 18 Dec onward** as slots free up. Next: Sky This Week Dec 21 goes on Fri 18 Dec (schedule from 8 Dec).
-- [ ] **Approved, waiting for the 10-day window:** Sky This Week Dec 21 (Fri 18 Dec), Sky This Week Jan 4 (Fri 1 Jan),
-      Mars opposition (Mon 15 Feb, needs a re-render and new approval). Publish older renders with `--cover-at 1`.
-- [ ] **Approved, not yet in Buffer** (schedule 17:00 UTC as slots free up): One Shot Earthrise (Sat 19 Dec), Wrong
-      About Space asteroid belt (Sun 20), Sky School solstice shadow (Mon 21, date-bound), Cosmic Top 5 Moon stays
-      (Tue 22), Weird Physics boiling saliva (Thu 24), Mission Control Apollo 8 orbit insertion eve (Wed 23),
-      Sky This Week Dec 28 (Fri 25), One Shot Pillars (Sat 26), Wrong About Space moon phases (Sun 27),
+- Queue submitted 2026-12-15 through Fri 25 Dec (Sky This Week Dec 28), 17:00 UTC: the Dec 15–17 posts from
+  2026-12-07 plus eight more on 2026-12-15 fill all 10 scheduled slots per channel. Buffer refused every attempt
+  from Sat 26 Dec on ("Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.").
+- [ ] **Schedule the remaining approved videos as slots free up** (one per day as the queue drains; their videos
+      are already hosted in the assets repo): One Shot Pillars (Sat 26 Dec), Wrong About Space moon phases (Sun 27),
       Sky School winter constellations (Mon 28), Cosmic Top 5 hottest planets (Tue 29), Mission Control Cassini
-      Jupiter flyby (Wed 30), Weird Physics black-hole sizes (Thu 31), One Shot Neptune rings (Sat 2 Jan),
-      Sky Tonight Quadrantids (Sun 3 Jan, 15:00 UTC), Sky School perihelion speed (Mon 4 Jan). Produced and
-      Claude-approved 2026-12-15; the queue then runs to 4 Jan.
+      Jupiter flyby (Wed 30), Weird Physics black-hole sizes (Thu 31), Sky This Week Jan 4 (Fri 1 Jan), One Shot
+      Neptune rings (Sat 2 Jan), Sky Tonight Quadrantids (Sun 3 Jan, 15:00 UTC), Sky School perihelion speed
+      (Mon 4 Jan) — all 17:00 UTC unless stated. Publish older renders with `--cover-at 1`.
+- [ ] **Mars opposition** (Mon 15 Feb) still needs a re-render and new approval before it can be queued.
 - [ ] **Produce from Tue 5 Jan onward** when the next batch is planned (Sky This Week Jan 11 goes out Fri 8 Jan).
 - [ ] **Record metrics** for the posts that have gone out (`cc metrics add`).
 
@@ -63,6 +58,8 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Done
 
+- [x] 2026-12-15 Queued eight approved videos in Buffer for 18–25 Dec (all three platforms); attempts for
+      26 Dec–4 Jan failed on Buffer's 10-posts-per-channel limit and stay approved, to schedule as slots free up.
 - [x] 2026-12-15 Planned the 23 Dec–4 Jan slate (channel decision) and produced + Claude-approved eleven episodes
       filling every slot to 4 Jan (Mission Control Apollo 8 eve 23 Dec and Cassini Jupiter flyby 30 Dec replace the
       news-bound slot: no primary-source launch was confirmed for either date). Not scheduled in Buffer.

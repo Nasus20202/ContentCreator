@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | sky-this-week-2026-12-28-eu-central |
 | Series | sky-this-week |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:57:35.672Z |
 | Location | central Europe (50°, 15°, Europe/Warsaw) |
 | Window | 2026-12-27T23:00:00.000Z → 2027-01-03T23:00:00.000Z |
@@ -123,6 +123,26 @@ Visual review by **claude** (2026-12-15T21:22:19.651Z): **pass** — Read all 20
 
 - 2026-12-15T21:22:20.466Z — **Claude** (claude) approved video `a59edade138ef2a2…`
 
+## Publishing
+
+### 2026-12-15T21:41:13.232Z · buffer · schedule for 2026-12-25T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:43:26.584Z · buffer · schedule for 2026-12-25T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-28-eu-central-a59edade.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b489f937fbcbddc918a9 |  |
+| tiktok | submitted | 6b21b48a14db81807010ab9b |  |
+| instagram | submitted | 6b21b48af937fbcbddc918ac |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -155,3 +175,6 @@ Visual review by **claude** (2026-12-15T21:22:19.651Z): **pass** — Read all 20
 | 2026-12-15 21:22:19 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:22:19 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:22:20 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:13 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:43:39 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:43:39 | claude | published | stage.advance | c24fe82 |

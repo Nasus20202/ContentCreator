@@ -126,6 +126,26 @@ Visual review by **claude** (2026-12-15T21:33:16.545Z): **pass** — Read all 23
 
 - 2026-12-15T21:33:17.429Z — **Claude** (claude) approved video `9eff1ae0e959ecfe…`
 
+## Publishing
+
+### 2026-12-15T21:41:14.123Z · buffer · schedule for 2026-12-26T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:43:39.983Z · buffer · schedule for 2026-12-26T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -165,3 +185,5 @@ Visual review by **claude** (2026-12-15T21:33:16.545Z): **pass** — Read all 23
 | 2026-12-15 21:33:16 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:33:16 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:33:17 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:14 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:44:12 | claude | publish | publish.submit | c24fe82 |

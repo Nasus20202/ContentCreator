@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | one-shot-earthrise |
 | Series | one-shot |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-07T19:35:37.347Z |
 | Location | — |
 | Window | — |
@@ -119,6 +119,26 @@ Visual review by **claude** (2026-12-07T19:51:46.807Z): **pass** — Checked all
 
 - 2026-12-07T19:51:47.641Z — **Claude** (claude) approved video `fbf01db90b823623…`
 
+## Publishing
+
+### 2026-12-15T21:41:08.251Z · buffer · schedule for 2026-12-19T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:41:51.472Z · buffer · schedule for 2026-12-19T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/earthrise-fbf01db9.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b4284ab589fa965e45e0 |  |
+| tiktok | submitted | 6b21b42914db818070108e8d |  |
+| instagram | submitted | 6b21b42a6d7526aeaf8d19fc |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -169,3 +189,6 @@ Visual review by **claude** (2026-12-07T19:51:46.807Z): **pass** — Checked all
 | 2026-12-07 19:51:46 | claude | qa | qa.review | cf025fc |
 | 2026-12-07 19:51:46 | claude | qa-passed | stage.advance | cf025fc |
 | 2026-12-07 19:51:47 | claude | approved | stage.advance | cf025fc |
+| 2026-12-15 21:41:08 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:42:02 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:42:02 | claude | published | stage.advance | c24fe82 |

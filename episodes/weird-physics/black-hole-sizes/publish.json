@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:18.311Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-31T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "6e061d41c47ed0bb3dc7af047a249fa63b57cd33329ac5d392c9a3d9db6ab0e6",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #blackhole",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-31T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 900
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍\n\nShrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #blackhole",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-31T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 900
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍\n\nShrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet\nNASA NSSDCA Earth Fact Sheet\nNASA NSSDCA Jupiter Fact Sheet\nNASA NSSDCA Sun Fact Sheet\n\nNarration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #blackhole",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-31T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 900
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:45:19.129Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-31T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "6e061d41c47ed0bb3dc7af047a249fa63b57cd33329ac5d392c9a3d9db6ab0e6",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Shrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #blackhole",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-31T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/black-hole-sizes-6e061d41.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 900
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍\n\nShrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html\nNASA NSSDCA Earth Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html\nNASA NSSDCA Jupiter Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html\nNASA NSSDCA Sun Fact Sheet: https://nssdc.gsfc.nasa.gov/planetary/factsheet/sunfact.html\n\nNarration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #blackhole",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-31T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/black-hole-sizes-6e061d41.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 900
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍\n\nShrink a body keeping its mass unchanged until the escape velocity at its surface reaches the speed of light, and you get its Schwarzschild radius. Computed with r = 2GM/c² from NASA's fact-sheet GM values — Moon 0.00490, Earth 0.39860, Jupiter 126.687 and Sun 132,712 (in NASA's tabulated units) — the radii are about 0.11 mm for the Moon, 9 mm for Earth, 2.8 m for Jupiter and 3 km for the Sun. The radius grows in step with the mass. The chart uses a log scale.\n\nSources:\nNASA NSSDCA Moon Fact Sheet\nNASA NSSDCA Earth Fact Sheet\nNASA NSSDCA Jupiter Fact Sheet\nNASA NSSDCA Sun Fact Sheet\n\nNarration uses a synthetic voice.\n\n#physics #science #space #weirdphysics #blackhole",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-31T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/black-hole-sizes-6e061d41.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 900
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/black-hole-sizes-6e061d41.mp4"
+      }
+    }
+  ]
+}

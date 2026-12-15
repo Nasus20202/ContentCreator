@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:16.620Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-29T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "8025b510e34477ac568eacabb6e5c727689e322a41c456206a754ccbdb073eeb",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-29T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The 5 hottest planets: the closest to the Sun isn't #1 🔥",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The 5 hottest planets: the closest to the Sun isn't #1 🔥\n\nRanked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-29T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The 5 hottest planets: the closest to the Sun isn't #1 🔥\n\nRanked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets\nNASA Science, Venus: Facts\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-29T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:44:47.224Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-29T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "8025b510e34477ac568eacabb6e5c727689e322a41c456206a754ccbdb073eeb",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Ranked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-29T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/hottest-planets-8025b510.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "The 5 hottest planets: the closest to the Sun isn't #1 🔥",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "The 5 hottest planets: the closest to the Sun isn't #1 🔥\n\nRanked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets: https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/mercuryfact.html https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html\nNASA Science, Venus: Facts: https://science.nasa.gov/venus/venus-facts/\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-29T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/hottest-planets-8025b510.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "The 5 hottest planets: the closest to the Sun isn't #1 🔥\n\nRanked by mean surface temperature (Jupiter measured at 1 bar, as it has no solid surface):\n#5 Jupiter: -108 degrees Celsius at 1 bar\n#4 Mars: -59 degrees Celsius\n#3 Earth: 15 degrees Celsius\n#2 Mercury: 167 degrees Celsius\n#1 Venus: 464 degrees Celsius — its thick atmosphere traps heat, beating Mercury by about 297 degrees despite Mercury being closer to the Sun.\n\nSources:\nNASA NSSDCA fact sheets\nNASA Science, Venus: Facts\n\nImages: NASA / JPL, NASA / JPL / STScI, NASA / JSC. Narration uses a synthetic voice.\n\n#space #astronomy #science #top5 #planets #venus",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-29T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/hottest-planets-8025b510.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/hottest-planets-8025b510.mp4"
+      }
+    }
+  ]
+}

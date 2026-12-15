@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:15.788Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-28T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "abcde169953b7196487c71aca9cadb5142813286ebe65ecae6dc4946c3adddb7",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #orion #winter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-28T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Why Orion owns the winter sky — we moved, not the stars ✨",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Why Orion owns the winter sky — we moved, not the stars ✨\n\nIn the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #orion #winter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-28T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Why Orion owns the winter sky — we moved, not the stars ✨\n\nIn the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?\nNASA, Discovering the Universe Through the Constellation Orion\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #orion #winter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-28T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:44:24.563Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-28T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "abcde169953b7196487c71aca9cadb5142813286ebe65ecae6dc4946c3adddb7",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "In the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #orion #winter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-28T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/winter-constellations-abcde169.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Why Orion owns the winter sky — we moved, not the stars ✨",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Why Orion owns the winter sky — we moved, not the stars ✨\n\nIn the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?: https://spaceplace.nasa.gov/years-on-other-planets/en\nNASA, Discovering the Universe Through the Constellation Orion: https://science.nasa.gov/universe/discovering-the-universe-through-the-constellation-orion/\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #orion #winter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-28T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/winter-constellations-abcde169.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Why Orion owns the winter sky — we moved, not the stars ✨\n\nIn the Northern Hemisphere in January, Orion dominates the evening sky. In July those same stars are in the daytime sky. Earth takes about 365 days to orbit the Sun once, so six months later we are on the opposite side and night faces opposite stars. Computed for central Europe (50°N, 15°E): on 15 January Orion is up in the south-east in the evening; on 15 July in the evening it is below the horizon in the daytime direction.\n\nSources:\nNASA Space Place, How Long is a Year on Other Planets?\nNASA, Discovering the Universe Through the Constellation Orion\n\nSky positions computed with astronomy-engine for central Europe. Narration uses a synthetic voice.\n\n#astronomy #space #science #nightsky #orion #winter",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-28T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/winter-constellations-abcde169.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/winter-constellations-abcde169.mp4"
+      }
+    }
+  ]
+}

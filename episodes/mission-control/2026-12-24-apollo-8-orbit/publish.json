@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:11.553Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-23T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "11bcc96651a505a96097fdc03000de80948a60c1eac603c7d6de3b3ff0797884",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.\n\n#space #nasa #apollo8 #spaceexploration #science #moon",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-23T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕\n\nTomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.\n\n#space #nasa #apollo8 #spaceexploration #science #moon",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-23T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕\n\nTomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8\nNASA History, Apollo 8 in Lunar Orbit\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.\n\n#space #nasa #apollo8 #spaceexploration #science #moon",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-23T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:42:48.854Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-23T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "11bcc96651a505a96097fdc03000de80948a60c1eac603c7d6de3b3ff0797884",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b46bf937fbcbddc912bf",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Tomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.\n\n#space #nasa #apollo8 #spaceexploration #science #moon",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-23T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-24-apollo-8-orbit-11bcc966.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b46c14db81807010a71e",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕\n\nTomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8: https://www.nasa.gov/mission/apollo-8/\nNASA History, Apollo 8 in Lunar Orbit: https://www.nasa.gov/history/50-years-ago-apollo-8-in-lunar-orbit/\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.\n\n#space #nasa #apollo8 #spaceexploration #science #moon",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-23T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-24-apollo-8-orbit-11bcc966.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "submitted",
+          "postId": "6b21b46d46f727e241b4aca4",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕\n\nTomorrow, 24 December, is 58 years since Apollo 8's lunar orbit insertion burn on Christmas Eve 1968. The crew — Frank Borman, Jim Lovell and Bill Anders — had launched on 21 December. Behind the lunar far side, out of radio contact, the engine had to burn for just over four minutes at 09:59 UTC, unseen. Mission Control waited 32 minutes 37 seconds for the signal to return; if the engine had not fired, Apollo 8 would already have been heading home. The signal returned, and Lovell called Houston: 'Burn complete.' Apollo 8 was in an orbit 70 by 193 miles above the Moon, and stayed in lunar orbit for 20 hours.\n\nSources:\nNASA, Apollo 8\nNASA History, Apollo 8 in Lunar Orbit\n\nImages: NASA/JSC (Apollo 8 launch, S68-56001; lunar far side, AS08-14-2431; near-full Moon, AS08-14-2506). Narration uses a synthetic voice.\n\n#space #nasa #apollo8 #spaceexploration #science #moon",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-23T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-24-apollo-8-orbit-11bcc966.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-24-apollo-8-orbit-11bcc966.mp4"
+      }
+    }
+  ]
+}

@@ -109,6 +109,26 @@ Visual review by **claude** (2026-12-15T21:08:47.218Z): **pass** — Read all 10
 
 - 2026-12-15T21:08:50.534Z — **Claude** (claude) approved video `935a44408cd7b584…`
 
+## Publishing
+
+### 2026-12-15T21:41:20.876Z · buffer · schedule for 2027-01-03T15:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:45:55.383Z · buffer · schedule for 2027-01-03T15:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-tonight/2027-01-04-eu-central-935a4440.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -134,3 +154,5 @@ Visual review by **claude** (2026-12-15T21:08:47.218Z): **pass** — Read all 10
 | 2026-12-15 21:08:47 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:08:47 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:08:50 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:20 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:46:05 | claude | publish | publish.submit | c24fe82 |

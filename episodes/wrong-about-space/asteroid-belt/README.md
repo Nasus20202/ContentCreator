@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | wrong-about-space-asteroid-belt |
 | Series | wrong-about-space |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-07T19:35:38.137Z |
 | Location | — |
 | Window | — |
@@ -121,6 +121,26 @@ Visual review by **claude** (2026-12-07T19:51:48.485Z): **pass** — Checked all
 
 - 2026-12-07T19:51:49.323Z — **Claude** (claude) approved video `8b0d6659fd9d98fe…`
 
+## Publishing
+
+### 2026-12-15T21:41:09.071Z · buffer · schedule for 2026-12-20T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:42:03.363Z · buffer · schedule for 2026-12-20T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/asteroid-belt-8b0d6659.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b43514db818070109966 |  |
+| tiktok | submitted | 6b21b4367444e4116f137d1a |  |
+| instagram | submitted | 6b21b4376d7526aeaf8d1acd |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -163,3 +183,6 @@ Visual review by **claude** (2026-12-07T19:51:48.485Z): **pass** — Checked all
 | 2026-12-07 19:51:48 | claude | qa | qa.review | cf025fc |
 | 2026-12-07 19:51:48 | claude | qa-passed | stage.advance | cf025fc |
 | 2026-12-07 19:51:49 | claude | approved | stage.advance | cf025fc |
+| 2026-12-15 21:41:09 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:42:15 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:42:15 | claude | published | stage.advance | c24fe82 |

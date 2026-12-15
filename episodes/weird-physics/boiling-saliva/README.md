@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | weird-physics-boiling-saliva |
 | Series | weird-physics |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-07T19:35:40.457Z |
 | Location | — |
 | Window | — |
@@ -115,6 +115,26 @@ Visual review by **claude** (2026-12-07T19:51:53.440Z): **pass** — Checked all
 
 - 2026-12-07T19:51:54.265Z — **Claude** (claude) approved video `68c947fdeaa2ccb4…`
 
+## Publishing
+
+### 2026-12-15T21:41:12.391Z · buffer · schedule for 2026-12-24T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:43:10.026Z · buffer · schedule for 2026-12-24T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/boiling-saliva-68c947fd.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b47c14db81807010a884 |  |
+| tiktok | submitted | 6b21b47c46f727e241b4aff1 |  |
+| instagram | submitted | 6b21b47d14db81807010a886 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -148,3 +168,6 @@ Visual review by **claude** (2026-12-07T19:51:53.440Z): **pass** — Checked all
 | 2026-12-07 19:51:53 | claude | qa | qa.review | cf025fc |
 | 2026-12-07 19:51:53 | claude | qa-passed | stage.advance | cf025fc |
 | 2026-12-07 19:51:54 | claude | approved | stage.advance | cf025fc |
+| 2026-12-15 21:41:12 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:43:25 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:43:25 | claude | published | stage.advance | c24fe82 |

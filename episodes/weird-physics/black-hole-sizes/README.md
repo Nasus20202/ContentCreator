@@ -139,6 +139,26 @@ Visual review by **claude** (2026-12-15T21:21:17.017Z): **pass** — Read all fr
 
 - 2026-12-15T21:21:19.177Z — **Claude** (claude) approved video `6e061d41c47ed0bb…`
 
+## Publishing
+
+### 2026-12-15T21:41:18.311Z · buffer · schedule for 2026-12-31T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:45:19.129Z · buffer · schedule for 2026-12-31T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/black-hole-sizes-6e061d41.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -194,3 +214,5 @@ Visual review by **claude** (2026-12-15T21:21:17.017Z): **pass** — Read all fr
 | 2026-12-15 21:21:17 | claude | qa | qa.review | 173381d |
 | 2026-12-15 21:21:17 | claude | qa-passed | stage.advance | 173381d |
 | 2026-12-15 21:21:19 | claude | approved | stage.advance | 173381d |
+| 2026-12-15 21:41:18 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:45:32 | claude | publish | publish.submit | c24fe82 |

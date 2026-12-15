@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | sky-this-week-2026-12-21-eu-central |
 | Series | sky-this-week |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-11-12T10:01:28.022Z |
 | Location | central Europe (50°, 15°, Europe/Warsaw) |
 | Window | 2026-12-20T23:00:00.000Z → 2026-12-27T23:00:00.000Z |
@@ -138,6 +138,32 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-th
 | youtube | deleted | 6af8efd4b9a106584c76bffe |  |
 | tiktok | deleted | 6af8efd5918fe79d2eae1eb3 |  |
 | instagram | deleted | 6af8efd6e5a113497ab4baaa |  |
+
+### 2026-12-15T21:40:50.646Z · buffer · schedule for 2027-01-04T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:41:07.391Z · buffer · schedule for 2026-12-18T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-15T21:41:45.731Z · buffer · schedule for 2026-12-18T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-21-eu-central-7977963a.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b21b41d46f727e241b49416 |  |
+| tiktok | submitted | 6b21b41d14db818070108d70 |  |
+| instagram | submitted | 6b21b41e4ab589fa965e451e |  |
 
 ## Event log
 
@@ -272,3 +298,7 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-th
 | 2026-11-15 00:33:44 | claude | publish | publish.unschedule | 7613fe4 |
 | 2026-11-15 08:41:28 | claude | published | episode.rename | 0d80a88 |
 | 2026-12-07 19:54:52 | claude | approved | stage.regress | 09c4436 |
+| 2026-12-15 21:40:50 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:41:07 | claude | publish | publish.dry-run | c24fe82 |
+| 2026-12-15 21:41:50 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-15 21:41:50 | claude | published | stage.advance | c24fe82 |

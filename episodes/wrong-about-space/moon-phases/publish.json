@@ -1,0 +1,222 @@
+{
+  "attempts": [
+    {
+      "at": "2026-12-15T21:41:14.946Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-27T17:00:00.000Z",
+      "dryRun": true,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "bad201ce718d1b1ebbfb811ce98f2c1a27edffbfa9c15fc881f3185209961e3d",
+      "media": {
+        "url": "DRY-RUN"
+      },
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Earth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?: https://spaceplace.nasa.gov/moon-phases/en/\nNASA Space Place, Lunar Eclipses and Solar Eclipses: https://spaceplace.nasa.gov/eclipses/en/\n\nImages: NASA. Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #moon #phases",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-27T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Moon phases aren't Earth's shadow — it's the changing angle 🌙",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Moon phases aren't Earth's shadow — it's the changing angle 🌙\n\nEarth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?: https://spaceplace.nasa.gov/moon-phases/en/\nNASA Space Place, Lunar Eclipses and Solar Eclipses: https://spaceplace.nasa.gov/eclipses/en/\n\nImages: NASA. Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #moon #phases",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-27T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "status": "dry-run",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Moon phases aren't Earth's shadow — it's the changing angle 🌙\n\nEarth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?\nNASA Space Place, Lunar Eclipses and Solar Eclipses\n\nImages: NASA. Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #moon #phases",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-27T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "DRY-RUN",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T21:44:13.541Z",
+      "actor": "claude",
+      "mode": "schedule",
+      "scheduledFor": "2026-12-27T17:00:00.000Z",
+      "dryRun": false,
+      "provider": "buffer",
+      "endpoint": "https://api.buffer.com",
+      "videoSha256": "bad201ce718d1b1ebbfb811ce98f2c1a27edffbfa9c15fc881f3185209961e3d",
+      "targets": [
+        {
+          "platform": "youtube",
+          "channelId": "6af4fe2a62b70b94b0fe97dc",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe2a62b70b94b0fe97dc",
+            "text": "Earth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?: https://spaceplace.nasa.gov/moon-phases/en/\nNASA Space Place, Lunar Eclipses and Solar Eclipses: https://spaceplace.nasa.gov/eclipses/en/\n\nImages: NASA. Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #moon #phases",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-27T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/moon-phases-bad201ce.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "youtube": {
+                "title": "Moon phases aren't Earth's shadow — it's the changing angle 🌙",
+                "privacy": "public",
+                "madeForKids": false,
+                "notifySubscribers": true,
+                "categoryId": "28",
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "tiktok",
+          "channelId": "6af4fe6f62b70b94b0fe9d85",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af4fe6f62b70b94b0fe9d85",
+            "text": "Moon phases aren't Earth's shadow — it's the changing angle 🌙\n\nEarth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?: https://spaceplace.nasa.gov/moon-phases/en/\nNASA Space Place, Lunar Eclipses and Solar Eclipses: https://spaceplace.nasa.gov/eclipses/en/\n\nImages: NASA. Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #moon #phases",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-27T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/moon-phases-bad201ce.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "tiktok": {
+                "isAiGenerated": false
+              }
+            }
+          }
+        },
+        {
+          "platform": "instagram",
+          "channelId": "6af8cc5162b70b94b032fcec",
+          "enabled": true,
+          "status": "failed",
+          "error": "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.",
+          "payload": {
+            "channelId": "6af8cc5162b70b94b032fcec",
+            "text": "Moon phases aren't Earth's shadow — it's the changing angle 🌙\n\nEarth's shadow does not cause the Moon's phases. Sunlight always lights one half of the Moon, and as the Moon orbits Earth (about 27.3 days) we see that lit half from a changing angle. Earth's shadow covering the Moon is a lunar eclipse, which does not happen every month because the Moon's orbit is tilted.\n\nSources:\nNASA Space Place, What Are the Moon's Phases?\nNASA Space Place, Lunar Eclipses and Solar Eclipses\n\nImages: NASA. Narration uses a synthetic voice.\n\n#space #astronomy #science #mythbusting #moon #phases",
+            "schedulingType": "automatic",
+            "mode": "customScheduled",
+            "dueAt": "2026-12-27T17:00:00.000Z",
+            "aiAssisted": true,
+            "assets": [
+              {
+                "video": {
+                  "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/moon-phases-bad201ce.mp4",
+                  "metadata": {
+                    "thumbnailOffset": 300
+                  }
+                }
+              }
+            ],
+            "metadata": {
+              "instagram": {
+                "type": "reel",
+                "shouldShareToFeed": true,
+                "isAiGenerated": false
+              }
+            }
+          }
+        }
+      ],
+      "media": {
+        "url": "https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/moon-phases-bad201ce.mp4"
+      }
+    }
+  ]
+}
