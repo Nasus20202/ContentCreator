@@ -8,7 +8,7 @@ import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
-import puppeteer from 'puppeteer-core';
+import puppeteer, { type Browser } from 'puppeteer-core';
 import { ensureInstrumentSamples, instrumentManifest, instrumentsDir } from '../../assets/instruments';
 import { ensurePianoSamples, pianoDir, pianoFiles } from '../../assets/piano';
 import type { BedSpec } from './compose';
@@ -16,6 +16,9 @@ import { KAWAI, STYLE_INSTRUMENTS, type ToneStyle } from './styles';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 let bundled: string | undefined;
+
+// A cold Chromium start on a shared CI runner can exceed puppeteer's default 30s launch timeout.
+const LAUNCH_TIMEOUT_MS = Number(process.env.CHROMIUM_LAUNCH_TIMEOUT_MS) || 120_000;
 
 async function bundle(): Promise<string> {
   if (bundled) return bundled;
@@ -81,12 +84,14 @@ export async function renderToneBed(
   });
   await new Promise<void>((ok) => server.listen(0, '127.0.0.1', ok));
   const port = (server.address() as { port: number }).port;
-  const browser = await puppeteer.launch({
-    executablePath: browserPath(),
-    headless: true,
-    args: ['--autoplay-policy=no-user-gesture-required', '--no-sandbox'],
-  });
+  let browser: Browser | undefined;
   try {
+    browser = await puppeteer.launch({
+      executablePath: browserPath(),
+      headless: true,
+      args: ['--autoplay-policy=no-user-gesture-required', '--no-sandbox'],
+      timeout: LAUNCH_TIMEOUT_MS,
+    });
     const page = await browser.newPage();
     await page.goto(`http://127.0.0.1:${port}/`);
     const spec: BedSpec = {
@@ -118,7 +123,7 @@ export async function renderToneBed(
     };
     return { sampleRate: out.sampleRate, left: decode(out.left), right: decode(out.right) };
   } finally {
-    await browser.close();
+    await browser?.close();
     server.close();
   }
 }
