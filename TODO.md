@@ -25,20 +25,31 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
       clean number); black-hole-sizes' cover shows an early caption fragment ("KEEPING ITS MASS,") so the
       settled "9 mm" is visible; Pillars of Creation uses the official NASA Science rendition, which states no
       licence (allowed since 2026-12-07, recorded in the episode).
+- [ ] **Watch the seven Claude-approved videos for 5–11 Jan** (produced 2026-12-21): only stills were checked, not
+      motion, voice or music. Known tradeoffs: the Philae and Titan shots in farthest-landings are soft (small
+      sources).
+- [ ] **Roman first images (Wed 6 Jan)** says NASA expected full science to begin by the start of January. If NASA
+      reports a delay before then, reword it. Mission Control covers it because no launch date for 6 Jan was
+      confirmed by a primary source.
 
 ## Publishing queue (Buffer: 10 scheduled posts per channel; keep the next 10 days filled)
 
-- Queue submitted 2026-12-15 through Fri 25 Dec (Sky This Week Dec 28), 17:00 UTC: the Dec 15–17 posts from
-  2026-12-07 plus eight more on 2026-12-15 fill all 10 scheduled slots per channel. Buffer refused every attempt
-  from Sat 26 Dec on ("Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.").
-- [ ] **Schedule the remaining approved videos as slots free up** (one per day as the queue drains; their videos
-      are already hosted in the assets repo): One Shot Pillars (Sat 26 Dec), Wrong About Space moon phases (Sun 27),
-      Sky School winter constellations (Mon 28), Cosmic Top 5 hottest planets (Tue 29), Mission Control Cassini
-      Jupiter flyby (Wed 30), Weird Physics black-hole sizes (Thu 31), Sky This Week Jan 4 (Fri 1 Jan), One Shot
-      Neptune rings (Sat 2 Jan), Sky Tonight Quadrantids (Sun 3 Jan, 15:00 UTC), Sky School perihelion speed
-      (Mon 4 Jan) — all 17:00 UTC unless stated. Publish older renders with `--cover-at 1`.
+- Queue checked and refilled 2026-12-21 (Buffer read directly): all 10 slots per channel are full through Wed 30 Dec
+  on all three platforms, and through Thu 31 Dec on TikTok and Instagram. YouTube refused black-hole sizes for 31 Dec
+  ("Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed.") because it also holds the asteroid
+  belt post, which was due 20 Dec but sits in its queue at 24 Dec 19:41 UTC (Buffer seems to have moved it after a
+  failed attempt).
+- [ ] **Asteroid belt on YouTube**: check in Buffer why it didn't go out on 20 Dec and whether 24 Dec 19:41 UTC
+      (same day as boiling saliva) is acceptable; delete or move it if not.
+- [ ] **Schedule the remaining approved videos as slots free up** (one per day as the queue drains; 17:00 UTC unless
+      stated): Weird Physics black-hole sizes on YouTube only (Thu 31 Dec, `--platforms youtube`; TikTok and Instagram are scheduled),
+      Sky This Week Jan 4 (Fri 1 Jan), One Shot Neptune rings (Sat 2 Jan), Sky Tonight Quadrantids (Sun 3 Jan,
+      15:00 UTC), Sky School perihelion speed (Mon 4 Jan), then the 5–11 Jan batch: Cosmic Top 5 farthest landings
+      (Tue 5), Mission Control Roman first images (Wed 6), Weird Physics Deimos jump (Thu 7), Sky This Week Jan 11
+      (Fri 8), One Shot Apollo 17 tracks (Sat 9), Wrong About Space the Sun is white (Sun 10), Sky School Venus leash
+      (Mon 11). Slots free one per day: the next attempt can add 1 Jan on 22 Dec after 17:00 UTC, and so on.
 - [ ] **Mars opposition** (Mon 15 Feb) still needs a re-render and new approval before it can be queued.
-- [ ] **Produce from Tue 5 Jan onward** when the next batch is planned (Sky This Week Jan 11 goes out Fri 8 Jan).
+- [ ] **Produce from Tue 12 Jan onward** when the next batch is planned (Sky This Week Jan 18 goes out Fri 15 Jan).
 - [ ] **Record metrics** for the posts that have gone out (`cc metrics add`).
 
 ## Instagram
@@ -58,6 +69,10 @@ lives in the records (`pnpm -s cc status`); this file is for what a human or the
 
 ## Done
 
+- [x] 2026-12-21 Scheduled Pillars (26 Dec), moon phases (27), winter constellations (28), hottest planets (29), Cassini
+      flyby (30) on all three platforms and black-hole sizes (31) on TikTok and Instagram; Buffer is full again.
+- [x] 2026-12-21 Planned the 5–11 Jan slate (channel decision) and produced + Claude-approved its seven episodes. Not
+      scheduled in Buffer.
 - [x] 2026-12-15 Queued eight approved videos in Buffer for 18–25 Dec (all three platforms); attempts for
       26 Dec–4 Jan failed on Buffer's 10-posts-per-channel limit and stay approved, to schedule as slots free up.
 - [x] 2026-12-15 Planned the 23 Dec–4 Jan slate (channel decision) and produced + Claude-approved eleven episodes

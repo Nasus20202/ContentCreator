@@ -79,24 +79,27 @@ Buffer holds 10 scheduled posts per channel, which is about 10 days of daily pos
 
 ## Production queue (2026-12-04)
 
-| Release    | Episode                                                 | Status                              |
-| ---------- | ------------------------------------------------------- | ----------------------------------- |
-| Mon 7 Dec  | Sky School: Geminids radiant                            | scheduled                           |
-| Tue 8 Dec  | Cosmic Top 5: fastest spacecraft                        | scheduled                           |
-| Wed 9 Dec  | Mission Control: BepiColombo orbiters separate          | scheduled                           |
-| Thu 10 Dec | Weird Physics: GPS clocks (gravitational time dilation) | scheduled                           |
-| Fri 11 Dec | Sky This Week Dec 14–20 (Geminids)                      | scheduled                           |
-| Sat 12 Dec | One Shot: Gaia DR4 whole sky, Large Magellanic Cloud    | scheduled                           |
-| Sun 13 Dec | Sky Tonight: Geminids (15:00 UTC)                       | scheduled                           |
-| Mon 14 Dec | Sky School: earliest sunset before the shortest day     | scheduled                           |
-| 15–17 Dec  | rotation (Top 5 / Mission Control / Weird Physics)      | scheduled                           |
-| Fri 18 Dec | Sky This Week Dec 21–27 (Christmas Eve full Moon)       | approved, schedule ≤10 days before  |
-| 19–24 Dec  | rotation (Earthrise, asteroid belt, solstice, Moon stays, Apollo 8 eve, boiling saliva) | approved, not yet in Buffer |
-| Fri 25 Dec | Sky This Week Dec 28–Jan 3 (Moon–Mars, Venus elongation, Quadrantids teaser) | approved 2026-12-15 |
-| 26–31 Dec  | rotation (Pillars, moon phases, winter sky, hottest planets, Cassini flyby, black-hole sizes) | approved 2026-12-15 |
-| Fri 1 Jan  | Sky This Week Jan 4–10 (Quadrantids)                    | approved, schedule ≤10 days before  |
-| 2–4 Jan    | rotation (Neptune rings, Sky Tonight Quadrantids 15:00 UTC, perihelion speed) | approved 2026-12-15 |
-| Mon 15 Feb | Sky School: Mars opposition                             | approved render outdated, re-render |
+| Release    | Episode                                                                                       | Status                                                            |
+| ---------- | --------------------------------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Mon 7 Dec  | Sky School: Geminids radiant                                                                  | scheduled                                                         |
+| Tue 8 Dec  | Cosmic Top 5: fastest spacecraft                                                              | scheduled                                                         |
+| Wed 9 Dec  | Mission Control: BepiColombo orbiters separate                                                | scheduled                                                         |
+| Thu 10 Dec | Weird Physics: GPS clocks (gravitational time dilation)                                       | scheduled                                                         |
+| Fri 11 Dec | Sky This Week Dec 14–20 (Geminids)                                                            | scheduled                                                         |
+| Sat 12 Dec | One Shot: Gaia DR4 whole sky, Large Magellanic Cloud                                          | scheduled                                                         |
+| Sun 13 Dec | Sky Tonight: Geminids (15:00 UTC)                                                             | scheduled                                                         |
+| Mon 14 Dec | Sky School: earliest sunset before the shortest day                                           | scheduled                                                         |
+| 15–17 Dec  | rotation (Top 5 / Mission Control / Weird Physics)                                            | scheduled                                                         |
+| Fri 18 Dec | Sky This Week Dec 21–27 (Christmas Eve full Moon)                                             | approved, schedule ≤10 days before                                |
+| 19–24 Dec  | rotation (Earthrise, asteroid belt, solstice, Moon stays, Apollo 8 eve, boiling saliva)       | approved, not yet in Buffer                                       |
+| Fri 25 Dec | Sky This Week Dec 28–Jan 3 (Moon–Mars, Venus elongation, Quadrantids teaser)                  | approved 2026-12-15                                               |
+| 26–31 Dec  | rotation (Pillars, moon phases, winter sky, hottest planets, Cassini flyby, black-hole sizes) | scheduled 2026-12-21 (black-hole sizes: YouTube waits for a slot) |
+| Fri 1 Jan  | Sky This Week Jan 4–10 (Quadrantids)                                                          | approved, schedule ≤10 days before                                |
+| 2–4 Jan    | rotation (Neptune rings, Sky Tonight Quadrantids 15:00 UTC, perihelion speed)                 | approved 2026-12-15                                               |
+| 5–7 Jan    | rotation (farthest landings, Roman first images, Deimos jump)                                 | approved 2026-12-21                                               |
+| Fri 8 Jan  | Sky This Week Jan 11–17 (Moon–Saturn, Mars and Jupiter brightening, Venus)                    | approved 2026-12-21                                               |
+| 9–11 Jan   | rotation (Apollo 17 tracks, the Sun is white, Venus leash)                                    | approved 2026-12-21                                               |
+| Mon 15 Feb | Sky School: Mars opposition                                                                   | approved render outdated, re-render                               |
 
 ## Open questions
 
@@ -107,6 +110,7 @@ Buffer holds 10 scheduled posts per channel, which is about 10 days of daily pos
 
 ## Changelog
 
+- 2026-12-21 — Planned and produced the 5–11 Jan slate (7 episodes, all Claude-approved, none scheduled), keeping the weekday rotation. Mission Control covers the Roman telescope's first images because no primary source confirmed a launch for 6 Jan. Channel decision recorded.
 - 2026-12-15 — Planned and produced the 23 Dec–4 Jan slate (11 episodes, all Claude-approved, none scheduled): weekday rotation preserved, Quadrantids covered by Sky This Week (25 Dec teaser, 1 Jan main) plus a Sky Tonight on 3 Jan. Mission Control slots use dated anniversaries (Apollo 8 lunar-orbit insertion eve, Cassini Jupiter flyby) because no primary-source launch was confirmed for 23 or 30 Dec (the reported 30 Dec AST SpaceMobile launch listed DATE TBD). Channel decision recorded.
 - 2026-11-11 — Initial thesis, KPIs, experiments (Claude; see channel decisions of the same date).
 - 2026-11-12 — Calendar scan of Nov 2026–Sep 2027: weekly cadence has holes (Nov 23, most of Mar–Jul 2027) and three peaks (Geminids, Christmas Moon, February planet week). Ranked the experiments backlog, added Sky School and the long-form pilot, noted two engine limits. No new series yet.

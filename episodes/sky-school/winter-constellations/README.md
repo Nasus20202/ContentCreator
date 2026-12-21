@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | sky-school-winter-constellations |
 | Series | sky-school |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:30.586Z |
 | Location | — |
 | Window | — |
@@ -164,6 +164,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/s
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-21T21:08:33.343Z · buffer · schedule for 2026-12-28T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-21T21:08:52.616Z · buffer · schedule for 2026-12-28T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/winter-constellations-abcde169.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b299567365ff227253d8cfe |  |
+| tiktok | submitted | 6b299568bbee64b4564b77d4 |  |
+| instagram | submitted | 6b299568bbee64b4564b7800 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -213,3 +231,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/s
 | 2026-12-15 21:31:12 | claude | approved | stage.advance | 173381d |
 | 2026-12-15 21:41:15 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:44:46 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-21 21:08:33 | claude | publish | publish.dry-run | 062320c |
+| 2026-12-21 21:08:57 | claude | publish | publish.submit | 062320c |
+| 2026-12-21 21:08:57 | claude | published | stage.advance | 062320c |

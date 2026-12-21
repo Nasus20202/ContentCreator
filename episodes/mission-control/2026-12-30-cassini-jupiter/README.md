@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | mission-control-2026-12-30-cassini-jupiter |
 | Series | mission-control |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:32.150Z |
 | Location | — |
 | Window | — |
@@ -143,6 +143,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/m
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-21T21:08:35.535Z · buffer · schedule for 2026-12-30T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-21T21:09:04.679Z · buffer · schedule for 2026-12-30T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-30-cassini-jupiter-14fc1dea.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b299574d1fda78298b9a222 |  |
+| tiktok | submitted | 6b299574d1fda78298b9a224 |  |
+| instagram | submitted | 6b299575de49ca2bc5f5a610 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -179,3 +197,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/m
 | 2026-12-15 21:07:52 | claude | approved | stage.advance | 173381d |
 | 2026-12-15 21:41:17 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:45:18 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-21 21:08:35 | claude | publish | publish.dry-run | 062320c |
+| 2026-12-21 21:09:09 | claude | publish | publish.submit | 062320c |
+| 2026-12-21 21:09:09 | claude | published | stage.advance | 062320c |

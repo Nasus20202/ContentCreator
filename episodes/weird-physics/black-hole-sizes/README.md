@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | weird-physics-black-hole-sizes |
 | Series | weird-physics |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:32.950Z |
 | Location | — |
 | Window | — |
@@ -159,6 +159,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/w
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-21T21:08:36.597Z · buffer · schedule for 2026-12-31T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-21T21:09:10.983Z · buffer · schedule for 2026-12-31T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/black-hole-sizes-6e061d41.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
+| tiktok | submitted | 6b29957a365ff227253d8e71 |  |
+| instagram | submitted | 6b29957bbbee64b4564b7c1a |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -216,3 +234,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/w
 | 2026-12-15 21:21:19 | claude | approved | stage.advance | 173381d |
 | 2026-12-15 21:41:18 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:45:32 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-21 21:08:36 | claude | publish | publish.dry-run | 062320c |
+| 2026-12-21 21:09:15 | claude | publish | publish.submit | 062320c |
+| 2026-12-21 21:09:15 | claude | published | stage.advance | 062320c |

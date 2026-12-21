@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | wrong-about-space-moon-phases |
 | Series | wrong-about-space |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:29.789Z |
 | Location | — |
 | Window | — |
@@ -143,6 +143,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/w
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-21T21:08:32.241Z · buffer · schedule for 2026-12-27T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-21T21:08:47.683Z · buffer · schedule for 2026-12-27T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/moon-phases-bad201ce.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b299562de49ca2bc5f599a9 |  |
+| tiktok | submitted | 6b299562d1fda78298b99c84 |  |
+| instagram | submitted | 6b299563de49ca2bc5f59c5a |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -181,3 +199,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/w
 | 2026-12-15 21:14:41 | claude | approved | stage.advance | 173381d |
 | 2026-12-15 21:41:14 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:44:23 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-21 21:08:32 | claude | publish | publish.dry-run | 062320c |
+| 2026-12-21 21:08:51 | claude | publish | publish.submit | 062320c |
+| 2026-12-21 21:08:51 | claude | published | stage.advance | 062320c |

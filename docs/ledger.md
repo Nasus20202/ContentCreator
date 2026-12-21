@@ -6,23 +6,26 @@
 | --- | --- | --- | --- | --- | --- |
 | [cosmic-top-5-2026-11-24-farthest](../episodes/cosmic-top-5/2026-11-24-farthest/README.md) | cosmic-top-5 | approved | The 5 farthest things humans have ever built 🚀 | youtube, tiktok, instagram | — |
 | [cosmic-top-5-biggest-moons](../episodes/cosmic-top-5/biggest-moons/README.md) | cosmic-top-5 | published | The 5 biggest moons: two are wider than a planet 🌕🪐 | youtube, tiktok, instagram | — |
+| [cosmic-top-5-farthest-landings](../episodes/cosmic-top-5/farthest-landings/README.md) | cosmic-top-5 | approved | The 5 farthest landings ever: #1 is over a billion km away 🛬 | — | — |
 | [cosmic-top-5-fastest-spacecraft](../episodes/cosmic-top-5/fastest-spacecraft/README.md) | cosmic-top-5 | published | The 5 fastest spacecraft ever built, and #1 is almost 3× faster 🚀☀️ | youtube, tiktok, instagram | — |
-| [cosmic-top-5-hottest-planets](../episodes/cosmic-top-5/hottest-planets/README.md) | cosmic-top-5 | approved | The 5 hottest planets: the closest to the Sun isn't #1 🔥 | — | — |
+| [cosmic-top-5-hottest-planets](../episodes/cosmic-top-5/hottest-planets/README.md) | cosmic-top-5 | published | The 5 hottest planets: the closest to the Sun isn't #1 🔥 | youtube, tiktok, instagram | — |
 | [cosmic-top-5-longest-moon-stays](../episodes/cosmic-top-5/longest-moon-stays/README.md) | cosmic-top-5 | published | The 5 longest stays on the Moon (Apollo 11 isn't one) 🌕 | youtube, tiktok, instagram | — |
 | [cosmic-top-5-slowest-spinning-planets](../episodes/cosmic-top-5/slowest-spinning-planets/README.md) | cosmic-top-5 | published | The 5 slowest-spinning planets: on #1, a spin outlasts a year 🪐 | youtube, tiktok, instagram | — |
 | [mission-control-2026-11-09-escapade](../episodes/mission-control/2026-11-09-escapade/README.md) | mission-control | approved | Two NASA probes just slingshotted past Earth toward Mars 🔴 | youtube, tiktok, instagram | — |
 | [mission-control-2026-11-14-starship-catch](../episodes/mission-control/2026-11-14-starship-catch/README.md) | mission-control | approved | SpaceX just caught a Starship spaceship with its tower 🦾🚀 | youtube, tiktok, instagram | — |
 | [mission-control-2026-11-25-hera-crater](../episodes/mission-control/2026-11-25-hera-crater/README.md) | mission-control | published | We hit an asteroid. Now we can see the crater ☄️🛰️ | youtube, tiktok, instagram | — |
 | [mission-control-2026-12-03-europa-clipper-earth-flyby](../episodes/mission-control/2026-12-03-europa-clipper-earth-flyby/README.md) | mission-control | published | A Jupiter spacecraft flies past Earth on 3 December 🛰️🌍 | youtube, tiktok, instagram | — |
+| [mission-control-2026-12-07-roman-first-images](../episodes/mission-control/2026-12-07-roman-first-images/README.md) | mission-control | approved | NASA's new space telescope just showed us 300 million stars 🔭 | — | — |
 | [mission-control-2026-12-09-bepicolombo-separation](../episodes/mission-control/2026-12-09-bepicolombo-separation/README.md) | mission-control | published | Tonight, BepiColombo is due to split into two orbiters at Mercury 🛰️ | youtube, tiktok, instagram | — |
 | [mission-control-2026-12-24-apollo-8-orbit](../episodes/mission-control/2026-12-24-apollo-8-orbit/README.md) | mission-control | published | Tomorrow in 1968, Apollo 8 fired its engine unseen behind the Moon 🌕 | youtube, tiktok, instagram | — |
-| [mission-control-2026-12-30-cassini-jupiter](../episodes/mission-control/2026-12-30-cassini-jupiter/README.md) | mission-control | approved | Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐 | — | — |
+| [mission-control-2026-12-30-cassini-jupiter](../episodes/mission-control/2026-12-30-cassini-jupiter/README.md) | mission-control | published | Cassini used Jupiter as a slingshot to Saturn — 26 years ago today 🪐 | youtube, tiktok, instagram | — |
+| [one-shot-apollo-17-tracks](../episodes/one-shot/apollo-17-tracks/README.md) | one-shot | approved | You can still see their footprints on the Moon, from orbit 👣🌕 | — | — |
 | [one-shot-artemis-earth](../episodes/one-shot/artemis-earth/README.md) | one-shot | approved | Earth, photographed from behind the Moon 🌍🌘 | youtube, tiktok, instagram | — |
 | [one-shot-earth-smiled](../episodes/one-shot/earth-smiled/README.md) | one-shot | approved | Find Earth in this photo of Saturn 🪐🔵 | youtube, tiktok, instagram | — |
 | [one-shot-earthrise](../episodes/one-shot/earthrise/README.md) | one-shot | published | Earthrise: the photo that almost didn't happen 🌍🌘 | youtube, tiktok, instagram | — |
 | [one-shot-gaia-magellanic-clouds](../episodes/one-shot/gaia-magellanic-clouds/README.md) | one-shot | published | There's another galaxy hiding in this map of the whole sky 🌌 | youtube, tiktok, instagram | — |
 | [one-shot-neptune-rings](../episodes/one-shot/neptune-rings/README.md) | one-shot | approved | That bright star isn't Neptune — a moon stole its photo 🌌🔭 | — | — |
-| [one-shot-pillars-of-creation](../episodes/one-shot/pillars-of-creation/README.md) | one-shot | approved | Those red orbs in the Pillars of Creation are newborn stars 🌌 | — | — |
+| [one-shot-pillars-of-creation](../episodes/one-shot/pillars-of-creation/README.md) | one-shot | published | Those red orbs in the Pillars of Creation are newborn stars 🌌 | youtube, tiktok, instagram | — |
 | [one-shot-stephans-quintet](../episodes/one-shot/stephans-quintet/README.md) | one-shot | published | One of these 5 galaxies is an impostor 🌌🔭 | youtube, tiktok, instagram | — |
 | [sky-school-deep-field](../episodes/sky-school/deep-field/README.md) | sky-school | published | Almost every dot here is a galaxy 🌌 | youtube, tiktok, instagram | 412 |
 | [sky-school-earliest-sunset-eu-central](../episodes/sky-school/earliest-sunset-eu-central/README.md) | sky-school | published | Why the earliest sunset comes before the shortest day 🌇 | youtube, tiktok, instagram | — |
@@ -37,24 +40,28 @@
 | [sky-school-proxima-travel](../episodes/sky-school/proxima-travel/README.md) | sky-school | published | How long to Proxima Centauri? It depends on your clock 🚀 | youtube, tiktok, instagram | — |
 | [sky-school-solstice-shadow-eu-central](../episodes/sky-school/solstice-shadow-eu-central/README.md) | sky-school | published | Today's noon shadow was the longest of the year ☀️ | youtube, tiktok, instagram | — |
 | [sky-school-twin-paradox](../episodes/sky-school/twin-paradox/README.md) | sky-school | published | The twin paradox, and how long a ride to the galaxy takes 🚀 | youtube, tiktok, instagram | — |
+| [sky-school-venus-leash-eu-central](../episodes/sky-school/venus-leash-eu-central/README.md) | sky-school | approved | Why Venus never strays far from the Sun ✨ | — | — |
 | [sky-school-voyager-light-day](../episodes/sky-school/voyager-light-day/README.md) | sky-school | published | Voyager 1 is now a whole light-day from Earth 🛰️ | youtube, tiktok, instagram | — |
-| [sky-school-winter-constellations](../episodes/sky-school/winter-constellations/README.md) | sky-school | approved | Why Orion owns the winter sky — we moved, not the stars ✨ | — | — |
+| [sky-school-winter-constellations](../episodes/sky-school/winter-constellations/README.md) | sky-school | published | Why Orion owns the winter sky — we moved, not the stars ✨ | youtube, tiktok, instagram | — |
 | [sky-this-week-2026-11-16-eu-central](../episodes/sky-this-week/2026-11-16-eu-central/README.md) | sky-this-week | published | Mars and Jupiter almost touch this week 🔭 Sky This Week, Nov 16–22 | youtube, tiktok, instagram | 1149 |
 | [sky-this-week-2026-11-30-eu-central](../episodes/sky-this-week/2026-11-30-eu-central/README.md) | sky-this-week | published | The Moon visits Jupiter and Mars on Monday 🌔 Sky This Week, Nov 30–Dec 6 | youtube, tiktok, instagram | — |
 | [sky-this-week-2026-12-14-eu-central](../episodes/sky-this-week/2026-12-14-eu-central/README.md) | sky-this-week | published | The Geminids peak this weekend — and the Moon stays out of the way 🌠 | youtube, tiktok, instagram | — |
 | [sky-this-week-2026-12-21-eu-central](../episodes/sky-this-week/2026-12-21-eu-central/README.md) | sky-this-week | published | The closest full Moon of 2026 rises on Christmas Eve 🌕 | youtube, tiktok, instagram | — |
 | [sky-this-week-2026-12-28-eu-central](../episodes/sky-this-week/2026-12-28-eu-central/README.md) | sky-this-week | published | Moon meets Mars before dawn on Monday 🌕♂️ | youtube, tiktok, instagram | — |
 | [sky-this-week-2027-01-04-eu-central](../episodes/sky-this-week/2027-01-04-eu-central/README.md) | sky-this-week | approved | The Quadrantids peak this weekend — but timing matters 🌠 | — | — |
+| [sky-this-week-2027-01-11-eu-central](../episodes/sky-this-week/2027-01-11-eu-central/README.md) | sky-this-week | approved | Four bright planets in one night: when to look 🪐 | — | — |
 | [sky-tonight-2026-12-13-eu-central](../episodes/sky-tonight/2026-12-13-eu-central/README.md) | sky-tonight | published | Tonight: the Geminids peak, and the Moon stays away 🌠 | youtube, tiktok, instagram | — |
 | [sky-tonight-2027-01-04-eu-central](../episodes/sky-tonight/2027-01-04-eu-central/README.md) | sky-tonight | approved | Tonight: the Quadrantids, best before dawn Monday 🌠 | — | — |
-| [weird-physics-black-hole-sizes](../episodes/weird-physics/black-hole-sizes/README.md) | weird-physics | approved | Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍 | — | — |
+| [weird-physics-black-hole-sizes](../episodes/weird-physics/black-hole-sizes/README.md) | weird-physics | published | Shrink Earth until light can't escape: a 9 mm black hole 🕳️🌍 | tiktok, instagram | — |
 | [weird-physics-boiling-saliva](../episodes/weird-physics/boiling-saliva/README.md) | weird-physics | published | 19 km up, your saliva boils at body temperature 🌡️ | youtube, tiktok, instagram | — |
 | [weird-physics-brake-to-catch-up](../episodes/weird-physics/brake-to-catch-up/README.md) | weird-physics | published | In orbit, you hit the brakes to catch up 🛰️ | youtube, tiktok, instagram | — |
+| [weird-physics-deimos-jump](../episodes/weird-physics/deimos-jump/README.md) | weird-physics | approved | Jump on Mars's tiny moon and you're airborne for 70 minutes 🦘 | — | — |
 | [weird-physics-equator-weight](../episodes/weird-physics/equator-weight/README.md) | weird-physics | published | You weigh less at the equator ⚖️🌍 | youtube, tiktok, instagram | — |
 | [weird-physics-gps-clocks](../episodes/weird-physics/gps-clocks/README.md) | weird-physics | published | Time runs faster on a mountain, and GPS has to fix it every day ⏱️🛰️ | youtube, tiktok, instagram | — |
 | [weird-physics-gravity-tunnel](../episodes/weird-physics/gravity-tunnel/README.md) | weird-physics | approved | Jump into a tunnel through Earth: 42 minutes to the other side 🕳️🌍 | youtube, tiktok, instagram | — |
 | [wrong-about-space-asteroid-belt](../episodes/wrong-about-space/asteroid-belt/README.md) | wrong-about-space | published | The asteroid belt is mostly empty space ☄️ | youtube, tiktok, instagram | — |
 | [wrong-about-space-dark-side](../episodes/wrong-about-space/dark-side/README.md) | wrong-about-space | approved | The Moon has no dark side. Here's the photo that proves it 🌗 | youtube, tiktok, instagram | — |
 | [wrong-about-space-iss-gravity](../episodes/wrong-about-space/iss-gravity/README.md) | wrong-about-space | approved | Astronauts don't float because there's no gravity 🧑‍🚀 | youtube, tiktok, instagram | — |
-| [wrong-about-space-moon-phases](../episodes/wrong-about-space/moon-phases/README.md) | wrong-about-space | approved | Moon phases aren't Earth's shadow — it's the changing angle 🌙 | — | — |
+| [wrong-about-space-moon-phases](../episodes/wrong-about-space/moon-phases/README.md) | wrong-about-space | published | Moon phases aren't Earth's shadow — it's the changing angle 🌙 | youtube, tiktok, instagram | — |
 | [wrong-about-space-seasons](../episodes/wrong-about-space/seasons/README.md) | wrong-about-space | published | Winter isn't caused by distance from the Sun 🌍☀️ | youtube, tiktok, instagram | — |
+| [wrong-about-space-sun-is-white](../episodes/wrong-about-space/sun-is-white/README.md) | wrong-about-space | approved | The Sun isn't yellow. Here's its real colour ☀️ | — | — |

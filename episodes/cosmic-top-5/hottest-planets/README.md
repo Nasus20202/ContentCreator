@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | cosmic-top-5-hottest-planets |
 | Series | cosmic-top-5 |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:31.368Z |
 | Location | — |
 | Window | — |
@@ -178,6 +178,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/c
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-21T21:08:34.461Z · buffer · schedule for 2026-12-29T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-21T21:08:58.326Z · buffer · schedule for 2026-12-29T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/hottest-planets-8025b510.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b29956dea0c81de3755510c |  |
+| tiktok | submitted | 6b29956ebbee64b4564b78f3 |  |
+| instagram | submitted | 6b29956f365ff227253d8d11 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -235,3 +253,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/c
 | 2026-12-15 21:38:06 | claude | approved | stage.advance | 173381d |
 | 2026-12-15 21:41:16 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:45:03 | claude | publish | publish.submit | c24fe82 |
+| 2026-12-21 21:08:34 | claude | publish | publish.dry-run | 062320c |
+| 2026-12-21 21:09:03 | claude | publish | publish.submit | 062320c |
+| 2026-12-21 21:09:03 | claude | published | stage.advance | 062320c |

@@ -6,7 +6,7 @@
 | --- | --- |
 | Episode | one-shot-pillars-of-creation |
 | Series | one-shot |
-| Stage | **approved** |
+| Stage | **published** |
 | Created | 2026-12-15T20:59:29.007Z |
 | Location | — |
 | Window | — |
@@ -156,6 +156,24 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/o
 | tiktok | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 | instagram | failed | — | Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed. |
 
+### 2026-12-21T21:08:31.178Z · buffer · schedule for 2026-12-26T17:00:00.000Z (dry run)
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | dry-run | — |  |
+| tiktok | dry-run | — |  |
+| instagram | dry-run | — |  |
+
+### 2026-12-21T21:08:40.522Z · buffer · schedule for 2026-12-26T17:00:00.000Z
+
+Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/pillars-of-creation-9eff1ae0.mp4
+
+| Platform | Status | Post id | Error |
+| --- | --- | --- | --- |
+| youtube | submitted | 6b29955cbbee64b4564b737d |  |
+| tiktok | submitted | 6b29955dbbee64b4564b73a4 |  |
+| instagram | submitted | 6b29955ebbee64b4564b73f9 |  |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -198,3 +216,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/o
 | 2026-12-15 21:41:14 | claude | publish | publish.dry-run | c24fe82 |
 | 2026-12-15 21:44:12 | claude | publish | publish.submit | c24fe82 |
 | 2026-12-15 22:14:13 | claude | publish | publish.submit | 00d405f |
+| 2026-12-21 21:08:31 | claude | publish | publish.dry-run | 062320c |
+| 2026-12-21 21:08:46 | claude | publish | publish.submit | 062320c |
+| 2026-12-21 21:08:46 | claude | published | stage.advance | 062320c |
