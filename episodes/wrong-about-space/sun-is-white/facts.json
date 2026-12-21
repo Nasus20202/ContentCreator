@@ -1,0 +1,54 @@
+{
+  "facts": [
+    {
+      "id": "white",
+      "statement": "From above the atmosphere, for example on the International Space Station through a filtered visor, the Sun would appear white, because it emits strongly in all visible colours and our brains integrate these into white.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html",
+        "title": "What Color is the Sun?",
+        "publisher": "NASA Goddard",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "yellow",
+      "statement": "On Earth, air scatters the blue light more efficiently than red, so the Sun loses some of its blue and can look yellow. At sunrise and sunset light crosses more air, even more blue is scattered and mostly red light gets through.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html",
+        "title": "What Color is the Sun?",
+        "publisher": "NASA Goddard",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "all-colours",
+      "statement": "The Sun is essentially all colours mixed together, which appears white to our eyes. A rainbow is sunlight separated into its colours. Ultraviolet and X-ray images are given a colour chosen by scientists, because our eyes cannot see that light.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://solar-center.stanford.edu/SID/activities/GreenSun.html",
+        "title": "What Color Is the Sun?",
+        "publisher": "Stanford Solar Center",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "sdo-image",
+      "statement": "NASA's Solar Dynamics Observatory pumpkin-face Sun of October 2014 blends two extreme ultraviolet wavelengths, coloured in gold and yellow.",
+      "values": [
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000952",
+        "title": "Boo!",
+        "publisher": "NASA Goddard",
+        "accessed": "2026-12-21"
+      }
+    }
+  ]
+}

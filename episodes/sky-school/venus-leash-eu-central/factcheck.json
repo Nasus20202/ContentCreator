@@ -1,0 +1,88 @@
+{
+  "checkedAt": "2026-12-21T20:57:21.247Z",
+  "planHash": "3f333c20efda3777",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "now",
+        "where": "narration[1]",
+        "text": "It rises more than three and a half hours before the Sun.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "venus-now"
+      },
+      {
+        "sceneId": "limit",
+        "where": "narration[0]",
+        "text": "Seen from here, the gap never grows beyond about 47 degrees.",
+        "number": 47,
+        "raw": "47",
+        "matchedFact": "venus-limit"
+      },
+      {
+        "sceneId": "limit",
+        "where": "factCard",
+        "text": "47° the farthest Venus ever gets from the Sun in our sky",
+        "number": 47,
+        "raw": "47°",
+        "matchedFact": "venus-limit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "venus-now"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "mars-opposition"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+        "number": 3.5,
+        "raw": "3.5",
+        "matchedFact": "venus-now"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+        "number": 47,
+        "raw": "47",
+        "matchedFact": "venus-limit"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+        "number": 19,
+        "raw": "19",
+        "matchedFact": "mars-opposition"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "mars-opposition"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:57:22.955Z",
+    "verdict": "pass",
+    "notes": "Computed with astronomy-engine: Venus rises 04:14, Sun 07:55 CET on 11 Jan (3 h 41 min), south-east (azimuth 146), 16 deg up at 06:30; max elongation 2000-2050 47.2 deg, about half of 90; Mars opposition 19 Feb 2027. The false 'never up at midnight' framing was dropped. 11 Jan is a Monday, the planned release day."
+  }
+}

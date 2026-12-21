@@ -1,0 +1,301 @@
+{
+  "facts": [
+    {
+      "id": "episode-window",
+      "statement": "This episode covers Mon 11 Jan to Sun 17 Jan 2027.",
+      "values": [
+        11,
+        17,
+        2027
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "start": "2027-01-10T23:00:00.000Z",
+          "end": "2027-01-17T23:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "episode-location",
+      "statement": "Positions are computed for central Europe (50°N, 15°E).",
+      "values": [
+        50,
+        15
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15
+        }
+      }
+    },
+    {
+      "id": "moon-saturn-2027-01-14-sep",
+      "statement": "The Moon passes 5.5° from Saturn on Thu 14 Jan, 13:04 (as seen from central Europe).",
+      "values": [
+        5.513,
+        14
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "body": "Saturn",
+          "minimumUtc": "2027-01-14T12:04:50.062Z"
+        }
+      }
+    },
+    {
+      "id": "moon-saturn-2027-01-14-illum",
+      "statement": "The Moon is 36% illuminated then.",
+      "values": [
+        36
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "at": "2027-01-14T12:04:50.062Z"
+        }
+      }
+    },
+    {
+      "id": "moon-saturn-2027-01-14-view",
+      "statement": "Best seen around Thu 14 Jan, 18:54, south-west, 36° up.",
+      "values": [
+        35.7
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "viewing": {
+            "bestLocal": "Thu 14 Jan, 18:54",
+            "bestUtc": "2027-01-14T17:54:50.062Z",
+            "azimuth": 215.9,
+            "altitude": 35.7,
+            "direction": "south-west"
+          }
+        }
+      }
+    },
+    {
+      "id": "phase-first-quarter-2027-01-15",
+      "statement": "First Quarter: Fri 15 Jan, 21:35 (central Europe time).",
+      "values": [
+        15
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "quarter": 1
+        }
+      }
+    },
+    {
+      "id": "visible-venus-2027-01-14",
+      "statement": "Mid-week, Venus (magnitude -4.5) is best seen around 06:20, south-east, 14° up.",
+      "values": [
+        -4.461,
+        14.111
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "body": "Venus"
+        }
+      }
+    },
+    {
+      "id": "visible-mars-2027-01-14",
+      "statement": "Mid-week, Mars (magnitude -0.5) is best seen around 01:30, south-east, 45° up.",
+      "values": [
+        -0.454,
+        45.02
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "body": "Mars"
+        }
+      }
+    },
+    {
+      "id": "visible-jupiter-2027-01-14",
+      "statement": "Mid-week, Jupiter (magnitude -2.5) is best seen around 00:10, south-east, 45° up.",
+      "values": [
+        -2.478,
+        45.422
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "body": "Jupiter"
+        }
+      }
+    },
+    {
+      "id": "visible-saturn-2027-01-14",
+      "statement": "Mid-week, Saturn (magnitude 0.7) is best seen around 19:00, south-west, 35° up.",
+      "values": [
+        0.748,
+        35.201
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "location": "eu-central",
+          "lat": 50,
+          "lon": 15,
+          "body": "Saturn"
+        }
+      }
+    },
+    {
+      "id": "moon-saturn-evening",
+      "statement": "On Thu 14 Jan 2027 at 19:00 CET the Moon, 39% lit (a crescent), is 6.1° from Saturn, about six degrees, in the south-west; Saturn is 35° up.",
+      "values": [
+        6.14,
+        6,
+        39,
+        14
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw",
+          "time": "2027-01-14T18:00Z"
+        }
+      }
+    },
+    {
+      "id": "jupiter-mars-late",
+      "statement": "On Thu 14 Jan 2027 at 23:00 CET Jupiter is 37° up in the east-south-east and Mars 25° up, 15° away, to the lower left of Jupiter, in the east. Jupiter rises at 19:02 and Mars at 20:18 CET. Jupiter is the brighter of the two.",
+      "values": [
+        23,
+        11,
+        15,
+        37,
+        25,
+        14
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw",
+          "time": "2027-01-14T22:00Z"
+        }
+      }
+    },
+    {
+      "id": "venus-dawn",
+      "statement": "On Thu 14 Jan 2027 at 06:30 CET Venus is 15° up in the south-east with the Sun 12° below the horizon. At magnitude -4.5 it is the brightest of the planets.",
+      "values": [
+        6.5,
+        30,
+        6,
+        15
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw",
+          "time": "2027-01-14T05:30Z"
+        }
+      }
+    },
+    {
+      "id": "oppositions",
+      "statement": "Jupiter reaches opposition on 11 February 2027 and Mars on 19 February 2027. Until then Earth is catching up with both: Mars goes from 122 to 101 million km and from magnitude -0.5 to -1.2, Jupiter from 670 to 652 million km and from -2.48 to -2.56.",
+      "values": [
+        2027
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "method": "SearchRelativeLongitude, Illumination"
+        }
+      }
+    },
+    {
+      "id": "four-planets",
+      "statement": "Four bright planets are visible to the naked eye in one night: Saturn, Jupiter, Mars and Venus.",
+      "values": [
+        4
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw",
+          "night": "2027-01-14/15"
+        }
+      }
+    },
+    {
+      "id": "moon-saturn-time",
+      "statement": "The Moon and Saturn are well placed on Thu 14 Jan 2027 around 7 p.m. CET (19:00), when it is dark (Sun 24° below the horizon) and Saturn is 35° up in the south-west.",
+      "values": [
+        7,
+        19,
+        35,
+        14
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "time": "2027-01-14T18:00Z"
+        }
+      }
+    }
+  ]
+}

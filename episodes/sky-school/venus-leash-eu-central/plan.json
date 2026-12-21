@@ -1,0 +1,309 @@
+{
+  "episodeId": "sky-school-venus-leash-eu-central",
+  "series": "sky-school",
+  "title": "Sky School · Venus on a leash",
+  "badge": "Sky School · Venus on a leash",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Venus, the brightest planet, can never stray far from the Sun."
+      ],
+      "factIds": [
+        "venus-limit",
+        "brightness"
+      ],
+      "chips": [],
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-11T05:30:00.000Z",
+        "bodies": [
+          "Venus"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "body": "Venus"
+            },
+            "fov": 95,
+            "dAz": 0,
+            "dAlt": 6
+          },
+          {
+            "at": {
+              "sentence": 0,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "body": "Venus"
+            },
+            "fov": 62,
+            "dAz": 0,
+            "dAlt": 4
+          }
+        ],
+        "labels": [
+          {
+            "body": "Venus",
+            "text": "Venus",
+            "side": "right",
+            "from": 2.9
+          }
+        ],
+        "starLabels": [],
+        "twilight": 0.35,
+        "constellationLines": 0.07
+      },
+      "title": {
+        "kicker": "Sky School",
+        "title": "Venus on a leash",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "now",
+      "narration": [
+        "Right now it blazes in the south-east before dawn.",
+        "It rises more than three and a half hours before the Sun."
+      ],
+      "factIds": [
+        "venus-now",
+        "episode-location"
+      ],
+      "chips": [
+        {
+          "text": "SOUTH-EAST · BEFORE DAWN",
+          "from": 0.3
+        }
+      ],
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-11T05:30:00.000Z",
+        "bodies": [
+          "Venus"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "body": "Venus"
+            },
+            "fov": 62,
+            "dAz": 0,
+            "dAlt": 4
+          },
+          {
+            "at": {
+              "sentence": 1,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "body": "Venus"
+            },
+            "fov": 80,
+            "dAz": 0,
+            "dAlt": 2
+          }
+        ],
+        "labels": [
+          {
+            "body": "Venus",
+            "text": "Venus",
+            "side": "right",
+            "from": 0.2
+          }
+        ],
+        "starLabels": [],
+        "twilight": 0.45,
+        "constellationLines": 0.07
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "Here is why: its orbit is inside ours.",
+        "So from Earth, you always look inwards to see it, towards the Sun."
+      ],
+      "factIds": [
+        "venus-inside"
+      ],
+      "chips": [
+        {
+          "text": "THIS IS VENUS",
+          "from": 0.1,
+          "to": 1.9
+        }
+      ],
+      "template": "orbit3d",
+      "params": {
+        "time": "2027-01-11T06:00:00.000Z",
+        "bodies": [
+          "Earth",
+          "Venus"
+        ],
+        "lineOfSight": {
+          "to": "Venus"
+        },
+        "revealAt": 0.6,
+        "distancesAt": {
+          "sentence": 1,
+          "edge": "start",
+          "offset": 0
+        }
+      }
+    },
+    {
+      "id": "limit",
+      "narration": [
+        "Seen from here, the gap never grows beyond about 47 degrees.",
+        "That is roughly half the way from the horizon to straight overhead."
+      ],
+      "factIds": [
+        "venus-limit"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "47°",
+        "label": "the farthest Venus ever gets from the Sun in our sky",
+        "sourceLine": "computed for 2000 to 2050 · astronomy-engine"
+      }
+    },
+    {
+      "id": "mars",
+      "narration": [
+        "Mars has no such leash, because it orbits outside us.",
+        "On February 19th it stands opposite the Sun, and shines all night."
+      ],
+      "factIds": [
+        "mars-opposition"
+      ],
+      "chips": [
+        {
+          "text": "THIS IS MARS",
+          "from": 0.1,
+          "to": 1.9
+        }
+      ],
+      "template": "orbit3d",
+      "params": {
+        "time": "2027-02-19T15:44:00.000Z",
+        "bodies": [
+          "Earth",
+          "Mars"
+        ],
+        "lineOfSight": {
+          "to": "Mars"
+        },
+        "revealAt": 0.6,
+        "distancesAt": {
+          "sentence": 1,
+          "edge": "start",
+          "offset": 0
+        }
+      }
+    },
+    {
+      "id": "star",
+      "narration": [
+        "That is why Venus is only ever an evening star, or a morning star."
+      ],
+      "factIds": [
+        "venus-limit"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "venus-img",
+        "zoom": [
+          1,
+          1.12
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Positions computed for central Europe.",
+        "Clear skies."
+      ],
+      "factIds": [
+        "episode-location"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Sky School",
+        "cta": "Follow\nfor more\nsky, explained",
+        "footnote": "Computed for central Europe · 50°N 15°E",
+        "sky": {
+          "time": "2027-01-11T05:30:00.000Z",
+          "bodies": [
+            "Venus"
+          ],
+          "camera": [
+            {
+              "at": 0,
+              "target": {
+                "azAlt": [
+                  150,
+                  28
+                ]
+              },
+              "fov": 105,
+              "dAz": 0,
+              "dAlt": 0
+            },
+            {
+              "at": 2.5,
+              "target": {
+                "azAlt": [
+                  158,
+                  32
+                ]
+              },
+              "fov": 98,
+              "dAz": 0,
+              "dAlt": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "post": {
+    "title": "Why Venus never strays far from the Sun ✨",
+    "description": "On 11 January 2027 Venus shines in the south-east before dawn, rising more than 3.5 hours before the Sun in central Europe. Its orbit is inside ours, so from Earth it is always seen in roughly the Sun's direction: never more than about 47 degrees away. Mars orbits outside us, so on 19 February 2027 it can stand opposite the Sun and shine all night.\n\nPositions computed for central Europe (50°N, 15°E) with astronomy-engine. The orbit views are computed positions, not photos.\n\nImage of Venus: NASA/JPL-Caltech (Mariner mission). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#astronomy",
+      "#space",
+      "#science",
+      "#nightsky",
+      "#venus"
+    ],
+    "coverAt": 0.3
+  }
+}

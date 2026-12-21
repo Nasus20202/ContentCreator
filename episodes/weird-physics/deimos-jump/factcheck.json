@@ -1,0 +1,192 @@
+{
+  "checkedAt": "2026-12-21T20:45:37.311Z",
+  "planHash": "89be4104a24f08ee",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "setup",
+        "where": "narration[0]",
+        "text": "It's Deimos, the smaller moon of Mars, only about twelve kilometres across.",
+        "number": 12,
+        "raw": "twelve",
+        "matchedFact": "deimos-data"
+      },
+      {
+        "sceneId": "setup",
+        "where": "narration[1]",
+        "text": "Its gravity is almost four thousand times weaker than ours.",
+        "number": 4000,
+        "raw": "four thousand",
+        "matchedFact": "gravity"
+      },
+      {
+        "sceneId": "setup",
+        "where": "chips[0]",
+        "text": "DEIMOS · ABOUT 12 KM ACROSS",
+        "number": 12,
+        "raw": "12",
+        "matchedFact": "deimos-data"
+      },
+      {
+        "sceneId": "jump",
+        "where": "narration[1]",
+        "text": "On our own Moon, the same push would take you about three metres up.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "jump-moon"
+      },
+      {
+        "sceneId": "jump",
+        "where": "chips[0]",
+        "text": "SAME JUMP ON THE MOON: 3 M",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "jump-moon"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "narration[0]",
+        "text": "On Deimos, it takes you almost three kilometres up.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "jump-deimos"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "narration[1]",
+        "text": "Then you drift back down, and land about seventy minutes after you left.",
+        "number": 70,
+        "raw": "seventy",
+        "matchedFact": "jump-time"
+      },
+      {
+        "sceneId": "payoff",
+        "where": "factCard",
+        "text": "2.9 km how high a half-metre jump takes you on Deimos",
+        "number": 2.9,
+        "raw": "2.9",
+        "matchedFact": "jump-deimos"
+      },
+      {
+        "sceneId": "escape",
+        "where": "narration[1]",
+        "text": "You take off at 11 kilometres an hour. Escaping takes just 20.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "jump-earth"
+      },
+      {
+        "sceneId": "escape",
+        "where": "narration[1]",
+        "text": "You take off at 11 kilometres an hour. Escaping takes just 20.",
+        "number": 20,
+        "raw": "20",
+        "matchedFact": "escape"
+      },
+      {
+        "sceneId": "escape",
+        "where": "bars[0]",
+        "text": "11 km/h your jump",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "jump-earth"
+      },
+      {
+        "sceneId": "escape",
+        "where": "bars[1]",
+        "text": "20 km/h to escape Deimos",
+        "number": 20,
+        "raw": "20",
+        "matchedFact": "escape"
+      },
+      {
+        "sceneId": "escape",
+        "where": "bars[2]",
+        "text": "41 km/h to escape Phobos",
+        "number": 41,
+        "raw": "41",
+        "matchedFact": "escape"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Jump on Mars's tiny moon and you're airborne for 70 minutes 🦘",
+        "number": 70,
+        "raw": "70",
+        "matchedFact": "jump-time"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 0.5,
+        "raw": "0.5",
+        "matchedFact": "jump-earth"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "jump-earth"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "jump-deimos"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 2.9,
+        "raw": "2.9",
+        "matchedFact": "jump-deimos"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 70,
+        "raw": "70",
+        "matchedFact": "jump-time"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 20,
+        "raw": "20",
+        "matchedFact": "escape"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 41,
+        "raw": "41",
+        "matchedFact": "escape"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+        "number": 16,
+        "raw": "16",
+        "matchedFact": "young-jump"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:45:38.546Z",
+    "verdict": "pass",
+    "notes": "Recomputed from JPL GM and radius: gravity 3,900x weaker, 0.5 m jump = 3.13 m/s = 11.3 km/h, 3.0 m on the Moon, 2.87 km and 69.8 min on Deimos, escape 20.05 and 40.7 km/h. Rounded with 'about/almost'. Ball just above escape speed is still bound to Mars (Deimos orbits at 1.35 km/s). Idealisations stated in outro and description. Young photo is the Apollo 16 jump."
+  }
+}

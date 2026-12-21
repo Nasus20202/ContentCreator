@@ -1,0 +1,13 @@
+{
+  "renderedAt": "2026-12-21T21:03:14.688Z",
+  "planHash": "8e5c64477e6eb12d",
+  "timelineHash": "abf88426dd671582",
+  "videoFile": "build/video.mp4",
+  "videoSha256": "b39578e2ab08c78e547796b0d2ad7bd84a7fdd04811fa9542b48233d1d98bf9a",
+  "renderSeconds": 262.194,
+  "durationSec": 41.3,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "remotionVersion": "4.0.549"
+}

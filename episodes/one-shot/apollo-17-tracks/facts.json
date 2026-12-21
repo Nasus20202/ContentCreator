@@ -1,0 +1,79 @@
+{
+  "facts": [
+    {
+      "id": "image",
+      "statement": "LRO captured this view of the Apollo 17 site in August 2011 from about 22 kilometres up, the sharpest from space at that time.",
+      "values": [
+        2011,
+        22,
+        17
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/",
+        "title": "Apollo 17 Site: A Sharper View",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "landing",
+      "statement": "Apollo 17 landed Challenger in the Taurus-Littrow valley on 11 December 1972. Gene Cernan and Harrison Schmitt were the last people to set foot on the Moon.",
+      "values": [
+        11,
+        1972,
+        17
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/wp-content/uploads/2024/01/lro-apollo-17-litho.pdf",
+        "title": "Lunar Reconnaissance Orbiter: Viewing Traces of Previous Explorers",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "tracks",
+      "statement": "The LRO image shows the dual tracks of the lunar rover and the foot trails of the astronauts, including the last path made on the Moon by humans.",
+      "values": [
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites",
+        "title": "New LROC images offer sharper views of Apollo 12, 14, 17 sites",
+        "publisher": "ASU News",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "rover",
+      "statement": "Cernan and Schmitt drove the Lunar Roving Vehicle over 35 km during their stay.",
+      "values": [
+        35
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/wp-content/uploads/2024/01/lro-apollo-17-litho.pdf",
+        "title": "Lunar Reconnaissance Orbiter: Viewing Traces of Previous Explorers",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "age",
+      "statement": "From December 1972 to August 2011 is 38 years and 8 months, so the tracks were more than 38 years old in the image.",
+      "values": [
+        38
+      ],
+      "source": {
+        "type": "computed",
+        "method": "date difference",
+        "inputs": {
+          "from": "1972-12-14",
+          "to": "2011-08"
+        }
+      }
+    }
+  ]
+}

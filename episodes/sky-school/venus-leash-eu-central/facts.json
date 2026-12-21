@@ -1,0 +1,132 @@
+{
+  "facts": [
+    {
+      "id": "episode-location",
+      "statement": "Positions are computed for central Europe (50°N, 15°E).",
+      "values": [
+        50,
+        15
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw"
+        }
+      }
+    },
+    {
+      "id": "venus-now",
+      "statement": "On Mon 11 Jan 2027 at 50°N 15°E Venus rises at 04:14 and the Sun at 07:55 CET: 3 hours 41 minutes (more than three and a half hours) earlier. At 06:30 CET Venus stands in the south-east, 16° up, with the Sun 13° below the horizon.",
+      "values": [
+        11,
+        3.5,
+        3.68
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "timeZone": "Europe/Warsaw",
+          "date": "2027-01-11"
+        }
+      }
+    },
+    {
+      "id": "venus-limit",
+      "statement": "From 2000 to 2050 the greatest angle between Venus and the Sun lies between 45.4° and 47.2°: never more than about 47 degrees. It was at greatest elongation, 47.0°, on 3 January 2027. Horizon to overhead is 90°, so 47° is about half.",
+      "values": [
+        47.2,
+        46.95,
+        47
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "method": "SearchMaxElongation, 2000-01-01 to 2051-01-01"
+        }
+      }
+    },
+    {
+      "id": "venus-inside",
+      "statement": "On 11 Jan 2027 Venus is 0.719 AU from the Sun and Earth 0.983 AU: the orbit of Venus lies inside ours.",
+      "values": [],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "date": "2027-01-11T06:00Z"
+        }
+      }
+    },
+    {
+      "id": "mars-opposition",
+      "statement": "Mars orbits outside Earth (1.65 AU) and is at opposition, opposite the Sun, on 19 February 2027 (15:44 UTC), when it is up all night.",
+      "values": [
+        19,
+        2027
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "method": "SearchRelativeLongitude(Mars, 0)"
+        }
+      }
+    },
+    {
+      "id": "venus-phase",
+      "statement": "On 11 January 2027 Venus is 54% illuminated, about half lit. Only a telescope shows it.",
+      "values": [
+        54
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "method": "Illumination(Venus)"
+        }
+      }
+    },
+    {
+      "id": "brightness",
+      "statement": "Venus is the brightest planet in the sky this week: magnitude -4.5, against Jupiter -2.5 and Mars -0.5.",
+      "values": [
+        -4.5,
+        -2.5,
+        -0.5
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "date": "2027-01-14"
+        }
+      }
+    },
+    {
+      "id": "moon-saturn-time",
+      "statement": "The Moon and Saturn are well placed on Thu 14 Jan 2027 around 7 p.m. CET (19:00), when it is dark (Sun 24° below the horizon) and Saturn is 35° up in the south-west.",
+      "values": [
+        7,
+        19,
+        35,
+        14
+      ],
+      "source": {
+        "type": "computed",
+        "method": "astronomy-engine@2",
+        "inputs": {
+          "lat": 50,
+          "lon": 15,
+          "time": "2027-01-14T18:00Z"
+        }
+      }
+    }
+  ]
+}

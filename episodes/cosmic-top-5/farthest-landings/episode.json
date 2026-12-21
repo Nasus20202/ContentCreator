@@ -1,0 +1,20 @@
+{
+  "id": "cosmic-top-5-farthest-landings",
+  "series": "cosmic-top-5",
+  "createdAt": "2026-12-21T20:30:46.371Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "87e549f923cdea39",
+    "factcheckedPlan": "87e549f923cdea39",
+    "narration": "f4631a024063e502",
+    "video": "ef3bab2d9b40097f1efa3633f60bcdb1009db5318cf7279491ec4e402212e3c3"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-21T20:59:20.622Z",
+      "videoSha256": "ef3bab2d9b40097f1efa3633f60bcdb1009db5318cf7279491ec4e402212e3c3"
+    }
+  ]
+}

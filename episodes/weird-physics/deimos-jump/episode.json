@@ -1,0 +1,20 @@
+{
+  "id": "weird-physics-deimos-jump",
+  "series": "weird-physics",
+  "createdAt": "2026-12-21T20:30:48.424Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "89be4104a24f08ee",
+    "factcheckedPlan": "89be4104a24f08ee",
+    "narration": "b848eabf3fb6820c",
+    "video": "31ac491d01be65da026cac3af0d81d67c8d1f45960eae9d3d0a622c9c89e4a79"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-21T20:59:25.182Z",
+      "videoSha256": "31ac491d01be65da026cac3af0d81d67c8d1f45960eae9d3d0a622c9c89e4a79"
+    }
+  ]
+}

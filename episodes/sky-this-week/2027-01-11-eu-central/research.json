@@ -1,0 +1,140 @@
+{
+  "kind": "sky-week",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "window": {
+    "start": "2027-01-10T23:00:00.000Z",
+    "end": "2027-01-17T23:00:00.000Z"
+  },
+  "generatedAt": "2026-12-21T20:27:23.556Z",
+  "engine": "astronomy-engine@2",
+  "events": [
+    {
+      "id": "moon-saturn-2027-01-14",
+      "kind": "moon-pass",
+      "title": "Moon near Saturn (5.5°)",
+      "time": "2027-01-14T12:04:50.062Z",
+      "score": 42,
+      "bodies": [
+        "Moon",
+        "Saturn"
+      ],
+      "viewing": {
+        "bestLocal": "Thu 14 Jan, 18:54",
+        "bestUtc": "2027-01-14T17:54:50.062Z",
+        "azimuth": 215.9,
+        "altitude": 35.7,
+        "direction": "south-west"
+      },
+      "factIds": [
+        "moon-saturn-2027-01-14-sep",
+        "moon-saturn-2027-01-14-illum",
+        "moon-saturn-2027-01-14-view"
+      ],
+      "notes": []
+    },
+    {
+      "id": "visible-venus-2027-01-14",
+      "kind": "planet-visibility",
+      "title": "Venus visible (mag -4.5)",
+      "time": "2027-01-14T05:20:00.000Z",
+      "score": 38,
+      "bodies": [
+        "Venus"
+      ],
+      "viewing": {
+        "bestLocal": "Thu 14 Jan, 06:20",
+        "bestUtc": "2027-01-14T05:20:00.000Z",
+        "azimuth": 143.4,
+        "altitude": 14.1,
+        "direction": "south-east"
+      },
+      "factIds": [
+        "visible-venus-2027-01-14"
+      ],
+      "notes": []
+    },
+    {
+      "id": "visible-jupiter-2027-01-14",
+      "kind": "planet-visibility",
+      "title": "Jupiter visible (mag -2.5)",
+      "time": "2027-01-13T23:10:00.000Z",
+      "score": 30,
+      "bodies": [
+        "Jupiter"
+      ],
+      "viewing": {
+        "bestLocal": "Thu 14 Jan, 00:10",
+        "bestUtc": "2027-01-13T23:10:00.000Z",
+        "azimuth": 132.4,
+        "altitude": 45.4,
+        "direction": "south-east"
+      },
+      "factIds": [
+        "visible-jupiter-2027-01-14"
+      ],
+      "notes": []
+    },
+    {
+      "id": "visible-mars-2027-01-14",
+      "kind": "planet-visibility",
+      "title": "Mars visible (mag -0.5)",
+      "time": "2027-01-14T00:30:00.000Z",
+      "score": 22,
+      "bodies": [
+        "Mars"
+      ],
+      "viewing": {
+        "bestLocal": "Thu 14 Jan, 01:30",
+        "bestUtc": "2027-01-14T00:30:00.000Z",
+        "azimuth": 140.1,
+        "altitude": 45,
+        "direction": "south-east"
+      },
+      "factIds": [
+        "visible-mars-2027-01-14"
+      ],
+      "notes": []
+    },
+    {
+      "id": "visible-saturn-2027-01-14",
+      "kind": "planet-visibility",
+      "title": "Saturn visible (mag 0.7)",
+      "time": "2027-01-14T18:00:00.000Z",
+      "score": 17,
+      "bodies": [
+        "Saturn"
+      ],
+      "viewing": {
+        "bestLocal": "Thu 14 Jan, 19:00",
+        "bestUtc": "2027-01-14T18:00:00.000Z",
+        "azimuth": 217.4,
+        "altitude": 35.2,
+        "direction": "south-west"
+      },
+      "factIds": [
+        "visible-saturn-2027-01-14"
+      ],
+      "notes": []
+    },
+    {
+      "id": "phase-first-quarter-2027-01-15",
+      "kind": "moon-phase",
+      "title": "First Quarter",
+      "time": "2027-01-15T20:35:05.099Z",
+      "score": 10,
+      "bodies": [
+        "Moon"
+      ],
+      "factIds": [
+        "phase-first-quarter-2027-01-15"
+      ],
+      "notes": []
+    }
+  ]
+}

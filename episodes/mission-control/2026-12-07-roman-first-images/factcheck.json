@@ -1,0 +1,176 @@
+{
+  "checkedAt": "2026-12-21T20:50:05.260Z",
+  "planHash": "003468a78068ec4b",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "launch",
+        "where": "narration[1]",
+        "text": "This is the Carina Nebula, about 7,500 light-years away.",
+        "number": 7500,
+        "raw": "7500",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "launch",
+        "where": "narration[2]",
+        "text": "The full picture has more than a billion pixels.",
+        "number": 1000000000,
+        "raw": "a billion",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "launch",
+        "where": "chips[0]",
+        "text": "CARINA NEBULA · 7,500 LIGHT-YEARS",
+        "number": 7500,
+        "raw": "7500",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "launch",
+        "where": "chips[1]",
+        "text": "MORE THAN A BILLION PIXELS",
+        "number": 1000000000,
+        "raw": "a billion",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "speed",
+        "where": "narration[0]",
+        "text": "Roman needed nine hours for it.",
+        "number": 9,
+        "raw": "nine",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "speed",
+        "where": "chips[0]",
+        "text": "9 HOURS, NOT A MONTH",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "why",
+        "where": "narration[0]",
+        "text": "The trick is its wide view: at least a hundred times larger than Hubble's.",
+        "number": 100,
+        "raw": "a hundred",
+        "matchedFact": "fov"
+      },
+      {
+        "sceneId": "why",
+        "where": "factCard",
+        "text": "100× Hubble's field of view, at least",
+        "number": 100,
+        "raw": "100×",
+        "matchedFact": "fov"
+      },
+      {
+        "sceneId": "center",
+        "where": "narration[1]",
+        "text": "More than 300 million stars, in under a day.",
+        "number": 300,
+        "raw": "300",
+        "matchedFact": "center"
+      },
+      {
+        "sceneId": "center",
+        "where": "chips[0]",
+        "text": "300 MILLION STARS",
+        "number": 300,
+        "raw": "300",
+        "matchedFact": "center"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "NASA's new space telescope just showed us 300 million stars 🔭",
+        "number": 300,
+        "raw": "300",
+        "matchedFact": "center"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 7,
+        "raw": "7",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 30,
+        "raw": "30",
+        "matchedFact": "launch"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 2026,
+        "raw": "2026",
+        "matchedFact": "release"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 1000000000,
+        "raw": "a billion",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 9,
+        "raw": "9",
+        "matchedFact": "carina"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 300,
+        "raw": "300",
+        "matchedFact": "center"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "science-start"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "science-start"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:50:07.999Z",
+    "verdict": "pass",
+    "notes": "Tense checked for publication on 6 Jan 2027: 'NASA expected full science to begin by January 1st', no claim that it started. Billion pixels, 7,500 light-years, 9 hours vs over a month, 300 million stars in under a day, field of view at least 100 times Hubble's: each matches the NASA page cited. Launch 30 Aug 2026. Infrared colour note in the description."
+  }
+}

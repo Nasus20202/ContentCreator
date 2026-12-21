@@ -1,0 +1,216 @@
+{
+  "facts": [
+    {
+      "id": "deimos",
+      "statement": "Deimos is the smaller of the two moons of Mars.",
+      "values": [
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/mars/moons/deimos/",
+        "title": "Deimos",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "deimos-data",
+      "statement": "JPL: Deimos GM 0.0000962 km3/s2, mean radius 6.2 km (12.4 km across).",
+      "values": [
+        6.2,
+        12.4
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+        "title": "Planetary Satellite Physical Parameters",
+        "publisher": "NASA JPL Solar System Dynamics",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "gravity",
+      "statement": "Surface gravity on Deimos is about 0.0025 m/s2, about 3,900 times weaker than on Earth (9.82 m/s2).",
+      "values": [
+        3924
+      ],
+      "source": {
+        "type": "computed",
+        "method": "g = GM/R^2",
+        "inputs": {
+          "GM_km3_s2": {
+            "Deimos": 0.0000962,
+            "Phobos": 0.0007087,
+            "Moon": 4902.8,
+            "Earth": 398600
+          },
+          "R_km": {
+            "Deimos": 6.2,
+            "Phobos": 11.08,
+            "Moon": 1737.4
+          },
+          "source": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "launch": "speed of a 0.5 m vertical jump on Earth, g=9.82",
+          "ignored": "spin, Mars tide, irregular shape, spacesuit"
+        }
+      }
+    },
+    {
+      "id": "jump-earth",
+      "statement": "A jump that lifts you half a metre (0.5 m) on Earth starts at about 11 km/h (3.13 m/s).",
+      "values": [
+        0.5,
+        11.28
+      ],
+      "source": {
+        "type": "computed",
+        "method": "v = sqrt(2 g h)",
+        "inputs": {
+          "GM_km3_s2": {
+            "Deimos": 0.0000962,
+            "Phobos": 0.0007087,
+            "Moon": 4902.8,
+            "Earth": 398600
+          },
+          "R_km": {
+            "Deimos": 6.2,
+            "Phobos": 11.08,
+            "Moon": 1737.4
+          },
+          "source": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "launch": "speed of a 0.5 m vertical jump on Earth, g=9.82",
+          "ignored": "spin, Mars tide, irregular shape, spacesuit"
+        }
+      }
+    },
+    {
+      "id": "jump-moon",
+      "statement": "The same take-off speed on Earth's Moon lifts you about 3 metres.",
+      "values": [
+        3.02
+      ],
+      "source": {
+        "type": "computed",
+        "method": "energy conservation with GM and mean radius from JPL SSD: v^2/2 = GM(1/R - 1/(R+h)); flight time by numerical integration",
+        "inputs": {
+          "GM_km3_s2": {
+            "Deimos": 0.0000962,
+            "Phobos": 0.0007087,
+            "Moon": 4902.8,
+            "Earth": 398600
+          },
+          "R_km": {
+            "Deimos": 6.2,
+            "Phobos": 11.08,
+            "Moon": 1737.4
+          },
+          "source": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "launch": "speed of a 0.5 m vertical jump on Earth, g=9.82",
+          "ignored": "spin, Mars tide, irregular shape, spacesuit"
+        }
+      }
+    },
+    {
+      "id": "jump-deimos",
+      "statement": "The same take-off speed on Deimos lifts you about 2.9 km, almost three kilometres.",
+      "values": [
+        2.87,
+        3
+      ],
+      "source": {
+        "type": "computed",
+        "method": "energy conservation with GM and mean radius from JPL SSD: v^2/2 = GM(1/R - 1/(R+h)); flight time by numerical integration",
+        "inputs": {
+          "GM_km3_s2": {
+            "Deimos": 0.0000962,
+            "Phobos": 0.0007087,
+            "Moon": 4902.8,
+            "Earth": 398600
+          },
+          "R_km": {
+            "Deimos": 6.2,
+            "Phobos": 11.08,
+            "Moon": 1737.4
+          },
+          "source": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "launch": "speed of a 0.5 m vertical jump on Earth, g=9.82",
+          "ignored": "spin, Mars tide, irregular shape, spacesuit"
+        }
+      }
+    },
+    {
+      "id": "jump-time",
+      "statement": "That jump on Deimos lasts about 70 minutes from take-off to landing (over an hour).",
+      "values": [
+        69.75,
+        70
+      ],
+      "source": {
+        "type": "computed",
+        "method": "energy conservation with GM and mean radius from JPL SSD: v^2/2 = GM(1/R - 1/(R+h)); flight time by numerical integration",
+        "inputs": {
+          "GM_km3_s2": {
+            "Deimos": 0.0000962,
+            "Phobos": 0.0007087,
+            "Moon": 4902.8,
+            "Earth": 398600
+          },
+          "R_km": {
+            "Deimos": 6.2,
+            "Phobos": 11.08,
+            "Moon": 1737.4
+          },
+          "source": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "launch": "speed of a 0.5 m vertical jump on Earth, g=9.82",
+          "ignored": "spin, Mars tide, irregular shape, spacesuit"
+        }
+      }
+    },
+    {
+      "id": "escape",
+      "statement": "Escape speed is about 20 km/h on Deimos and about 41 km/h on Phobos; anything faster leaves the moon and ends up orbiting Mars.",
+      "values": [
+        20.05,
+        40.72,
+        20,
+        41
+      ],
+      "source": {
+        "type": "computed",
+        "method": "v = sqrt(2GM/R)",
+        "inputs": {
+          "GM_km3_s2": {
+            "Deimos": 0.0000962,
+            "Phobos": 0.0007087,
+            "Moon": 4902.8,
+            "Earth": 398600
+          },
+          "R_km": {
+            "Deimos": 6.2,
+            "Phobos": 11.08,
+            "Moon": 1737.4
+          },
+          "source": "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "launch": "speed of a 0.5 m vertical jump on Earth, g=9.82",
+          "ignored": "spin, Mars tide, irregular shape, spacesuit"
+        }
+      }
+    },
+    {
+      "id": "young-jump",
+      "statement": "Astronaut John Young leapt from the lunar surface as he saluted the flag during Apollo 16 in April 1972.",
+      "values": [
+        16,
+        1972
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://images.nasa.gov/details/as16-113-18339",
+        "title": "Astronaut John Young leaps from lunar surface to salute flag",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    }
+  ]
+}

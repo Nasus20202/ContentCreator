@@ -1,0 +1,164 @@
+{
+  "checkedAt": "2026-12-21T20:58:38.170Z",
+  "videoSha256": "b98391e683e233cc74c12d8833a6630934d4e0a8e0614688a160ecbca47beb0d",
+  "automated": [
+    {
+      "name": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video-codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "name": "audio-present",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "48.80 s (limit 60 s)"
+    },
+    {
+      "name": "duration-matches-timeline",
+      "ok": true,
+      "detail": "video 48.80 s vs timeline 48.70 s"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-14.2 LUFS (target -18…-11)"
+    },
+    {
+      "name": "true-peak",
+      "ok": true,
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "no-black-gaps",
+      "ok": true,
+      "detail": "none"
+    }
+  ],
+  "frames": [
+    {
+      "file": "qa/00-hook-0.jpg",
+      "sceneId": "hook",
+      "tSec": 0.75
+    },
+    {
+      "file": "qa/00-hook-1.jpg",
+      "sceneId": "hook",
+      "tSec": 3.87
+    },
+    {
+      "file": "qa/01-launch-0.jpg",
+      "sceneId": "launch",
+      "tSec": 4.72
+    },
+    {
+      "file": "qa/01-launch-1.jpg",
+      "sceneId": "launch",
+      "tSec": 7.74
+    },
+    {
+      "file": "qa/01-launch-2.jpg",
+      "sceneId": "launch",
+      "tSec": 12.31
+    },
+    {
+      "file": "qa/01-launch-3.jpg",
+      "sceneId": "launch",
+      "tSec": 14.73
+    },
+    {
+      "file": "qa/02-speed-0.jpg",
+      "sceneId": "speed",
+      "tSec": 15.58
+    },
+    {
+      "file": "qa/02-speed-1.jpg",
+      "sceneId": "speed",
+      "tSec": 17.6
+    },
+    {
+      "file": "qa/02-speed-2.jpg",
+      "sceneId": "speed",
+      "tSec": 19.83
+    },
+    {
+      "file": "qa/03-why-0.jpg",
+      "sceneId": "why",
+      "tSec": 20.68
+    },
+    {
+      "file": "qa/03-why-1.jpg",
+      "sceneId": "why",
+      "tSec": 24.27
+    },
+    {
+      "file": "qa/04-center-0.jpg",
+      "sceneId": "center",
+      "tSec": 25.12
+    },
+    {
+      "file": "qa/04-center-1.jpg",
+      "sceneId": "center",
+      "tSec": 29.68
+    },
+    {
+      "file": "qa/04-center-2.jpg",
+      "sceneId": "center",
+      "tSec": 32.37
+    },
+    {
+      "file": "qa/05-next-0.jpg",
+      "sceneId": "next",
+      "tSec": 33.22
+    },
+    {
+      "file": "qa/05-next-1.jpg",
+      "sceneId": "next",
+      "tSec": 37.73
+    },
+    {
+      "file": "qa/05-next-2.jpg",
+      "sceneId": "next",
+      "tSec": 41.6
+    },
+    {
+      "file": "qa/05-next-3.jpg",
+      "sceneId": "next",
+      "tSec": 44.5
+    },
+    {
+      "file": "qa/06-outro-0.jpg",
+      "sceneId": "outro",
+      "tSec": 45.35
+    },
+    {
+      "file": "qa/06-outro-1.jpg",
+      "sceneId": "outro",
+      "tSec": 48.6
+    },
+    {
+      "file": "qa/cover.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    },
+    {
+      "file": "qa/cover-grid.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    }
+  ],
+  "visualReview": {
+    "actor": "claude",
+    "at": "2026-12-21T20:59:18.235Z",
+    "verdict": "pass",
+    "notes": "Read all 22 frames + cover/cover-grid. Carina, Cliffs and galactic-centre crops fill the frame (centre image now starts at 1.08 zoom: earlier render showed the mosaic's black border and ticks); chips appear with their sentences and sit clear of the badge; captions and credit legible in safe zone; 99x->100x fact card count-up settles; outro clean. Cover: title over Carina, no captions. Motion/voice/music not judged from stills."
+  }
+}

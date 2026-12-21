@@ -1,0 +1,27 @@
+{
+  "id": "sky-school-venus-leash-eu-central",
+  "series": "sky-school",
+  "createdAt": "2026-12-21T20:30:51.441Z",
+  "stage": "approved",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "hashes": {
+    "plan": "3f333c20efda3777",
+    "factcheckedPlan": "3f333c20efda3777",
+    "narration": "cd4bc1c27ba83ec0",
+    "video": "8a149d06fbd5382c6087de9ec44847a1c57c7c5ba207e09a9409424e6cbd3497"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-21T21:03:43.545Z",
+      "videoSha256": "8a149d06fbd5382c6087de9ec44847a1c57c7c5ba207e09a9409424e6cbd3497"
+    }
+  ]
+}

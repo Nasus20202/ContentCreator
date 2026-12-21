@@ -1,0 +1,144 @@
+{
+  "checkedAt": "2026-12-21T20:58:09.500Z",
+  "planHash": "f0800c4063a51517",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "how",
+        "where": "narration[0]",
+        "text": "NASA's Lunar Reconnaissance Orbiter took this photo in 2011, from about 22 kilometres up.",
+        "number": 2011,
+        "raw": "2011",
+        "matchedFact": "image"
+      },
+      {
+        "sceneId": "how",
+        "where": "narration[0]",
+        "text": "NASA's Lunar Reconnaissance Orbiter took this photo in 2011, from about 22 kilometres up.",
+        "number": 22,
+        "raw": "22",
+        "matchedFact": "image"
+      },
+      {
+        "sceneId": "how",
+        "where": "chips[0]",
+        "text": "TAKEN FROM 22 KM UP",
+        "number": 22,
+        "raw": "22",
+        "matchedFact": "image"
+      },
+      {
+        "sceneId": "lander",
+        "where": "narration[0]",
+        "text": "This bright spot is the base of Challenger, the Apollo 17 lander.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "landing"
+      },
+      {
+        "sceneId": "lander",
+        "where": "narration[1]",
+        "text": "It touched down in December 1972, with the last people to stand on the Moon.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "landing"
+      },
+      {
+        "sceneId": "rover",
+        "where": "narration[1]",
+        "text": "They drove it more than 35 kilometres.",
+        "number": 35,
+        "raw": "35",
+        "matchedFact": "rover"
+      },
+      {
+        "sceneId": "rover",
+        "where": "chips[0]",
+        "text": "OVER 35 KM ON THE MOON",
+        "number": 35,
+        "raw": "35",
+        "matchedFact": "rover"
+      },
+      {
+        "sceneId": "age",
+        "where": "narration[0]",
+        "text": "When this photo was taken, the tracks were already 38 years old.",
+        "number": 38,
+        "raw": "38",
+        "matchedFact": "age"
+      },
+      {
+        "sceneId": "age",
+        "where": "chips[0]",
+        "text": "38 YEARS OLD, STILL SHARP",
+        "number": 38,
+        "raw": "38",
+        "matchedFact": "age"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "image"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 2011,
+        "raw": "2011",
+        "matchedFact": "image"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 22,
+        "raw": "22",
+        "matchedFact": "image"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "landing"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 1972,
+        "raw": "1972",
+        "matchedFact": "landing"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 35,
+        "raw": "35",
+        "matchedFact": "rover"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+        "number": 38,
+        "raw": "38",
+        "matchedFact": "age"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:58:10.877Z",
+    "verdict": "pass",
+    "notes": "2011, about 22 km, Challenger descent stage, rover tracks vs foot trails, last path made by humans, 35 km driven, landing 11 Dec 1972: each matches NASA/ASU pages. 38 years: Dec 1972 to Aug 2011 = 38 y 8 mo. 'Last path anyone has made on the Moon' still true: no crewed landing since."
+  }
+}

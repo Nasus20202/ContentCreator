@@ -1,0 +1,803 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "071194c5a0b456ec",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 3.706,
+      "sentences": [
+        {
+          "text": "These are the first images from NASA's new space telescope.",
+          "start": 0.15,
+          "end": 3.426,
+          "words": [
+            {
+              "w": "These",
+              "start": 0.15,
+              "end": 0.468
+            },
+            {
+              "w": "are",
+              "start": 0.468,
+              "end": 0.696
+            },
+            {
+              "w": "the",
+              "start": 0.696,
+              "end": 0.923
+            },
+            {
+              "w": "first",
+              "start": 0.923,
+              "end": 1.242
+            },
+            {
+              "w": "images",
+              "start": 1.242,
+              "end": 1.606
+            },
+            {
+              "w": "from",
+              "start": 1.606,
+              "end": 1.879
+            },
+            {
+              "w": "NASA's",
+              "start": 1.879,
+              "end": 2.243
+            },
+            {
+              "w": "new",
+              "start": 2.243,
+              "end": 2.47
+            },
+            {
+              "w": "space",
+              "start": 2.47,
+              "end": 2.789
+            },
+            {
+              "w": "telescope.",
+              "start": 2.789,
+              "end": 3.426
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "launch",
+      "audioFile": "voice/launch.wav",
+      "duration": 10.603,
+      "sentences": [
+        {
+          "text": "It's called Roman, and it launched on August 30th.",
+          "start": 0.15,
+          "end": 2.89,
+          "words": [
+            {
+              "w": "It's",
+              "start": 0.15,
+              "end": 0.407
+            },
+            {
+              "w": "called",
+              "start": 0.407,
+              "end": 0.749
+            },
+            {
+              "w": "Roman,",
+              "start": 0.749,
+              "end": 1.178
+            },
+            {
+              "w": "and",
+              "start": 1.178,
+              "end": 1.392
+            },
+            {
+              "w": "it",
+              "start": 1.392,
+              "end": 1.563
+            },
+            {
+              "w": "launched",
+              "start": 1.563,
+              "end": 1.991
+            },
+            {
+              "w": "on",
+              "start": 1.991,
+              "end": 2.162
+            },
+            {
+              "w": "August",
+              "start": 2.162,
+              "end": 2.505
+            },
+            {
+              "w": "30th.",
+              "start": 2.505,
+              "end": 2.89
+            }
+          ]
+        },
+        {
+          "text": "This is the Carina Nebula, about 7,500 light-years away.",
+          "start": 3.17,
+          "end": 7.466,
+          "words": [
+            {
+              "w": "This",
+              "start": 3.17,
+              "end": 3.549
+            },
+            {
+              "w": "is",
+              "start": 3.549,
+              "end": 3.802
+            },
+            {
+              "w": "the",
+              "start": 3.802,
+              "end": 4.118
+            },
+            {
+              "w": "Carina",
+              "start": 4.118,
+              "end": 4.623
+            },
+            {
+              "w": "Nebula,",
+              "start": 4.623,
+              "end": 5.318
+            },
+            {
+              "w": "about",
+              "start": 5.318,
+              "end": 5.76
+            },
+            {
+              "w": "7,500",
+              "start": 5.76,
+              "end": 6.139
+            },
+            {
+              "w": "light-years",
+              "start": 6.139,
+              "end": 6.898
+            },
+            {
+              "w": "away.",
+              "start": 6.898,
+              "end": 7.466
+            }
+          ]
+        },
+        {
+          "text": "The full picture has more than a billion pixels.",
+          "start": 7.746,
+          "end": 10.323,
+          "words": [
+            {
+              "w": "The",
+              "start": 7.746,
+              "end": 7.961
+            },
+            {
+              "w": "full",
+              "start": 7.961,
+              "end": 8.219
+            },
+            {
+              "w": "picture",
+              "start": 8.219,
+              "end": 8.605
+            },
+            {
+              "w": "has",
+              "start": 8.605,
+              "end": 8.82
+            },
+            {
+              "w": "more",
+              "start": 8.82,
+              "end": 9.078
+            },
+            {
+              "w": "than",
+              "start": 9.078,
+              "end": 9.335
+            },
+            {
+              "w": "a",
+              "start": 9.335,
+              "end": 9.464
+            },
+            {
+              "w": "billion",
+              "start": 9.464,
+              "end": 9.851
+            },
+            {
+              "w": "pixels.",
+              "start": 9.851,
+              "end": 10.323
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "speed",
+      "audioFile": "voice/speed.wav",
+      "duration": 4.844,
+      "sentences": [
+        {
+          "text": "Roman needed nine hours for it.",
+          "start": 0.15,
+          "end": 1.882,
+          "words": [
+            {
+              "w": "Roman",
+              "start": 0.15,
+              "end": 0.453
+            },
+            {
+              "w": "needed",
+              "start": 0.453,
+              "end": 0.799
+            },
+            {
+              "w": "nine",
+              "start": 0.799,
+              "end": 1.059
+            },
+            {
+              "w": "hours",
+              "start": 1.059,
+              "end": 1.362
+            },
+            {
+              "w": "for",
+              "start": 1.362,
+              "end": 1.579
+            },
+            {
+              "w": "it.",
+              "start": 1.579,
+              "end": 1.882
+            }
+          ]
+        },
+        {
+          "text": "Earlier telescopes would have taken more than a month.",
+          "start": 2.162,
+          "end": 4.564,
+          "words": [
+            {
+              "w": "Earlier",
+              "start": 2.162,
+              "end": 2.489
+            },
+            {
+              "w": "telescopes",
+              "start": 2.489,
+              "end": 2.926
+            },
+            {
+              "w": "would",
+              "start": 2.926,
+              "end": 3.181
+            },
+            {
+              "w": "have",
+              "start": 3.181,
+              "end": 3.399
+            },
+            {
+              "w": "taken",
+              "start": 3.399,
+              "end": 3.654
+            },
+            {
+              "w": "more",
+              "start": 3.654,
+              "end": 3.872
+            },
+            {
+              "w": "than",
+              "start": 3.872,
+              "end": 4.091
+            },
+            {
+              "w": "a",
+              "start": 4.091,
+              "end": 4.2
+            },
+            {
+              "w": "month.",
+              "start": 4.2,
+              "end": 4.564
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 4.16,
+      "sentences": [
+        {
+          "text": "The trick is its wide view: at least a hundred times larger than Hubble's.",
+          "start": 0.15,
+          "end": 3.88,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.351
+            },
+            {
+              "w": "trick",
+              "start": 0.351,
+              "end": 0.631
+            },
+            {
+              "w": "is",
+              "start": 0.631,
+              "end": 0.792
+            },
+            {
+              "w": "its",
+              "start": 0.792,
+              "end": 0.992
+            },
+            {
+              "w": "wide",
+              "start": 0.992,
+              "end": 1.233
+            },
+            {
+              "w": "view:",
+              "start": 1.233,
+              "end": 1.594
+            },
+            {
+              "w": "at",
+              "start": 1.594,
+              "end": 1.754
+            },
+            {
+              "w": "least",
+              "start": 1.754,
+              "end": 2.035
+            },
+            {
+              "w": "a",
+              "start": 2.035,
+              "end": 2.155
+            },
+            {
+              "w": "hundred",
+              "start": 2.155,
+              "end": 2.516
+            },
+            {
+              "w": "times",
+              "start": 2.516,
+              "end": 2.797
+            },
+            {
+              "w": "larger",
+              "start": 2.797,
+              "end": 3.118
+            },
+            {
+              "w": "than",
+              "start": 3.118,
+              "end": 3.358
+            },
+            {
+              "w": "Hubble's.",
+              "start": 3.358,
+              "end": 3.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "center",
+      "audioFile": "voice/center.wav",
+      "duration": 7.817,
+      "sentences": [
+        {
+          "text": "Here it looks at the heart of our galaxy, in infrared light that slips through dust.",
+          "start": 0.15,
+          "end": 4.436,
+          "words": [
+            {
+              "w": "Here",
+              "start": 0.15,
+              "end": 0.395
+            },
+            {
+              "w": "it",
+              "start": 0.395,
+              "end": 0.558
+            },
+            {
+              "w": "looks",
+              "start": 0.558,
+              "end": 0.844
+            },
+            {
+              "w": "at",
+              "start": 0.844,
+              "end": 1.007
+            },
+            {
+              "w": "the",
+              "start": 1.007,
+              "end": 1.211
+            },
+            {
+              "w": "heart",
+              "start": 1.211,
+              "end": 1.497
+            },
+            {
+              "w": "of",
+              "start": 1.497,
+              "end": 1.66
+            },
+            {
+              "w": "our",
+              "start": 1.66,
+              "end": 1.864
+            },
+            {
+              "w": "galaxy,",
+              "start": 1.864,
+              "end": 2.314
+            },
+            {
+              "w": "in",
+              "start": 2.314,
+              "end": 2.477
+            },
+            {
+              "w": "infrared",
+              "start": 2.477,
+              "end": 2.885
+            },
+            {
+              "w": "light",
+              "start": 2.885,
+              "end": 3.171
+            },
+            {
+              "w": "that",
+              "start": 3.171,
+              "end": 3.416
+            },
+            {
+              "w": "slips",
+              "start": 3.416,
+              "end": 3.701
+            },
+            {
+              "w": "through",
+              "start": 3.701,
+              "end": 4.069
+            },
+            {
+              "w": "dust.",
+              "start": 4.069,
+              "end": 4.436
+            }
+          ]
+        },
+        {
+          "text": "More than 300 million stars, in under a day.",
+          "start": 4.716,
+          "end": 7.537,
+          "words": [
+            {
+              "w": "More",
+              "start": 4.716,
+              "end": 5.008
+            },
+            {
+              "w": "than",
+              "start": 5.008,
+              "end": 5.3
+            },
+            {
+              "w": "300",
+              "start": 5.3,
+              "end": 5.543
+            },
+            {
+              "w": "million",
+              "start": 5.543,
+              "end": 5.981
+            },
+            {
+              "w": "stars,",
+              "start": 5.981,
+              "end": 6.467
+            },
+            {
+              "w": "in",
+              "start": 6.467,
+              "end": 6.661
+            },
+            {
+              "w": "under",
+              "start": 6.661,
+              "end": 7.002
+            },
+            {
+              "w": "a",
+              "start": 7.002,
+              "end": 7.148
+            },
+            {
+              "w": "day.",
+              "start": 7.148,
+              "end": 7.537
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "next",
+      "audioFile": "voice/next.wav",
+      "duration": 11.876,
+      "sentences": [
+        {
+          "text": "Next, it will watch stars like these for tiny flickers that give away planets.",
+          "start": 0.15,
+          "end": 4.386,
+          "words": [
+            {
+              "w": "Next,",
+              "start": 0.15,
+              "end": 0.543
+            },
+            {
+              "w": "it",
+              "start": 0.543,
+              "end": 0.718
+            },
+            {
+              "w": "will",
+              "start": 0.718,
+              "end": 0.98
+            },
+            {
+              "w": "watch",
+              "start": 0.98,
+              "end": 1.285
+            },
+            {
+              "w": "stars",
+              "start": 1.285,
+              "end": 1.591
+            },
+            {
+              "w": "like",
+              "start": 1.591,
+              "end": 1.853
+            },
+            {
+              "w": "these",
+              "start": 1.853,
+              "end": 2.159
+            },
+            {
+              "w": "for",
+              "start": 2.159,
+              "end": 2.377
+            },
+            {
+              "w": "tiny",
+              "start": 2.377,
+              "end": 2.639
+            },
+            {
+              "w": "flickers",
+              "start": 2.639,
+              "end": 3.076
+            },
+            {
+              "w": "that",
+              "start": 3.076,
+              "end": 3.338
+            },
+            {
+              "w": "give",
+              "start": 3.338,
+              "end": 3.6
+            },
+            {
+              "w": "away",
+              "start": 3.6,
+              "end": 3.862
+            },
+            {
+              "w": "planets.",
+              "start": 3.862,
+              "end": 4.386
+            }
+          ]
+        },
+        {
+          "text": "NASA expected full science to begin by January 1st.",
+          "start": 4.666,
+          "end": 8.253,
+          "words": [
+            {
+              "w": "NASA",
+              "start": 4.666,
+              "end": 5.008
+            },
+            {
+              "w": "expected",
+              "start": 5.008,
+              "end": 5.577
+            },
+            {
+              "w": "full",
+              "start": 5.577,
+              "end": 5.919
+            },
+            {
+              "w": "science",
+              "start": 5.919,
+              "end": 6.431
+            },
+            {
+              "w": "to",
+              "start": 6.431,
+              "end": 6.659
+            },
+            {
+              "w": "begin",
+              "start": 6.659,
+              "end": 7.057
+            },
+            {
+              "w": "by",
+              "start": 7.057,
+              "end": 7.285
+            },
+            {
+              "w": "January",
+              "start": 7.285,
+              "end": 7.797
+            },
+            {
+              "w": "1st.",
+              "start": 7.797,
+              "end": 8.253
+            }
+          ]
+        },
+        {
+          "text": "And everyone gets the data as soon as it is processed.",
+          "start": 8.533,
+          "end": 11.596,
+          "words": [
+            {
+              "w": "And",
+              "start": 8.533,
+              "end": 8.758
+            },
+            {
+              "w": "everyone",
+              "start": 8.758,
+              "end": 9.208
+            },
+            {
+              "w": "gets",
+              "start": 9.208,
+              "end": 9.479
+            },
+            {
+              "w": "the",
+              "start": 9.479,
+              "end": 9.704
+            },
+            {
+              "w": "data",
+              "start": 9.704,
+              "end": 9.974
+            },
+            {
+              "w": "as",
+              "start": 9.974,
+              "end": 10.154
+            },
+            {
+              "w": "soon",
+              "start": 10.154,
+              "end": 10.424
+            },
+            {
+              "w": "as",
+              "start": 10.424,
+              "end": 10.605
+            },
+            {
+              "w": "it",
+              "start": 10.605,
+              "end": 10.785
+            },
+            {
+              "w": "is",
+              "start": 10.785,
+              "end": 10.965
+            },
+            {
+              "w": "processed.",
+              "start": 10.965,
+              "end": 11.596
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 2.24,
+      "sentences": [
+        {
+          "text": "Follow for the next mission milestone.",
+          "start": 0.15,
+          "end": 1.96,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.458
+            },
+            {
+              "w": "for",
+              "start": 0.458,
+              "end": 0.651
+            },
+            {
+              "w": "the",
+              "start": 0.651,
+              "end": 0.843
+            },
+            {
+              "w": "next",
+              "start": 0.843,
+              "end": 1.074
+            },
+            {
+              "w": "mission",
+              "start": 1.074,
+              "end": 1.421
+            },
+            {
+              "w": "milestone.",
+              "start": 1.421,
+              "end": 1.96
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

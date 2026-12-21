@@ -1,0 +1,203 @@
+{
+  "facts": [
+    {
+      "id": "bennu-dist",
+      "statement": "Bennu was 333 million km from Earth when OSIRIS-REx touched it on 20 October 2020 (about 22:00 UTC).",
+      "values": [
+        333
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons API, observer table, geocentric range (CENTER 500@399, quantity 20)",
+        "inputs": {
+          "target": "101955 Bennu",
+          "time": "2020-10-20T22:00Z",
+          "range_km": 333076992
+        }
+      }
+    },
+    {
+      "id": "ryugu-dist",
+      "statement": "Ryugu was 342 million km from Earth when Hayabusa2 first touched down on 22 February 2019 JST (21 February, about 22:30 UTC).",
+      "values": [
+        342
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons API, observer table, geocentric range (CENTER 500@399, quantity 20)",
+        "inputs": {
+          "target": "162173 Ryugu",
+          "time": "2019-02-21T22:00Z",
+          "range_km": 341782295
+        }
+      }
+    },
+    {
+      "id": "mars-dist",
+      "statement": "Mars was 369 million km from Earth when Viking 2 landed on 3 September 1976 at 22:37 UT, the farthest of the successful Mars landings compared (Viking 1 342, Zhurong 319 million km). Mars is at most 401 million km from Earth (NASA fact sheet).",
+      "values": [
+        369,
+        401
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons API, observer table, geocentric range (CENTER 500@399, quantity 20)",
+        "inputs": {
+          "target": "Mars",
+          "time": "1976-09-03T22:00Z..23:00Z",
+          "range_km": [
+            368865573,
+            368882105
+          ]
+        }
+      }
+    },
+    {
+      "id": "comet-dist",
+      "statement": "Comet 67P was 510 million km from Earth when Philae first touched down on 12 November 2014 at 15:34 UTC.",
+      "values": [
+        510
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons API, observer table, geocentric range (CENTER 500@399, quantity 20)",
+        "inputs": {
+          "target": "67P/Churyumov-Gerasimenko",
+          "time": "2014-11-12T16:00Z",
+          "range_km": 510133313
+        }
+      }
+    },
+    {
+      "id": "titan-dist",
+      "statement": "Titan was 1,207 million km (1.2 billion km) from Earth when Huygens landed on 14 January 2005.",
+      "values": [
+        1.207,
+        1207
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons API, observer table, geocentric range (CENTER 500@399, quantity 20)",
+        "inputs": {
+          "target": "Titan (606)",
+          "time": "2005-01-14T12:00Z",
+          "range_km": 1207079002
+        }
+      }
+    },
+    {
+      "id": "ranking",
+      "statement": "Farthest landing on each world by distance from Earth at touchdown, top 5: Titan 1207, comet 67P 510, Mars 369, Ryugu 342, Bennu 333 million km. Titan is 2.4 times as far as 67P.",
+      "values": [
+        5,
+        4,
+        3,
+        2,
+        1,
+        1207,
+        510,
+        369,
+        342,
+        333
+      ],
+      "source": {
+        "type": "computed",
+        "method": "JPL Horizons API, observer table, geocentric range (CENTER 500@399, quantity 20)",
+        "inputs": {
+          "alsoChecked_million_km": {
+            "Eros 2001-02-12": 316,
+            "Itokawa 2005-11-19": 288
+          }
+        }
+      }
+    },
+    {
+      "id": "bennu",
+      "statement": "On 20 October 2020 NASA's OSIRIS-REx briefly touched asteroid Bennu to collect dust and pebbles for delivery to Earth.",
+      "values": [
+        2020
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/news-release/nasas-osiris-rex-spacecraft-successfully-touches-asteroid/",
+        "title": "NASA's OSIRIS-REx Spacecraft Successfully Touches Asteroid",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "ryugu",
+      "statement": "Hayabusa2 touched down on Ryugu on 22 February 2019 and shot a projectile into the asteroid to collect sample material.",
+      "values": [
+        2019,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://global.jaxa.jp/press/2019/02/20190222a.html",
+        "title": "Hayabusa2 Latest Status, the Successful First Touchdown",
+        "publisher": "JAXA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "viking",
+      "statement": "Viking 2 landed safely on Mars on 3 September 1976 at 22:37:50 UT.",
+      "values": [
+        1976,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/mission/viking-2/",
+        "title": "Viking 2",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "philae",
+      "statement": "Philae touched comet 67P three times on 12 November 2014, at 15:34, 17:25 and 17:32 GMT: it bounced because the harpoons did not fire.",
+      "values": [
+        2014,
+        3
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Three_touchdowns_for_Rosetta_s_lander",
+        "title": "Three touchdowns for Rosetta's lander",
+        "publisher": "ESA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "philae-found",
+      "statement": "Philae was found in OSIRIS camera images taken on 2 September 2016, less than a month before the end of the Rosetta mission, wedged into a dark crack; that is almost two years after landing.",
+      "values": [
+        2016,
+        2
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Philae_found",
+        "title": "Philae found!",
+        "publisher": "ESA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "huygens",
+      "statement": "ESA's Huygens probe landed on Titan, Saturn's giant moon, on 14 January 2005 and returned an image from the surface.",
+      "values": [
+        2005
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/mission/cassini/spacecraft/huygens-probe/",
+        "title": "Huygens Probe",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    }
+  ]
+}

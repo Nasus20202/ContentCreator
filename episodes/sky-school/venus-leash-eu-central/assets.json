@@ -1,0 +1,21 @@
+{
+  "assets": [
+    {
+      "id": "venus-img",
+      "kind": "image",
+      "file": "assets/venus-img.jpg",
+      "sha256": "3d60fab9c08b4e9b993c50bd592bf550b470e135cde4656be715fa8436cc5139",
+      "source": {
+        "provider": "web",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA23791",
+        "pageUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA23791",
+        "title": "Venus from Mariner 10 (PIA23791)",
+        "credit": "NASA/JPL-Caltech",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "cropped to the left (natural-contrast) of the two views"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:40.974Z"
+    }
+  ]
+}

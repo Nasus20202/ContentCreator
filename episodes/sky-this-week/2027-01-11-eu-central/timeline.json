@@ -1,0 +1,694 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "488b46f37b04285e",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 4.572,
+      "sentences": [
+        {
+          "text": "Next week, one night shows you four bright planets, no telescope needed.",
+          "start": 0.15,
+          "end": 4.292,
+          "words": [
+            {
+              "w": "Next",
+              "start": 0.15,
+              "end": 0.423
+            },
+            {
+              "w": "week,",
+              "start": 0.423,
+              "end": 0.833
+            },
+            {
+              "w": "one",
+              "start": 0.833,
+              "end": 1.06
+            },
+            {
+              "w": "night",
+              "start": 1.06,
+              "end": 1.379
+            },
+            {
+              "w": "shows",
+              "start": 1.379,
+              "end": 1.697
+            },
+            {
+              "w": "you",
+              "start": 1.697,
+              "end": 1.925
+            },
+            {
+              "w": "four",
+              "start": 1.925,
+              "end": 2.198
+            },
+            {
+              "w": "bright",
+              "start": 2.198,
+              "end": 2.562
+            },
+            {
+              "w": "planets,",
+              "start": 2.562,
+              "end": 3.108
+            },
+            {
+              "w": "no",
+              "start": 3.108,
+              "end": 3.29
+            },
+            {
+              "w": "telescope",
+              "start": 3.29,
+              "end": 3.791
+            },
+            {
+              "w": "needed.",
+              "start": 3.791,
+              "end": 4.292
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "saturn",
+      "audioFile": "voice/saturn.wav",
+      "duration": 7.1,
+      "sentences": [
+        {
+          "text": "Start with Saturn, in the south-west after dark.",
+          "start": 0.15,
+          "end": 2.882,
+          "words": [
+            {
+              "w": "Start",
+              "start": 0.15,
+              "end": 0.469
+            },
+            {
+              "w": "with",
+              "start": 0.469,
+              "end": 0.742
+            },
+            {
+              "w": "Saturn,",
+              "start": 0.742,
+              "end": 1.243
+            },
+            {
+              "w": "in",
+              "start": 1.243,
+              "end": 1.425
+            },
+            {
+              "w": "the",
+              "start": 1.425,
+              "end": 1.652
+            },
+            {
+              "w": "south-west",
+              "start": 1.652,
+              "end": 2.153
+            },
+            {
+              "w": "after",
+              "start": 2.153,
+              "end": 2.472
+            },
+            {
+              "w": "dark.",
+              "start": 2.472,
+              "end": 2.882
+            }
+          ]
+        },
+        {
+          "text": "On Thursday evening, the crescent Moon hangs about six degrees away.",
+          "start": 3.162,
+          "end": 6.82,
+          "words": [
+            {
+              "w": "On",
+              "start": 3.162,
+              "end": 3.336
+            },
+            {
+              "w": "Thursday",
+              "start": 3.336,
+              "end": 3.771
+            },
+            {
+              "w": "evening,",
+              "start": 3.771,
+              "end": 4.294
+            },
+            {
+              "w": "the",
+              "start": 4.294,
+              "end": 4.512
+            },
+            {
+              "w": "crescent",
+              "start": 4.512,
+              "end": 4.947
+            },
+            {
+              "w": "Moon",
+              "start": 4.947,
+              "end": 5.209
+            },
+            {
+              "w": "hangs",
+              "start": 5.209,
+              "end": 5.513
+            },
+            {
+              "w": "about",
+              "start": 5.513,
+              "end": 5.818
+            },
+            {
+              "w": "six",
+              "start": 5.818,
+              "end": 6.036
+            },
+            {
+              "w": "degrees",
+              "start": 6.036,
+              "end": 6.428
+            },
+            {
+              "w": "away.",
+              "start": 6.428,
+              "end": 6.82
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "pair",
+      "audioFile": "voice/pair.wav",
+      "duration": 7.434,
+      "sentences": [
+        {
+          "text": "By eleven, look to the other side of the sky, in the east.",
+          "start": 0.15,
+          "end": 3.212,
+          "words": [
+            {
+              "w": "By",
+              "start": 0.15,
+              "end": 0.307
+            },
+            {
+              "w": "eleven,",
+              "start": 0.307,
+              "end": 0.739
+            },
+            {
+              "w": "look",
+              "start": 0.739,
+              "end": 0.974
+            },
+            {
+              "w": "to",
+              "start": 0.974,
+              "end": 1.131
+            },
+            {
+              "w": "the",
+              "start": 1.131,
+              "end": 1.328
+            },
+            {
+              "w": "other",
+              "start": 1.328,
+              "end": 1.602
+            },
+            {
+              "w": "side",
+              "start": 1.602,
+              "end": 1.838
+            },
+            {
+              "w": "of",
+              "start": 1.838,
+              "end": 1.995
+            },
+            {
+              "w": "the",
+              "start": 1.995,
+              "end": 2.191
+            },
+            {
+              "w": "sky,",
+              "start": 2.191,
+              "end": 2.505
+            },
+            {
+              "w": "in",
+              "start": 2.505,
+              "end": 2.662
+            },
+            {
+              "w": "the",
+              "start": 2.662,
+              "end": 2.859
+            },
+            {
+              "w": "east.",
+              "start": 2.859,
+              "end": 3.212
+            }
+          ]
+        },
+        {
+          "text": "The brighter one is Jupiter, and the orange one below it is Mars.",
+          "start": 3.492,
+          "end": 7.154,
+          "words": [
+            {
+              "w": "The",
+              "start": 3.492,
+              "end": 3.712
+            },
+            {
+              "w": "brighter",
+              "start": 3.712,
+              "end": 4.154
+            },
+            {
+              "w": "one",
+              "start": 4.154,
+              "end": 4.374
+            },
+            {
+              "w": "is",
+              "start": 4.374,
+              "end": 4.551
+            },
+            {
+              "w": "Jupiter,",
+              "start": 4.551,
+              "end": 5.08
+            },
+            {
+              "w": "and",
+              "start": 5.08,
+              "end": 5.301
+            },
+            {
+              "w": "the",
+              "start": 5.301,
+              "end": 5.522
+            },
+            {
+              "w": "orange",
+              "start": 5.522,
+              "end": 5.875
+            },
+            {
+              "w": "one",
+              "start": 5.875,
+              "end": 6.095
+            },
+            {
+              "w": "below",
+              "start": 6.095,
+              "end": 6.404
+            },
+            {
+              "w": "it",
+              "start": 6.404,
+              "end": 6.581
+            },
+            {
+              "w": "is",
+              "start": 6.581,
+              "end": 6.757
+            },
+            {
+              "w": "Mars.",
+              "start": 6.757,
+              "end": 7.154
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 6.417,
+      "sentences": [
+        {
+          "text": "Mars is still getting brighter, because Earth is catching up with it.",
+          "start": 0.15,
+          "end": 3.396,
+          "words": [
+            {
+              "w": "Mars",
+              "start": 0.15,
+              "end": 0.376
+            },
+            {
+              "w": "is",
+              "start": 0.376,
+              "end": 0.527
+            },
+            {
+              "w": "still",
+              "start": 0.527,
+              "end": 0.792
+            },
+            {
+              "w": "getting",
+              "start": 0.792,
+              "end": 1.131
+            },
+            {
+              "w": "brighter,",
+              "start": 1.131,
+              "end": 1.622
+            },
+            {
+              "w": "because",
+              "start": 1.622,
+              "end": 1.962
+            },
+            {
+              "w": "Earth",
+              "start": 1.962,
+              "end": 2.226
+            },
+            {
+              "w": "is",
+              "start": 2.226,
+              "end": 2.377
+            },
+            {
+              "w": "catching",
+              "start": 2.377,
+              "end": 2.754
+            },
+            {
+              "w": "up",
+              "start": 2.754,
+              "end": 2.905
+            },
+            {
+              "w": "with",
+              "start": 2.905,
+              "end": 3.132
+            },
+            {
+              "w": "it.",
+              "start": 3.132,
+              "end": 3.396
+            }
+          ]
+        },
+        {
+          "text": "Next month, we pass between Mars and the Sun.",
+          "start": 3.676,
+          "end": 6.137,
+          "words": [
+            {
+              "w": "Next",
+              "start": 3.676,
+              "end": 3.926
+            },
+            {
+              "w": "month,",
+              "start": 3.926,
+              "end": 4.343
+            },
+            {
+              "w": "we",
+              "start": 4.343,
+              "end": 4.51
+            },
+            {
+              "w": "pass",
+              "start": 4.51,
+              "end": 4.76
+            },
+            {
+              "w": "between",
+              "start": 4.76,
+              "end": 5.136
+            },
+            {
+              "w": "Mars",
+              "start": 5.136,
+              "end": 5.386
+            },
+            {
+              "w": "and",
+              "start": 5.386,
+              "end": 5.595
+            },
+            {
+              "w": "the",
+              "start": 5.595,
+              "end": 5.803
+            },
+            {
+              "w": "Sun.",
+              "start": 5.803,
+              "end": 6.137
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "venus",
+      "audioFile": "voice/venus.wav",
+      "duration": 6.411,
+      "sentences": [
+        {
+          "text": "Venus comes last, and it is the brightest of the four.",
+          "start": 0.15,
+          "end": 3.033,
+          "words": [
+            {
+              "w": "Venus",
+              "start": 0.15,
+              "end": 0.438
+            },
+            {
+              "w": "comes",
+              "start": 0.438,
+              "end": 0.727
+            },
+            {
+              "w": "last,",
+              "start": 0.727,
+              "end": 1.097
+            },
+            {
+              "w": "and",
+              "start": 1.097,
+              "end": 1.303
+            },
+            {
+              "w": "it",
+              "start": 1.303,
+              "end": 1.468
+            },
+            {
+              "w": "is",
+              "start": 1.468,
+              "end": 1.633
+            },
+            {
+              "w": "the",
+              "start": 1.633,
+              "end": 1.839
+            },
+            {
+              "w": "brightest",
+              "start": 1.839,
+              "end": 2.292
+            },
+            {
+              "w": "of",
+              "start": 2.292,
+              "end": 2.456
+            },
+            {
+              "w": "the",
+              "start": 2.456,
+              "end": 2.662
+            },
+            {
+              "w": "four.",
+              "start": 2.662,
+              "end": 3.033
+            }
+          ]
+        },
+        {
+          "text": "Look south-east before dawn, around half past six.",
+          "start": 3.313,
+          "end": 6.131,
+          "words": [
+            {
+              "w": "Look",
+              "start": 3.313,
+              "end": 3.586
+            },
+            {
+              "w": "south-east",
+              "start": 3.586,
+              "end": 4.086
+            },
+            {
+              "w": "before",
+              "start": 4.086,
+              "end": 4.449
+            },
+            {
+              "w": "dawn,",
+              "start": 4.449,
+              "end": 4.859
+            },
+            {
+              "w": "around",
+              "start": 4.859,
+              "end": 5.222
+            },
+            {
+              "w": "half",
+              "start": 5.222,
+              "end": 5.495
+            },
+            {
+              "w": "past",
+              "start": 5.495,
+              "end": 5.768
+            },
+            {
+              "w": "six.",
+              "start": 5.768,
+              "end": 6.131
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 6.056,
+      "sentences": [
+        {
+          "text": "Positions calculated for central Europe.",
+          "start": 0.15,
+          "end": 2.331,
+          "words": [
+            {
+              "w": "Positions",
+              "start": 0.15,
+              "end": 0.65
+            },
+            {
+              "w": "calculated",
+              "start": 0.65,
+              "end": 1.195
+            },
+            {
+              "w": "for",
+              "start": 1.195,
+              "end": 1.422
+            },
+            {
+              "w": "central",
+              "start": 1.422,
+              "end": 1.831
+            },
+            {
+              "w": "Europe.",
+              "start": 1.831,
+              "end": 2.331
+            }
+          ]
+        },
+        {
+          "text": "Follow, so you don't miss next week's sky.",
+          "start": 2.611,
+          "end": 4.669,
+          "words": [
+            {
+              "w": "Follow,",
+              "start": 2.611,
+              "end": 3.022
+            },
+            {
+              "w": "so",
+              "start": 3.022,
+              "end": 3.172
+            },
+            {
+              "w": "you",
+              "start": 3.172,
+              "end": 3.359
+            },
+            {
+              "w": "don't",
+              "start": 3.359,
+              "end": 3.621
+            },
+            {
+              "w": "miss",
+              "start": 3.621,
+              "end": 3.846
+            },
+            {
+              "w": "next",
+              "start": 3.846,
+              "end": 4.07
+            },
+            {
+              "w": "week's",
+              "start": 4.07,
+              "end": 4.37
+            },
+            {
+              "w": "sky.",
+              "start": 4.37,
+              "end": 4.669
+            }
+          ]
+        },
+        {
+          "text": "Clear skies.",
+          "start": 4.949,
+          "end": 5.776,
+          "words": [
+            {
+              "w": "Clear",
+              "start": 4.949,
+              "end": 5.29
+            },
+            {
+              "w": "skies.",
+              "start": 5.29,
+              "end": 5.776
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

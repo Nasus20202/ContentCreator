@@ -1,0 +1,231 @@
+{
+  "episodeId": "wrong-about-space-sun-is-white",
+  "series": "wrong-about-space",
+  "title": "Wrong About Space · The Sun is white",
+  "badge": "Wrong About Space · The Sun",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.04
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "The Sun isn't yellow. It's white."
+      ],
+      "factIds": [
+        "white"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "sun-eva",
+        "zoom": [
+          1.2,
+          1.3
+        ],
+        "focus": [
+          0.72,
+          1
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "Wrong About Space",
+        "title": "The Sun is white",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "From the ground, it can look yellow, and there is a good reason.",
+        "Air scatters blue light away more than red.",
+        "So sunlight reaches you with a little of its blue missing."
+      ],
+      "factIds": [
+        "yellow"
+      ],
+      "chips": [
+        {
+          "text": "AIR SCATTERS BLUE LIGHT AWAY",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "sun-ground",
+        "zoom": [
+          1.05,
+          1.25
+        ],
+        "focus": [
+          0.1,
+          0.75
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "sunset",
+      "narration": [
+        "At sunset, the light crosses far more air, so even more blue is lost.",
+        "What gets through is mostly red."
+      ],
+      "factIds": [
+        "yellow"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "sun-red",
+        "zoom": [
+          1.5,
+          2
+        ],
+        "focus": [
+          0.53,
+          0
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "space",
+      "narration": [
+        "Go above the air, look through a filtered visor, and the Sun is white.",
+        "It shines strongly in every colour we can see, and together they make white."
+      ],
+      "factIds": [
+        "white",
+        "all-colours"
+      ],
+      "chips": [
+        {
+          "text": "ALL COLOURS TOGETHER = WHITE",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "sun-orbit",
+        "zoom": [
+          1.1,
+          1.5
+        ],
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "fake",
+      "narration": [
+        "And those fiery orange Suns from NASA?",
+        "This one is ultraviolet light, which no eye can see.",
+        "Scientists chose the colour."
+      ],
+      "factIds": [
+        "all-colours",
+        "sdo-image"
+      ],
+      "chips": [
+        {
+          "text": "ULTRAVIOLET · COLOUR ADDED",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "sun-pumpkin",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "contain"
+      }
+    },
+    {
+      "id": "safety",
+      "narration": [
+        "Please don't check for yourself: never look straight at the Sun.",
+        "A rainbow is the safe proof: every colour in it was in the sunlight."
+      ],
+      "factIds": [
+        "all-colours"
+      ],
+      "chips": [
+        {
+          "text": "NEVER LOOK STRAIGHT AT THE SUN",
+          "from": 0.3,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.1
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "sun-ground",
+        "zoom": [
+          1.35,
+          1.1
+        ],
+        "focus": [
+          0.3,
+          0.9
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for the next thing we all get wrong."
+      ],
+      "factIds": [],
+      "template": "outro",
+      "params": {
+        "kicker": "Wrong About Space",
+        "cta": "FOLLOW\nFOR THE NEXT\nSPACE MYTH",
+        "footnote": "Sources: NASA Goddard · Stanford Solar Center"
+      }
+    }
+  ],
+  "post": {
+    "title": "The Sun isn't yellow. Here's its real colour ☀️",
+    "description": "Above the atmosphere, seen through a filtered visor, the Sun would look white: it shines strongly in all visible colours, and our brains add them up to white. On Earth, air scatters blue light more than red, so the Sun can look yellow, and orange or red near the horizon. Ultraviolet images of the Sun are given a colour, because our eyes can't see that light.\n\nNever look directly at the Sun without a proper solar filter. The photos here are bright exposures, not a colour measurement.\n\nSources:\nNASA Goddard: https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html\nStanford Solar Center: https://solar-center.stanford.edu/SID/activities/GreenSun.html\n\nImages: NASA; NASA/Goddard/SDO; see on-screen credits. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#science",
+      "#mythbusting",
+      "#sun"
+    ],
+    "coverAt": 0.3
+  }
+}

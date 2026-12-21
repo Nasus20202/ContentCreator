@@ -1,0 +1,247 @@
+{
+  "episodeId": "one-shot-apollo-17-tracks",
+  "series": "one-shot",
+  "title": "One Shot · Apollo 17 tracks",
+  "badge": "One Shot · Apollo 17 from orbit",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.03
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Look closely: people have walked here."
+      ],
+      "factIds": [
+        "image",
+        "tracks"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "nac",
+        "zoom": [
+          1,
+          1.1
+        ],
+        "focus": [
+          0.5,
+          0.42
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "One Shot",
+        "title": "Footprints on the Moon",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "how",
+      "narration": [
+        "NASA's Lunar Reconnaissance Orbiter took this photo in 2011, from about 22 kilometres up."
+      ],
+      "factIds": [
+        "image"
+      ],
+      "chips": [
+        {
+          "text": "TAKEN FROM 22 KM UP",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "nac",
+        "zoom": [
+          1.1,
+          1.3
+        ],
+        "focus": [
+          0.5,
+          0.42
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "lander",
+      "narration": [
+        "This bright spot is the base of Challenger, the Apollo 17 lander.",
+        "It touched down in December 1972, with the last people to stand on the Moon."
+      ],
+      "factIds": [
+        "landing",
+        "image"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "nac",
+        "zoom": [
+          1.6,
+          2.3
+        ],
+        "focus": [
+          0.5,
+          0.42
+        ],
+        "fit": "cover",
+        "marker": {
+          "label": "Challenger",
+          "from": 0.4
+        }
+      }
+    },
+    {
+      "id": "tracks",
+      "narration": [
+        "Now follow the thin dark lines leading away from it.",
+        "Some are the rover's wheel tracks.",
+        "Others are footprints: trails left by Gene Cernan and Harrison Schmitt."
+      ],
+      "factIds": [
+        "tracks",
+        "landing"
+      ],
+      "chips": [
+        {
+          "text": "WHEEL TRACKS",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "to": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": -0.1
+          }
+        },
+        {
+          "text": "FOOT TRAILS",
+          "from": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "nac",
+        "zoom": [
+          1.9,
+          1.5
+        ],
+        "focus": [
+          0.32,
+          0.4
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "rover",
+      "narration": [
+        "This is the rover that made those tracks.",
+        "They drove it more than 35 kilometres."
+      ],
+      "factIds": [
+        "rover",
+        "landing"
+      ],
+      "chips": [
+        {
+          "text": "OVER 35 KM ON THE MOON",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "rover-img",
+        "zoom": [
+          1,
+          1.15
+        ],
+        "focus": [
+          0.42,
+          0
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "age",
+      "narration": [
+        "When this photo was taken, the tracks were already 38 years old.",
+        "And one of them is the last path anyone has made on the Moon."
+      ],
+      "factIds": [
+        "age",
+        "tracks"
+      ],
+      "chips": [
+        {
+          "text": "38 YEARS OLD, STILL SHARP",
+          "from": 0.3,
+          "to": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": -0.1
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "nac",
+        "zoom": [
+          1.8,
+          1
+        ],
+        "focus": [
+          0.5,
+          0.42
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "One photo, one detail.",
+        "Follow for the next one."
+      ],
+      "factIds": [],
+      "template": "outro",
+      "params": {
+        "kicker": "One Shot",
+        "cta": "FOLLOW\nFOR ONE PHOTO\nA WEEK",
+        "footnote": "Image: NASA/GSFC/Arizona State University"
+      }
+    }
+  ],
+  "post": {
+    "title": "You can still see their footprints on the Moon, from orbit 👣🌕",
+    "description": "NASA's Lunar Reconnaissance Orbiter photographed the Apollo 17 landing site in August 2011 from about 22 km up. The thin dark lines are the tracks of the lunar rover and the foot trails of Gene Cernan and Harrison Schmitt, who landed on 11 December 1972. They drove the rover more than 35 km. The tracks were 38 years old when this image was taken.\n\nSources:\nNASA Science: https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/\nASU News: https://news.asu.edu/content/new-lroc-images-offer-sharper-views-apollo-12-14-17-sites\n\nImages: NASA/GSFC/Arizona State University; NASA. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#astronomy",
+      "#nasa",
+      "#astrophotography",
+      "#apollo17",
+      "#moon"
+    ],
+    "coverAt": 0.3
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "checkedAt": "2026-12-21T20:50:05.424Z",
+  "planHash": "87e549f923cdea39",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "The five farthest worlds we have ever landed on, by distance from Earth at touchdown.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Cosmic Top 5 The farthest landings",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: asteroid Bennu, 333 million kilometres away.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[0]",
+        "text": "Number five: asteroid Bennu, 333 million kilometres away.",
+        "number": 333,
+        "raw": "333",
+        "matchedFact": "bennu-dist"
+      },
+      {
+        "sceneId": "n5",
+        "where": "narration[1]",
+        "text": "In 2020, a NASA spacecraft touched down briefly and grabbed a sample.",
+        "number": 2020,
+        "raw": "2020",
+        "matchedFact": "bennu"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · BENNU · 333 MILLION KM",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n5",
+        "where": "chips[0]",
+        "text": "#5 · BENNU · 333 MILLION KM",
+        "number": 333,
+        "raw": "333",
+        "matchedFact": "bennu-dist"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: asteroid Ryugu, 342 million.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n4",
+        "where": "narration[0]",
+        "text": "Number four: asteroid Ryugu, 342 million.",
+        "number": 342,
+        "raw": "342",
+        "matchedFact": "ryugu-dist"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · RYUGU · 342 MILLION KM",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n4",
+        "where": "chips[0]",
+        "text": "#4 · RYUGU · 342 MILLION KM",
+        "number": 342,
+        "raw": "342",
+        "matchedFact": "ryugu-dist"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Mars, 369 million.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[0]",
+        "text": "Number three: Mars, 369 million.",
+        "number": 369,
+        "raw": "369",
+        "matchedFact": "mars-dist"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[1]",
+        "text": "Viking 2 landed in 1976, with Mars close to its farthest from us.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "viking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "narration[1]",
+        "text": "Viking 2 landed in 1976, with Mars close to its farthest from us.",
+        "number": 1976,
+        "raw": "1976",
+        "matchedFact": "viking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · MARS · 369 MILLION KM",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n3",
+        "where": "chips[0]",
+        "text": "#3 · MARS · 369 MILLION KM",
+        "number": 369,
+        "raw": "369",
+        "matchedFact": "mars-dist"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: a comet, 510 million.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "philae-found"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[0]",
+        "text": "Number two: a comet, 510 million.",
+        "number": 510,
+        "raw": "510",
+        "matchedFact": "comet-dist"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[1]",
+        "text": "Europe's Philae lander touched down in 2014, bounced, and was lost.",
+        "number": 2014,
+        "raw": "2014",
+        "matchedFact": "philae"
+      },
+      {
+        "sceneId": "n2",
+        "where": "narration[2]",
+        "text": "Almost two years later, this photo found it.",
+        "number": 2,
+        "raw": "two",
+        "matchedFact": "philae-found"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · COMET 67P · 510 MILLION KM",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "philae-found"
+      },
+      {
+        "sceneId": "n2",
+        "where": "chips[0]",
+        "text": "#2 · COMET 67P · 510 MILLION KM",
+        "number": 510,
+        "raw": "510",
+        "matchedFact": "comet-dist"
+      },
+      {
+        "sceneId": "n1",
+        "where": "narration[1]",
+        "text": "1.2 billion kilometres away, Europe's Huygens probe landed, and sent back this.",
+        "number": 1.2,
+        "raw": "1.2",
+        "matchedFact": "titan-dist"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · TITAN · 1.2 BILLION KM",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "n1",
+        "where": "chips[0]",
+        "text": "#1 · TITAN · 1.2 BILLION KM",
+        "number": 1.2,
+        "raw": "1.2",
+        "matchedFact": "titan-dist"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[0]",
+        "text": "1,207 million km #1 Titan",
+        "number": 1207,
+        "raw": "1207",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[0]",
+        "text": "1,207 million km #1 Titan",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[1]",
+        "text": "510 million km #2 Comet 67P",
+        "number": 510,
+        "raw": "510",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[1]",
+        "text": "510 million km #2 Comet 67P",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[2]",
+        "text": "369 million km #3 Mars",
+        "number": 369,
+        "raw": "369",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[2]",
+        "text": "369 million km #3 Mars",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[3]",
+        "text": "342 million km #4 Ryugu",
+        "number": 342,
+        "raw": "342",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[3]",
+        "text": "342 million km #4 Ryugu",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[4]",
+        "text": "333 million km #5 Bennu",
+        "number": 333,
+        "raw": "333",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "compare",
+        "where": "bars[4]",
+        "text": "333 million km #5 Bennu",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "narration[0]",
+        "text": "Follow for the next five.",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Distances: JPL Horizons, at touchdown",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "outro",
+        "where": "outro",
+        "text": "Cosmic Top 5 FOLLOW\nFOR THE\nNEXT FIVE Distances: JPL Horizons, at touchdown",
+        "number": 5,
+        "raw": "five",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 farthest landings ever: #1 is over a billion km away 🛬",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 farthest landings ever: #1 is over a billion km away 🛬",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "The 5 farthest landings ever: #1 is over a billion km away 🛬",
+        "number": 1000000000,
+        "raw": "a billion",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 5,
+        "raw": "5",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 333,
+        "raw": "333",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2020,
+        "raw": "2020",
+        "matchedFact": "bennu"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 342,
+        "raw": "342",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2019,
+        "raw": "2019",
+        "matchedFact": "ryugu"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "3",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 369,
+        "raw": "369",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 1976,
+        "raw": "1976",
+        "matchedFact": "viking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 510,
+        "raw": "510",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2014,
+        "raw": "2014",
+        "matchedFact": "philae"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 1,
+        "raw": "1",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 1207,
+        "raw": "1207",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2005,
+        "raw": "2005",
+        "matchedFact": "huygens"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 3,
+        "raw": "three",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 2,
+        "raw": "2.0",
+        "matchedFact": "ranking"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "The farthest landing on each world, ranked by its distance from Earth at touchdown (computed with JPL Horizons):\n#5 asteroid Bennu, 333 million km (OSIRIS-REx, 2020)\n#4 asteroid Ryugu, 342 million km (Hayabusa2, 2019)\n#3 Mars, 369 million km (Viking 2, 1976)\n#2 comet 67P, 510 million km (Philae, 2014)\n#1 Titan, 1,207 million km (Huygens, 2005)\n\nSources: JPL Horizons; NASA; JAXA; ESA (Three touchdowns for Rosetta's lander; Philae found!).\n\nImages: ESA/Rosetta/MPS for OSIRIS Team (CC BY-SA 2.0, cropped); NASA/Goddard/University of Arizona (3D view built from spacecraft data); JAXA, University of Tokyo and collaborators (CC BY 4.0); NASA/JPL; ESA/NASA/JPL/University of Arizona. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "4.0",
+        "matchedFact": "ranking"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:50:08.296Z",
+    "verdict": "pass",
+    "notes": "Distances re-read from JPL Horizons output for each touchdown time (333/342/369/510/1,207 million km); order and 'more than twice' (2.4x) hold; other landings (Eros, Itokawa, Viking 1, Zhurong) checked and do not enter. Viking 2 'close to its farthest': 369 of max 401. Philae bounce and 2 Sep 2016 discovery (22 months, 'almost two years') per ESA. Bennu contact described as brief, per NASA. Bennu still is a 3D view built from spacecraft data, said in the description."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "assets": [
+    {
+      "id": "site",
+      "kind": "image",
+      "file": "assets/site.jpg",
+      "sha256": "ae25d91429c667c4b2d7c3c0eb5c75fc06eb831f234c508a2447382e8e7dbb53",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/",
+        "pageUrl": "https://science.nasa.gov/image-article/apod-2011-september-8-apollo-17-site-a-sharper-view/",
+        "title": "Apollo 17 landing site, LROC NAC M168000580LR, August 2011",
+        "credit": "NASA/GSFC/Arizona State University",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "unaltered, with the labels of the release"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:39.175Z"
+    },
+    {
+      "id": "rover-img",
+      "kind": "image",
+      "file": "assets/rover-img.jpg",
+      "sha256": "5efbdbe115f00ad8a78542673736bd0d0abba0bc8987e64a4c5c2dbd3f98b935",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as17-147-22526/as17-147-22526~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as17-147-22526",
+        "title": "Astronaut Eugene Cernan drives the Lunar Roving Vehicle during first EVA",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:40.996Z"
+    },
+    {
+      "id": "nac",
+      "kind": "image",
+      "file": "assets/nac.jpg",
+      "sha256": "0a495bf471020bba9508e36d0ae0f3aa4ef7c523f312f46b9f50dc94b8f36e84",
+      "source": {
+        "provider": "web",
+        "url": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-2-EDR-V1.0/M168000580RE",
+        "pageUrl": "https://data.lroc.im-ldi.com/lroc/view_lroc/LRO-L-LROC-2-EDR-V1.0/M168000580RE",
+        "title": "LROC NAC frame M168000580R, Apollo 17 landing site, 14 August 2011",
+        "credit": "NASA/GSFC/Arizona State University",
+        "license": "NASA/LROC public data (Planetary Data System)",
+        "derivation": "cropped from the full calibrated frame (M168000580RC), lines stretched to square ground pixels (0.27 x 0.56 m), contrast stretched"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:49:17.005Z"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "episodeId": "sky-this-week-2027-01-11-eu-central",
+  "series": "sky-this-week",
+  "title": "Sky This Week · Jan 11–17, 2027 · central Europe",
+  "badge": "Sky this week · Jan 11–17",
+  "location": {
+    "id": "eu-central",
+    "label": "central Europe",
+    "lat": 50,
+    "lon": 15,
+    "timeZone": "Europe/Warsaw"
+  },
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Next week, one night shows you four bright planets, no telescope needed."
+      ],
+      "factIds": [
+        "four-planets",
+        "episode-window"
+      ],
+      "chips": [],
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-14T22:00:00.000Z",
+        "bodies": [
+          "Jupiter",
+          "Mars"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "midpoint": [
+                "Jupiter",
+                "Mars"
+              ]
+            },
+            "fov": 95,
+            "dAz": 0,
+            "dAlt": -4
+          },
+          {
+            "at": {
+              "sentence": 0,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "midpoint": [
+                "Jupiter",
+                "Mars"
+              ]
+            },
+            "fov": 62,
+            "dAz": 0,
+            "dAlt": -2
+          }
+        ],
+        "labels": [],
+        "starLabels": [],
+        "twilight": 0.1,
+        "constellationLines": 0.07
+      },
+      "title": {
+        "kicker": "Jan 11 – 17",
+        "title": "Four planets, one night",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "saturn",
+      "narration": [
+        "Start with Saturn, in the south-west after dark.",
+        "On Thursday evening, the crescent Moon hangs about six degrees away."
+      ],
+      "factIds": [
+        "moon-saturn-evening",
+        "moon-saturn-time",
+        "visible-saturn-2027-01-14"
+      ],
+      "chips": [
+        {
+          "text": "THU 14 JAN · AROUND 7 P.M.",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-14T18:00:00.000Z",
+        "bodies": [
+          "Moon",
+          "Saturn"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "midpoint": [
+                "Moon",
+                "Saturn"
+              ]
+            },
+            "fov": 85,
+            "dAz": 0,
+            "dAlt": -4
+          },
+          {
+            "at": {
+              "sentence": 1,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "midpoint": [
+                "Moon",
+                "Saturn"
+              ]
+            },
+            "fov": 32,
+            "dAz": 0,
+            "dAlt": 0
+          }
+        ],
+        "labels": [
+          {
+            "body": "Saturn",
+            "text": "Saturn",
+            "side": "right",
+            "from": 0.8
+          },
+          {
+            "body": "Moon",
+            "text": "Moon",
+            "side": "left",
+            "from": {
+              "sentence": 1,
+              "edge": "start",
+              "offset": 0
+            }
+          }
+        ],
+        "starLabels": [],
+        "twilight": 0.1,
+        "constellationLines": 0.07
+      }
+    },
+    {
+      "id": "pair",
+      "narration": [
+        "By eleven, look to the other side of the sky, in the east.",
+        "The brighter one is Jupiter, and the orange one below it is Mars."
+      ],
+      "factIds": [
+        "jupiter-mars-late"
+      ],
+      "chips": [
+        {
+          "text": "EAST · AROUND 11 P.M.",
+          "from": 0.3
+        }
+      ],
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-14T22:00:00.000Z",
+        "bodies": [
+          "Jupiter",
+          "Mars"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "midpoint": [
+                "Jupiter",
+                "Mars"
+              ]
+            },
+            "fov": 85,
+            "dAz": 0,
+            "dAlt": -6
+          },
+          {
+            "at": {
+              "sentence": 1,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "midpoint": [
+                "Jupiter",
+                "Mars"
+              ]
+            },
+            "fov": 42,
+            "dAz": 0,
+            "dAlt": 0
+          }
+        ],
+        "labels": [
+          {
+            "body": "Jupiter",
+            "text": "Jupiter",
+            "side": "right",
+            "from": {
+              "sentence": 1,
+              "edge": "start",
+              "offset": 0
+            }
+          },
+          {
+            "body": "Mars",
+            "text": "Mars",
+            "side": "left",
+            "from": {
+              "sentence": 1,
+              "edge": "start",
+              "offset": 1.8
+            }
+          }
+        ],
+        "starLabels": [],
+        "twilight": 0.1,
+        "constellationLines": 0.07
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "Mars is still getting brighter, because Earth is catching up with it.",
+        "Next month, we pass between Mars and the Sun."
+      ],
+      "factIds": [
+        "oppositions"
+      ],
+      "chips": [
+        {
+          "text": "THIS IS MARS",
+          "from": 0.1,
+          "to": 1.9
+        }
+      ],
+      "template": "orbit3d",
+      "params": {
+        "time": "2027-01-14T22:00:00.000Z",
+        "bodies": [
+          "Earth",
+          "Mars"
+        ],
+        "lineOfSight": {
+          "to": "Mars"
+        },
+        "revealAt": 0.8,
+        "distancesAt": {
+          "sentence": 1,
+          "edge": "start",
+          "offset": 0
+        }
+      }
+    },
+    {
+      "id": "venus",
+      "narration": [
+        "Venus comes last, and it is the brightest of the four.",
+        "Look south-east before dawn, around half past six."
+      ],
+      "factIds": [
+        "venus-dawn",
+        "four-planets"
+      ],
+      "chips": [
+        {
+          "text": "SOUTH-EAST · AROUND 6:30 A.M.",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "skyView",
+      "params": {
+        "time": "2027-01-14T05:30:00.000Z",
+        "bodies": [
+          "Venus"
+        ],
+        "camera": [
+          {
+            "at": 0,
+            "target": {
+              "body": "Venus"
+            },
+            "fov": 90,
+            "dAz": 0,
+            "dAlt": 6
+          },
+          {
+            "at": {
+              "sentence": 1,
+              "edge": "end",
+              "offset": 0
+            },
+            "target": {
+              "body": "Venus"
+            },
+            "fov": 60,
+            "dAz": 0,
+            "dAlt": 4
+          }
+        ],
+        "labels": [
+          {
+            "body": "Venus",
+            "text": "Venus",
+            "side": "right",
+            "from": 0.4
+          }
+        ],
+        "starLabels": [],
+        "twilight": 0.4,
+        "constellationLines": 0.07
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Positions calculated for central Europe.",
+        "Follow, so you don't miss next week's sky.",
+        "Clear skies."
+      ],
+      "factIds": [
+        "episode-location"
+      ],
+      "template": "outro",
+      "params": {
+        "kicker": "Next week's sky",
+        "cta": "Follow\nso you don't\nmiss it",
+        "footnote": "50°N 15°E",
+        "sky": {
+          "time": "2027-01-14T22:00:00.000Z",
+          "bodies": [
+            "Jupiter",
+            "Mars"
+          ],
+          "camera": [
+            {
+              "at": 0,
+              "target": {
+                "azAlt": [
+                  110,
+                  40
+                ]
+              },
+              "fov": 110,
+              "dAz": 0,
+              "dAlt": 0
+            },
+            {
+              "at": 2.5,
+              "target": {
+                "azAlt": [
+                  150,
+                  45
+                ]
+              },
+              "fov": 100,
+              "dAz": 0,
+              "dAlt": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "post": {
+    "title": "Four bright planets in one night: when to look 🪐",
+    "description": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#astronomy",
+      "#stargazing",
+      "#nightsky",
+      "#space",
+      "#jupiter",
+      "#mars",
+      "#venus"
+    ],
+    "coverAt": 0.3
+  }
+}

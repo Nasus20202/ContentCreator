@@ -1,0 +1,121 @@
+{
+  "assets": [
+    {
+      "id": "comet-wide",
+      "kind": "image",
+      "file": "assets/comet-wide.jpg",
+      "sha256": "0388d8d08978a0ce0bfad03ddb4ffdc5afb51f4241eea0b90716f561e9ae3d8d",
+      "source": {
+        "provider": "web",
+        "url": "https://commons.wikimedia.org/wiki/File:Philae_found_(36151637845).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Philae_found_(36151637845).jpg",
+        "title": "Philae found: comet 67P surface, OSIRIS narrow-angle camera, 2 September 2016",
+        "credit": "ESA/Rosetta/MPS for OSIRIS Team",
+        "license": "CC BY-SA 2.0",
+        "derivation": "cropped to the wide panel"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:45.334Z"
+    },
+    {
+      "id": "philae-close",
+      "kind": "image",
+      "file": "assets/philae-close.jpg",
+      "sha256": "e1e7fa7b9adb76f0fe12f2044ba6d8f56db1ebfa83e73da659d6d7dd015e3100",
+      "source": {
+        "provider": "web",
+        "url": "https://commons.wikimedia.org/wiki/File:Philae_found_(36151637845).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Philae_found_(36151637845).jpg",
+        "title": "Philae found: close-up of the lander, 2 September 2016",
+        "credit": "ESA/Rosetta/MPS for OSIRIS Team",
+        "license": "CC BY-SA 2.0",
+        "derivation": "cropped to the close-up panel"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:46.191Z"
+    },
+    {
+      "id": "bennu-site",
+      "kind": "image",
+      "file": "assets/bennu-site.jpg",
+      "sha256": "046660ee91d93ccb371969e02681b771e0da7f05ce992bf72b300c8f7175e156",
+      "source": {
+        "provider": "web",
+        "url": "https://svs.gsfc.nasa.gov/13738/",
+        "pageUrl": "https://svs.gsfc.nasa.gov/13738/",
+        "title": "OSIRIS-REx sample site Nightingale on Bennu (3D view built from spacecraft data)",
+        "credit": "NASA/Goddard/University of Arizona",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "unaltered still published with the visualisation"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:46.988Z"
+    },
+    {
+      "id": "ryugu-img",
+      "kind": "image",
+      "file": "assets/ryugu-img.jpg",
+      "sha256": "582439e3fdc5f3c240768a043a7fad5badba505c7054bfa089ca2b10f4ef958c",
+      "source": {
+        "provider": "web",
+        "url": "https://commons.wikimedia.org/wiki/File:Asteroid_Ryugu_(ann19006a).jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Asteroid_Ryugu_(ann19006a).jpg",
+        "title": "Asteroid Ryugu from 6 km, Hayabusa2 optical navigation camera, 20 July 2018",
+        "credit": "JAXA, U. Tokyo and collaborators",
+        "license": "CC BY 4.0",
+        "derivation": "unaltered"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:47.756Z"
+    },
+    {
+      "id": "viking-img",
+      "kind": "image",
+      "file": "assets/viking-img.jpg",
+      "sha256": "c3397a732f46ec314a3dcb60f7a829fc08b53db088fb30743eb3df270b58756f",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA00568/PIA00568~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA00568",
+        "title": "First Color Image of the Viking Lander 2 Site",
+        "credit": "NASA / JPL",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:49.600Z"
+    },
+    {
+      "id": "titan-surface",
+      "kind": "image",
+      "file": "assets/titan-surface.png",
+      "sha256": "3e2d96c97d0852d8dc56926f86858ce6c069b50bd693cdac4c29fd222c0ca19a",
+      "source": {
+        "provider": "web",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA07232",
+        "pageUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA07232",
+        "title": "First Color View of Titan's Surface (PIA07232)",
+        "credit": "ESA/NASA/JPL/University of Arizona",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "white border trimmed"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:50.354Z"
+    },
+    {
+      "id": "titan-globe",
+      "kind": "image",
+      "file": "assets/titan-globe.jpg",
+      "sha256": "96c7c1f99bb609655014f9586428b20168c5e5825a5db98dedfceb598fb86942",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA06230/PIA06230~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA06230",
+        "title": "Cassini View of Titan: Natural Color Composite",
+        "credit": "NASA / JPL / Space Science Institute",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:51.767Z"
+    }
+  ]
+}

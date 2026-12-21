@@ -1,0 +1,70 @@
+{
+  "assets": [
+    {
+      "id": "deimos-img",
+      "kind": "image",
+      "file": "assets/deimos-img.jpg",
+      "sha256": "dff377588477b0d1cedb8dcbc7d3b2455f86d6bf6ce765f48182493bb1899002",
+      "source": {
+        "provider": "web",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA11826",
+        "pageUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA11826",
+        "title": "Martian Moon Deimos in High Resolution (PIA11826), HiRISE, 21 February 2009",
+        "credit": "NASA/JPL-Caltech/University of Arizona",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "cropped to the left of the two views"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:42.762Z"
+    },
+    {
+      "id": "young",
+      "kind": "image",
+      "file": "assets/young.jpg",
+      "sha256": "f69238d4b6a5b5714747c259835f3f6824416b040da6620853040f9df94fe518",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/as16-113-18339/as16-113-18339~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/as16-113-18339",
+        "title": "Astronaut John Young leaps from lunar surface to salute flag",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:44.428Z"
+    },
+    {
+      "id": "phobos",
+      "kind": "image",
+      "file": "assets/phobos.jpg",
+      "sha256": "082bbe1ef3f746942b9d3c358ffc8b1a6fa223d8047054637e809e0ee7673b44",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/PIA10368/PIA10368~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/PIA10368",
+        "title": "Phobos from 6,800 Kilometers Color",
+        "credit": "NASA / JPL / JPL-Caltech / University of Arizona",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:46.067Z"
+    },
+    {
+      "id": "deimos-tall",
+      "kind": "image",
+      "file": "assets/deimos-tall.jpg",
+      "sha256": "c04337d922fbc936a4fa9d8c08320b6d12a12403af9bb4189f80f84ede6938ca",
+      "source": {
+        "provider": "web",
+        "url": "https://photojournal.jpl.nasa.gov/catalog/PIA11826",
+        "pageUrl": "https://photojournal.jpl.nasa.gov/catalog/PIA11826",
+        "title": "Martian Moon Deimos in High Resolution (PIA11826), HiRISE, 21 February 2009",
+        "credit": "NASA/JPL-Caltech/University of Arizona",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "cropped to the left of the two views, enlarged, black background extended to 9:16"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:43:08.180Z"
+    }
+  ]
+}

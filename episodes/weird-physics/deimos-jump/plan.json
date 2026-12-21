@@ -1,0 +1,214 @@
+{
+  "episodeId": "weird-physics-deimos-jump",
+  "series": "weird-physics",
+  "title": "Weird Physics · Jumping on Deimos",
+  "badge": "Weird Physics · Jumping on Deimos",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.06
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "Jump on this moon, and you won't land for over an hour."
+      ],
+      "factIds": [
+        "jump-time",
+        "deimos"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "deimos-tall",
+        "zoom": [
+          1,
+          1.08
+        ],
+        "focus": [
+          0.5,
+          0.45
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "Weird Physics",
+        "title": "A 70-minute jump",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "setup",
+      "narration": [
+        "It's Deimos, the smaller moon of Mars, only about twelve kilometres across.",
+        "Its gravity is almost four thousand times weaker than ours."
+      ],
+      "factIds": [
+        "deimos",
+        "deimos-data",
+        "gravity"
+      ],
+      "chips": [
+        {
+          "text": "DEIMOS · ABOUT 12 KM ACROSS",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "deimos-tall",
+        "zoom": [
+          1.08,
+          1.3
+        ],
+        "focus": [
+          0.45,
+          0.42
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "jump",
+      "narration": [
+        "On Earth, a decent jump lifts you half a metre.",
+        "On our own Moon, the same push would take you about three metres up."
+      ],
+      "factIds": [
+        "jump-earth",
+        "jump-moon",
+        "young-jump"
+      ],
+      "chips": [
+        {
+          "text": "SAME JUMP ON THE MOON: 3 M",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "young",
+        "zoom": [
+          1,
+          1.3
+        ],
+        "focus": [
+          0.62,
+          0.38
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "payoff",
+      "narration": [
+        "On Deimos, it takes you almost three kilometres up.",
+        "Then you drift back down, and land about seventy minutes after you left."
+      ],
+      "factIds": [
+        "jump-deimos",
+        "jump-time"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "2.9 km",
+        "label": "how high a half-metre jump takes you on Deimos",
+        "sourceLine": "computed from JPL data"
+      }
+    },
+    {
+      "id": "escape",
+      "narration": [
+        "Because the pull is so weak, leaving for good is easy too.",
+        "You take off at 11 kilometres an hour. Escaping takes just 20."
+      ],
+      "factIds": [
+        "jump-earth",
+        "escape"
+      ],
+      "chips": [],
+      "template": "compare",
+      "params": {
+        "heading": "Speed needed, in km/h",
+        "scale": "linear",
+        "bars": [
+          {
+            "label": "your jump",
+            "value": 11.3,
+            "display": "11 km/h"
+          },
+          {
+            "label": "to escape Deimos",
+            "value": 20.05,
+            "display": "20 km/h"
+          },
+          {
+            "label": "to escape Phobos",
+            "value": 40.7,
+            "display": "41 km/h"
+          }
+        ],
+        "note": "Phobos: Mars's other moon"
+      }
+    },
+    {
+      "id": "throw",
+      "narration": [
+        "So throw a ball a little faster than that, and it never falls back.",
+        "It goes into orbit around Mars."
+      ],
+      "factIds": [
+        "escape"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "deimos-tall",
+        "zoom": [
+          1.3,
+          1.0
+        ],
+        "focus": [
+          0.5,
+          0.42
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for more weird physics."
+      ],
+      "factIds": [],
+      "template": "outro",
+      "params": {
+        "kicker": "Weird Physics",
+        "cta": "FOLLOW\nFOR MORE\nWEIRD PHYSICS",
+        "footnote": "Idealised: round, not spinning, no spacesuit"
+      }
+    }
+  ],
+  "post": {
+    "title": "Jump on Mars's tiny moon and you're airborne for 70 minutes 🦘",
+    "description": "A jump that lifts you 0.5 m on Earth starts at about 11 km/h. With the same take-off speed you would rise about 3 m on our Moon and about 2.9 km on Deimos, landing about 70 minutes later. Escape speed is about 20 km/h on Deimos and 41 km/h on Phobos.\n\nComputed by energy conservation from JPL values for mass and mean radius. Idealised: a round moon that doesn't spin, no spacesuit, and Mars's own pull ignored.\n\nSources:\nJPL Solar System Dynamics: https://ssd.jpl.nasa.gov/sats/phys_par/\nNASA Science, Deimos: https://science.nasa.gov/mars/moons/deimos/\n\nImages: NASA/JPL-Caltech/University of Arizona (Deimos, enhanced colour); NASA (John Young jumping on the Moon, Apollo 16). Narration uses a synthetic voice.",
+    "hashtags": [
+      "#physics",
+      "#science",
+      "#space",
+      "#weirdphysics",
+      "#mars"
+    ],
+    "coverAt": 0.3
+  }
+}

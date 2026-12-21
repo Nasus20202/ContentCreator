@@ -1,0 +1,224 @@
+{
+  "checkedAt": "2026-12-21T20:57:21.241Z",
+  "planHash": "8e5c64477e6eb12d",
+  "automated": {
+    "ok": true,
+    "claims": [
+      {
+        "sceneId": "hook",
+        "where": "narration[0]",
+        "text": "Next week, one night shows you four bright planets, no telescope needed.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "four-planets"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Jan 11 – 17 Four planets, one night",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Jan 11 – 17 Four planets, one night",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "hook",
+        "where": "title",
+        "text": "Jan 11 – 17 Four planets, one night",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "four-planets"
+      },
+      {
+        "sceneId": "saturn",
+        "where": "narration[1]",
+        "text": "On Thursday evening, the crescent Moon hangs about six degrees away.",
+        "number": 6,
+        "raw": "six",
+        "matchedFact": "moon-saturn-evening"
+      },
+      {
+        "sceneId": "saturn",
+        "where": "chips[0]",
+        "text": "THU 14 JAN · AROUND 7 P.M.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "moon-saturn-evening"
+      },
+      {
+        "sceneId": "saturn",
+        "where": "chips[0]",
+        "text": "THU 14 JAN · AROUND 7 P.M.",
+        "number": 7,
+        "raw": "7",
+        "matchedFact": "moon-saturn-time"
+      },
+      {
+        "sceneId": "pair",
+        "where": "narration[0]",
+        "text": "By eleven, look to the other side of the sky, in the east.",
+        "number": 11,
+        "raw": "eleven",
+        "matchedFact": "jupiter-mars-late"
+      },
+      {
+        "sceneId": "pair",
+        "where": "chips[0]",
+        "text": "EAST · AROUND 11 P.M.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "jupiter-mars-late"
+      },
+      {
+        "sceneId": "venus",
+        "where": "narration[0]",
+        "text": "Venus comes last, and it is the brightest of the four.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "four-planets"
+      },
+      {
+        "sceneId": "venus",
+        "where": "narration[1]",
+        "text": "Look south-east before dawn, around half past six.",
+        "number": 6,
+        "raw": "six",
+        "matchedFact": "venus-dawn"
+      },
+      {
+        "sceneId": "venus",
+        "where": "chips[0]",
+        "text": "SOUTH-EAST · AROUND 6:30 A.M.",
+        "number": 6,
+        "raw": "6:30",
+        "matchedFact": "venus-dawn"
+      },
+      {
+        "sceneId": "venus",
+        "where": "chips[0]",
+        "text": "SOUTH-EAST · AROUND 6:30 A.M.",
+        "number": 30,
+        "raw": "6:30",
+        "matchedFact": "venus-dawn"
+      },
+      {
+        "sceneId": "post",
+        "where": "title",
+        "text": "Four bright planets in one night: when to look 🪐",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "four-planets"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 17,
+        "raw": "17",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 4,
+        "raw": "four",
+        "matchedFact": "four-planets"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 14,
+        "raw": "14",
+        "matchedFact": "moon-saturn-evening"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 7,
+        "raw": "7",
+        "matchedFact": "moon-saturn-time"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 39,
+        "raw": "39%",
+        "matchedFact": "moon-saturn-evening"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 6,
+        "raw": "6",
+        "matchedFact": "moon-saturn-evening"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 11,
+        "raw": "11",
+        "matchedFact": "episode-window"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 6,
+        "raw": "6:30",
+        "matchedFact": "venus-dawn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 30,
+        "raw": "6:30",
+        "matchedFact": "venus-dawn"
+      },
+      {
+        "sceneId": "post",
+        "where": "description",
+        "text": "In the week of 11–17 January 2027 you can see four bright planets in one night with the naked eye. Saturn is in the south-west after dark; on Thursday 14 January around 7 p.m. the crescent Moon (39% lit) is about 6 degrees away. Around 11 p.m. Jupiter and Mars are up in the east. Venus, the brightest, stands in the south-east before dawn, around 6:30 a.m. Jupiter and Mars both reach opposition in February 2027.\n\nPositions and local times computed for central Europe (50°N, 15°E) with astronomy-engine. Narration uses a synthetic voice.",
+        "number": 2027,
+        "raw": "2027",
+        "matchedFact": "episode-window"
+      }
+    ],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:57:22.959Z",
+    "verdict": "pass",
+    "notes": "Computed for 50N 15E: 14 Jan is a Thursday; 19:00 CET Moon 39% (crescent) 6.1 deg from Saturn, azimuth 217 (south-west), 35 deg up; 23:00 CET Jupiter az 115 alt 37, Mars az 103 alt 25, lower left; Jupiter brighter (-2.5 vs -0.5); Venus -4.5 az 146 alt 15 at 06:30 with the Sun 12 deg down. Oppositions 11 and 19 Feb 2027. 'Next week' is right for release on Fri 8 Jan."
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "checkedAt": "2026-12-21T21:03:48.674Z",
+  "videoSha256": "c839ac454db2b00946664719d6599d4bac9fe9954a5452d45c784596bddaaba6",
+  "automated": [
+    {
+      "name": "resolution",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "video-codec",
+      "ok": true,
+      "detail": "h264"
+    },
+    {
+      "name": "audio-present",
+      "ok": true,
+      "detail": "aac"
+    },
+    {
+      "name": "duration",
+      "ok": true,
+      "detail": "46.90 s (limit 60 s)"
+    },
+    {
+      "name": "duration-matches-timeline",
+      "ok": true,
+      "detail": "video 46.90 s vs timeline 46.80 s"
+    },
+    {
+      "name": "loudness",
+      "ok": true,
+      "detail": "-14.3 LUFS (target -18…-11)"
+    },
+    {
+      "name": "true-peak",
+      "ok": true,
+      "detail": "-1.5 dBFS"
+    },
+    {
+      "name": "no-black-gaps",
+      "ok": true,
+      "detail": "none"
+    }
+  ],
+  "frames": [
+    {
+      "file": "qa/00-hook-0.jpg",
+      "sceneId": "hook",
+      "tSec": 0.75
+    },
+    {
+      "file": "qa/00-hook-1.jpg",
+      "sceneId": "hook",
+      "tSec": 2.57
+    },
+    {
+      "file": "qa/01-how-0.jpg",
+      "sceneId": "how",
+      "tSec": 3.42
+    },
+    {
+      "file": "qa/01-how-1.jpg",
+      "sceneId": "how",
+      "tSec": 9.1
+    },
+    {
+      "file": "qa/02-lander-0.jpg",
+      "sceneId": "lander",
+      "tSec": 9.95
+    },
+    {
+      "file": "qa/02-lander-1.jpg",
+      "sceneId": "lander",
+      "tSec": 14.25
+    },
+    {
+      "file": "qa/02-lander-2.jpg",
+      "sceneId": "lander",
+      "tSec": 18.67
+    },
+    {
+      "file": "qa/03-tracks-0.jpg",
+      "sceneId": "tracks",
+      "tSec": 19.52
+    },
+    {
+      "file": "qa/03-tracks-1.jpg",
+      "sceneId": "tracks",
+      "tSec": 22.77
+    },
+    {
+      "file": "qa/03-tracks-2.jpg",
+      "sceneId": "tracks",
+      "tSec": 24.69
+    },
+    {
+      "file": "qa/03-tracks-3.jpg",
+      "sceneId": "tracks",
+      "tSec": 28.57
+    },
+    {
+      "file": "qa/04-rover-0.jpg",
+      "sceneId": "rover",
+      "tSec": 29.42
+    },
+    {
+      "file": "qa/04-rover-1.jpg",
+      "sceneId": "rover",
+      "tSec": 31.7
+    },
+    {
+      "file": "qa/04-rover-2.jpg",
+      "sceneId": "rover",
+      "tSec": 33.87
+    },
+    {
+      "file": "qa/05-age-0.jpg",
+      "sceneId": "age",
+      "tSec": 34.72
+    },
+    {
+      "file": "qa/05-age-1.jpg",
+      "sceneId": "age",
+      "tSec": 38.57
+    },
+    {
+      "file": "qa/05-age-2.jpg",
+      "sceneId": "age",
+      "tSec": 41.47
+    },
+    {
+      "file": "qa/06-outro-0.jpg",
+      "sceneId": "outro",
+      "tSec": 42.32
+    },
+    {
+      "file": "qa/06-outro-1.jpg",
+      "sceneId": "outro",
+      "tSec": 44.08
+    },
+    {
+      "file": "qa/06-outro-2.jpg",
+      "sceneId": "outro",
+      "tSec": 46.7
+    },
+    {
+      "file": "qa/cover.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    },
+    {
+      "file": "qa/cover-grid.jpg",
+      "sceneId": "cover",
+      "tSec": 0.3
+    }
+  ],
+  "visualReview": {
+    "actor": "claude",
+    "at": "2026-12-21T21:04:30.010Z",
+    "verdict": "pass",
+    "notes": "Read all 23 frames + covers. Unlabelled LROC NAC frame M168000580R: lander centred, 'Challenger' marker ring sits on it, tracks fan out left and right; wheel-track/foot-trail chips appear on their sentences; rover photo now anchored at the top so the 35 km chip clears the helmet; 38-years chip on the age line; credits on every image scene; outro credits LROC. Cover: title over the site, clean in both crops. Motion/voice/music not judged from stills."
+  }
+}

@@ -1,0 +1,860 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "e9257af9c21cf505",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 2.243,
+      "sentences": [
+        {
+          "text": "The Sun isn't yellow. It's white.",
+          "start": 0.15,
+          "end": 1.963,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.356
+            },
+            {
+              "w": "Sun",
+              "start": 0.356,
+              "end": 0.562
+            },
+            {
+              "w": "isn't",
+              "start": 0.562,
+              "end": 0.85
+            },
+            {
+              "w": "yellow.",
+              "start": 0.85,
+              "end": 1.304
+            },
+            {
+              "w": "It's",
+              "start": 1.304,
+              "end": 1.551
+            },
+            {
+              "w": "white.",
+              "start": 1.551,
+              "end": 1.963
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "why",
+      "audioFile": "voice/why.wav",
+      "duration": 9.029,
+      "sentences": [
+        {
+          "text": "From the ground, it can look yellow, and there is a good reason.",
+          "start": 0.15,
+          "end": 3.183,
+          "words": [
+            {
+              "w": "From",
+              "start": 0.15,
+              "end": 0.367
+            },
+            {
+              "w": "the",
+              "start": 0.367,
+              "end": 0.547
+            },
+            {
+              "w": "ground,",
+              "start": 0.547,
+              "end": 0.944
+            },
+            {
+              "w": "it",
+              "start": 0.944,
+              "end": 1.089
+            },
+            {
+              "w": "can",
+              "start": 1.089,
+              "end": 1.269
+            },
+            {
+              "w": "look",
+              "start": 1.269,
+              "end": 1.486
+            },
+            {
+              "w": "yellow,",
+              "start": 1.486,
+              "end": 1.883
+            },
+            {
+              "w": "and",
+              "start": 1.883,
+              "end": 2.063
+            },
+            {
+              "w": "there",
+              "start": 2.063,
+              "end": 2.316
+            },
+            {
+              "w": "is",
+              "start": 2.316,
+              "end": 2.461
+            },
+            {
+              "w": "a",
+              "start": 2.461,
+              "end": 2.569
+            },
+            {
+              "w": "good",
+              "start": 2.569,
+              "end": 2.786
+            },
+            {
+              "w": "reason.",
+              "start": 2.786,
+              "end": 3.183
+            }
+          ]
+        },
+        {
+          "text": "Air scatters blue light away more than red.",
+          "start": 3.463,
+          "end": 5.582,
+          "words": [
+            {
+              "w": "Air",
+              "start": 3.463,
+              "end": 3.659
+            },
+            {
+              "w": "scatters",
+              "start": 3.659,
+              "end": 4.051
+            },
+            {
+              "w": "blue",
+              "start": 4.051,
+              "end": 4.287
+            },
+            {
+              "w": "light",
+              "start": 4.287,
+              "end": 4.562
+            },
+            {
+              "w": "away",
+              "start": 4.562,
+              "end": 4.797
+            },
+            {
+              "w": "more",
+              "start": 4.797,
+              "end": 5.033
+            },
+            {
+              "w": "than",
+              "start": 5.033,
+              "end": 5.268
+            },
+            {
+              "w": "red.",
+              "start": 5.268,
+              "end": 5.582
+            }
+          ]
+        },
+        {
+          "text": "So sunlight reaches you with a little of its blue missing.",
+          "start": 5.862,
+          "end": 8.749,
+          "words": [
+            {
+              "w": "So",
+              "start": 5.862,
+              "end": 6.023
+            },
+            {
+              "w": "sunlight",
+              "start": 6.023,
+              "end": 6.424
+            },
+            {
+              "w": "reaches",
+              "start": 6.424,
+              "end": 6.785
+            },
+            {
+              "w": "you",
+              "start": 6.785,
+              "end": 6.985
+            },
+            {
+              "w": "with",
+              "start": 6.985,
+              "end": 7.226
+            },
+            {
+              "w": "a",
+              "start": 7.226,
+              "end": 7.346
+            },
+            {
+              "w": "little",
+              "start": 7.346,
+              "end": 7.667
+            },
+            {
+              "w": "of",
+              "start": 7.667,
+              "end": 7.827
+            },
+            {
+              "w": "its",
+              "start": 7.827,
+              "end": 8.027
+            },
+            {
+              "w": "blue",
+              "start": 8.027,
+              "end": 8.268
+            },
+            {
+              "w": "missing.",
+              "start": 8.268,
+              "end": 8.749
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "sunset",
+      "audioFile": "voice/sunset.wav",
+      "duration": 6.134,
+      "sentences": [
+        {
+          "text": "At sunset, the light crosses far more air, so even more blue is lost.",
+          "start": 0.15,
+          "end": 4.057,
+          "words": [
+            {
+              "w": "At",
+              "start": 0.15,
+              "end": 0.324
+            },
+            {
+              "w": "sunset,",
+              "start": 0.324,
+              "end": 0.801
+            },
+            {
+              "w": "the",
+              "start": 0.801,
+              "end": 1.018
+            },
+            {
+              "w": "light",
+              "start": 1.018,
+              "end": 1.322
+            },
+            {
+              "w": "crosses",
+              "start": 1.322,
+              "end": 1.713
+            },
+            {
+              "w": "far",
+              "start": 1.713,
+              "end": 1.93
+            },
+            {
+              "w": "more",
+              "start": 1.93,
+              "end": 2.19
+            },
+            {
+              "w": "air,",
+              "start": 2.19,
+              "end": 2.537
+            },
+            {
+              "w": "so",
+              "start": 2.537,
+              "end": 2.711
+            },
+            {
+              "w": "even",
+              "start": 2.711,
+              "end": 2.971
+            },
+            {
+              "w": "more",
+              "start": 2.971,
+              "end": 3.232
+            },
+            {
+              "w": "blue",
+              "start": 3.232,
+              "end": 3.492
+            },
+            {
+              "w": "is",
+              "start": 3.492,
+              "end": 3.666
+            },
+            {
+              "w": "lost.",
+              "start": 3.666,
+              "end": 4.057
+            }
+          ]
+        },
+        {
+          "text": "What gets through is mostly red.",
+          "start": 4.337,
+          "end": 5.854,
+          "words": [
+            {
+              "w": "What",
+              "start": 4.337,
+              "end": 4.559
+            },
+            {
+              "w": "gets",
+              "start": 4.559,
+              "end": 4.781
+            },
+            {
+              "w": "through",
+              "start": 4.781,
+              "end": 5.114
+            },
+            {
+              "w": "is",
+              "start": 5.114,
+              "end": 5.262
+            },
+            {
+              "w": "mostly",
+              "start": 5.262,
+              "end": 5.558
+            },
+            {
+              "w": "red.",
+              "start": 5.558,
+              "end": 5.854
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "space",
+      "audioFile": "voice/space.wav",
+      "duration": 8.425,
+      "sentences": [
+        {
+          "text": "Go above the air, look through a filtered visor, and the Sun is white.",
+          "start": 0.15,
+          "end": 3.82,
+          "words": [
+            {
+              "w": "Go",
+              "start": 0.15,
+              "end": 0.311
+            },
+            {
+              "w": "above",
+              "start": 0.311,
+              "end": 0.594
+            },
+            {
+              "w": "the",
+              "start": 0.594,
+              "end": 0.795
+            },
+            {
+              "w": "air,",
+              "start": 0.795,
+              "end": 1.118
+            },
+            {
+              "w": "look",
+              "start": 1.118,
+              "end": 1.36
+            },
+            {
+              "w": "through",
+              "start": 1.36,
+              "end": 1.723
+            },
+            {
+              "w": "a",
+              "start": 1.723,
+              "end": 1.844
+            },
+            {
+              "w": "filtered",
+              "start": 1.844,
+              "end": 2.247
+            },
+            {
+              "w": "visor,",
+              "start": 2.247,
+              "end": 2.65
+            },
+            {
+              "w": "and",
+              "start": 2.65,
+              "end": 2.852
+            },
+            {
+              "w": "the",
+              "start": 2.852,
+              "end": 3.053
+            },
+            {
+              "w": "Sun",
+              "start": 3.053,
+              "end": 3.255
+            },
+            {
+              "w": "is",
+              "start": 3.255,
+              "end": 3.416
+            },
+            {
+              "w": "white.",
+              "start": 3.416,
+              "end": 3.82
+            }
+          ]
+        },
+        {
+          "text": "It shines strongly in every colour we can see, and together they make white.",
+          "start": 4.1,
+          "end": 8.145,
+          "words": [
+            {
+              "w": "It",
+              "start": 4.1,
+              "end": 4.27
+            },
+            {
+              "w": "shines",
+              "start": 4.27,
+              "end": 4.611
+            },
+            {
+              "w": "strongly",
+              "start": 4.611,
+              "end": 5.036
+            },
+            {
+              "w": "in",
+              "start": 5.036,
+              "end": 5.207
+            },
+            {
+              "w": "every",
+              "start": 5.207,
+              "end": 5.505
+            },
+            {
+              "w": "colour",
+              "start": 5.505,
+              "end": 5.845
+            },
+            {
+              "w": "we",
+              "start": 5.845,
+              "end": 6.016
+            },
+            {
+              "w": "can",
+              "start": 6.016,
+              "end": 6.229
+            },
+            {
+              "w": "see,",
+              "start": 6.229,
+              "end": 6.569
+            },
+            {
+              "w": "and",
+              "start": 6.569,
+              "end": 6.782
+            },
+            {
+              "w": "together",
+              "start": 6.782,
+              "end": 7.208
+            },
+            {
+              "w": "they",
+              "start": 7.208,
+              "end": 7.464
+            },
+            {
+              "w": "make",
+              "start": 7.464,
+              "end": 7.719
+            },
+            {
+              "w": "white.",
+              "start": 7.719,
+              "end": 8.145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "fake",
+      "audioFile": "voice/fake.wav",
+      "duration": 7.447,
+      "sentences": [
+        {
+          "text": "And those fiery orange Suns from NASA?",
+          "start": 0.15,
+          "end": 2.217,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.365
+            },
+            {
+              "w": "those",
+              "start": 0.365,
+              "end": 0.667
+            },
+            {
+              "w": "fiery",
+              "start": 0.667,
+              "end": 0.968
+            },
+            {
+              "w": "orange",
+              "start": 0.968,
+              "end": 1.312
+            },
+            {
+              "w": "Suns",
+              "start": 1.312,
+              "end": 1.571
+            },
+            {
+              "w": "from",
+              "start": 1.571,
+              "end": 1.829
+            },
+            {
+              "w": "NASA?",
+              "start": 1.829,
+              "end": 2.217
+            }
+          ]
+        },
+        {
+          "text": "This one is ultraviolet light, which no eye can see.",
+          "start": 2.497,
+          "end": 5.509,
+          "words": [
+            {
+              "w": "This",
+              "start": 2.497,
+              "end": 2.766
+            },
+            {
+              "w": "one",
+              "start": 2.766,
+              "end": 2.991
+            },
+            {
+              "w": "is",
+              "start": 2.991,
+              "end": 3.171
+            },
+            {
+              "w": "ultraviolet",
+              "start": 3.171,
+              "end": 3.755
+            },
+            {
+              "w": "light,",
+              "start": 3.755,
+              "end": 4.205
+            },
+            {
+              "w": "which",
+              "start": 4.205,
+              "end": 4.52
+            },
+            {
+              "w": "no",
+              "start": 4.52,
+              "end": 4.699
+            },
+            {
+              "w": "eye",
+              "start": 4.699,
+              "end": 4.924
+            },
+            {
+              "w": "can",
+              "start": 4.924,
+              "end": 5.149
+            },
+            {
+              "w": "see.",
+              "start": 5.149,
+              "end": 5.509
+            }
+          ]
+        },
+        {
+          "text": "Scientists chose the colour.",
+          "start": 5.789,
+          "end": 7.167,
+          "words": [
+            {
+              "w": "Scientists",
+              "start": 5.789,
+              "end": 6.261
+            },
+            {
+              "w": "chose",
+              "start": 6.261,
+              "end": 6.537
+            },
+            {
+              "w": "the",
+              "start": 6.537,
+              "end": 6.734
+            },
+            {
+              "w": "colour.",
+              "start": 6.734,
+              "end": 7.167
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "safety",
+      "audioFile": "voice/safety.wav",
+      "duration": 7.273,
+      "sentences": [
+        {
+          "text": "Please don't check for yourself: never look straight at the Sun.",
+          "start": 0.15,
+          "end": 3.169,
+          "words": [
+            {
+              "w": "Please",
+              "start": 0.15,
+              "end": 0.452
+            },
+            {
+              "w": "don't",
+              "start": 0.452,
+              "end": 0.716
+            },
+            {
+              "w": "check",
+              "start": 0.716,
+              "end": 0.98
+            },
+            {
+              "w": "for",
+              "start": 0.98,
+              "end": 1.169
+            },
+            {
+              "w": "yourself:",
+              "start": 1.169,
+              "end": 1.659
+            },
+            {
+              "w": "never",
+              "start": 1.659,
+              "end": 1.923
+            },
+            {
+              "w": "look",
+              "start": 1.923,
+              "end": 2.15
+            },
+            {
+              "w": "straight",
+              "start": 2.15,
+              "end": 2.527
+            },
+            {
+              "w": "at",
+              "start": 2.527,
+              "end": 2.678
+            },
+            {
+              "w": "the",
+              "start": 2.678,
+              "end": 2.867
+            },
+            {
+              "w": "Sun.",
+              "start": 2.867,
+              "end": 3.169
+            }
+          ]
+        },
+        {
+          "text": "A rainbow is the safe proof: every colour in it was in the sunlight.",
+          "start": 3.449,
+          "end": 6.993,
+          "words": [
+            {
+              "w": "A",
+              "start": 3.449,
+              "end": 3.571
+            },
+            {
+              "w": "rainbow",
+              "start": 3.571,
+              "end": 3.938
+            },
+            {
+              "w": "is",
+              "start": 3.938,
+              "end": 4.101
+            },
+            {
+              "w": "the",
+              "start": 4.101,
+              "end": 4.304
+            },
+            {
+              "w": "safe",
+              "start": 4.304,
+              "end": 4.549
+            },
+            {
+              "w": "proof:",
+              "start": 4.549,
+              "end": 4.956
+            },
+            {
+              "w": "every",
+              "start": 4.956,
+              "end": 5.241
+            },
+            {
+              "w": "colour",
+              "start": 5.241,
+              "end": 5.567
+            },
+            {
+              "w": "in",
+              "start": 5.567,
+              "end": 5.73
+            },
+            {
+              "w": "it",
+              "start": 5.73,
+              "end": 5.893
+            },
+            {
+              "w": "was",
+              "start": 5.893,
+              "end": 6.097
+            },
+            {
+              "w": "in",
+              "start": 6.097,
+              "end": 6.26
+            },
+            {
+              "w": "the",
+              "start": 6.26,
+              "end": 6.464
+            },
+            {
+              "w": "sunlight.",
+              "start": 6.464,
+              "end": 6.993
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 2.533,
+      "sentences": [
+        {
+          "text": "Follow for the next thing we all get wrong.",
+          "start": 0.15,
+          "end": 2.253,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.456
+            },
+            {
+              "w": "for",
+              "start": 0.456,
+              "end": 0.647
+            },
+            {
+              "w": "the",
+              "start": 0.647,
+              "end": 0.838
+            },
+            {
+              "w": "next",
+              "start": 0.838,
+              "end": 1.068
+            },
+            {
+              "w": "thing",
+              "start": 1.068,
+              "end": 1.335
+            },
+            {
+              "w": "we",
+              "start": 1.335,
+              "end": 1.488
+            },
+            {
+              "w": "all",
+              "start": 1.488,
+              "end": 1.679
+            },
+            {
+              "w": "get",
+              "start": 1.679,
+              "end": 1.871
+            },
+            {
+              "w": "wrong.",
+              "start": 1.871,
+              "end": 2.253
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,786 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "b848eabf3fb6820c",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 3.102,
+      "sentences": [
+        {
+          "text": "Jump on this moon, and you won't land for over an hour.",
+          "start": 0.15,
+          "end": 2.822,
+          "words": [
+            {
+              "w": "Jump",
+              "start": 0.15,
+              "end": 0.373
+            },
+            {
+              "w": "on",
+              "start": 0.373,
+              "end": 0.521
+            },
+            {
+              "w": "this",
+              "start": 0.521,
+              "end": 0.744
+            },
+            {
+              "w": "moon,",
+              "start": 0.744,
+              "end": 1.078
+            },
+            {
+              "w": "and",
+              "start": 1.078,
+              "end": 1.263
+            },
+            {
+              "w": "you",
+              "start": 1.263,
+              "end": 1.449
+            },
+            {
+              "w": "won't",
+              "start": 1.449,
+              "end": 1.709
+            },
+            {
+              "w": "land",
+              "start": 1.709,
+              "end": 1.932
+            },
+            {
+              "w": "for",
+              "start": 1.932,
+              "end": 2.117
+            },
+            {
+              "w": "over",
+              "start": 2.117,
+              "end": 2.34
+            },
+            {
+              "w": "an",
+              "start": 2.34,
+              "end": 2.488
+            },
+            {
+              "w": "hour.",
+              "start": 2.488,
+              "end": 2.822
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "setup",
+      "audioFile": "voice/setup.wav",
+      "duration": 8.243,
+      "sentences": [
+        {
+          "text": "It's Deimos, the smaller moon of Mars, only about twelve kilometres across.",
+          "start": 0.15,
+          "end": 4.443,
+          "words": [
+            {
+              "w": "It's",
+              "start": 0.15,
+              "end": 0.424
+            },
+            {
+              "w": "Deimos,",
+              "start": 0.424,
+              "end": 0.926
+            },
+            {
+              "w": "the",
+              "start": 0.926,
+              "end": 1.155
+            },
+            {
+              "w": "smaller",
+              "start": 1.155,
+              "end": 1.566
+            },
+            {
+              "w": "moon",
+              "start": 1.566,
+              "end": 1.84
+            },
+            {
+              "w": "of",
+              "start": 1.84,
+              "end": 2.023
+            },
+            {
+              "w": "Mars,",
+              "start": 2.023,
+              "end": 2.434
+            },
+            {
+              "w": "only",
+              "start": 2.434,
+              "end": 2.708
+            },
+            {
+              "w": "about",
+              "start": 2.708,
+              "end": 3.027
+            },
+            {
+              "w": "twelve",
+              "start": 3.027,
+              "end": 3.393
+            },
+            {
+              "w": "kilometres",
+              "start": 3.393,
+              "end": 3.941
+            },
+            {
+              "w": "across.",
+              "start": 3.941,
+              "end": 4.443
+            }
+          ]
+        },
+        {
+          "text": "Its gravity is almost four thousand times weaker than ours.",
+          "start": 4.723,
+          "end": 7.963,
+          "words": [
+            {
+              "w": "Its",
+              "start": 4.723,
+              "end": 4.948
+            },
+            {
+              "w": "gravity",
+              "start": 4.948,
+              "end": 5.353
+            },
+            {
+              "w": "is",
+              "start": 5.353,
+              "end": 5.533
+            },
+            {
+              "w": "almost",
+              "start": 5.533,
+              "end": 5.893
+            },
+            {
+              "w": "four",
+              "start": 5.893,
+              "end": 6.163
+            },
+            {
+              "w": "thousand",
+              "start": 6.163,
+              "end": 6.613
+            },
+            {
+              "w": "times",
+              "start": 6.613,
+              "end": 6.928
+            },
+            {
+              "w": "weaker",
+              "start": 6.928,
+              "end": 7.288
+            },
+            {
+              "w": "than",
+              "start": 7.288,
+              "end": 7.558
+            },
+            {
+              "w": "ours.",
+              "start": 7.558,
+              "end": 7.963
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "jump",
+      "audioFile": "voice/jump.wav",
+      "duration": 6.613,
+      "sentences": [
+        {
+          "text": "On Earth, a decent jump lifts you half a metre.",
+          "start": 0.15,
+          "end": 2.755,
+          "words": [
+            {
+              "w": "On",
+              "start": 0.15,
+              "end": 0.318
+            },
+            {
+              "w": "Earth,",
+              "start": 0.318,
+              "end": 0.738
+            },
+            {
+              "w": "a",
+              "start": 0.738,
+              "end": 0.864
+            },
+            {
+              "w": "decent",
+              "start": 0.864,
+              "end": 1.2
+            },
+            {
+              "w": "jump",
+              "start": 1.2,
+              "end": 1.452
+            },
+            {
+              "w": "lifts",
+              "start": 1.452,
+              "end": 1.746
+            },
+            {
+              "w": "you",
+              "start": 1.746,
+              "end": 1.956
+            },
+            {
+              "w": "half",
+              "start": 1.956,
+              "end": 2.208
+            },
+            {
+              "w": "a",
+              "start": 2.208,
+              "end": 2.334
+            },
+            {
+              "w": "metre.",
+              "start": 2.334,
+              "end": 2.755
+            }
+          ]
+        },
+        {
+          "text": "On our own Moon, the same push would take you about three metres up.",
+          "start": 3.035,
+          "end": 6.333,
+          "words": [
+            {
+              "w": "On",
+              "start": 3.035,
+              "end": 3.186
+            },
+            {
+              "w": "our",
+              "start": 3.186,
+              "end": 3.376
+            },
+            {
+              "w": "own",
+              "start": 3.376,
+              "end": 3.565
+            },
+            {
+              "w": "Moon,",
+              "start": 3.565,
+              "end": 3.907
+            },
+            {
+              "w": "the",
+              "start": 3.907,
+              "end": 4.096
+            },
+            {
+              "w": "same",
+              "start": 4.096,
+              "end": 4.324
+            },
+            {
+              "w": "push",
+              "start": 4.324,
+              "end": 4.551
+            },
+            {
+              "w": "would",
+              "start": 4.551,
+              "end": 4.817
+            },
+            {
+              "w": "take",
+              "start": 4.817,
+              "end": 5.044
+            },
+            {
+              "w": "you",
+              "start": 5.044,
+              "end": 5.234
+            },
+            {
+              "w": "about",
+              "start": 5.234,
+              "end": 5.499
+            },
+            {
+              "w": "three",
+              "start": 5.499,
+              "end": 5.765
+            },
+            {
+              "w": "metres",
+              "start": 5.765,
+              "end": 6.068
+            },
+            {
+              "w": "up.",
+              "start": 6.068,
+              "end": 6.333
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "audioFile": "voice/payoff.wav",
+      "duration": 7.128,
+      "sentences": [
+        {
+          "text": "On Deimos, it takes you almost three kilometres up.",
+          "start": 0.15,
+          "end": 2.916,
+          "words": [
+            {
+              "w": "On",
+              "start": 0.15,
+              "end": 0.32
+            },
+            {
+              "w": "Deimos,",
+              "start": 0.32,
+              "end": 0.788
+            },
+            {
+              "w": "it",
+              "start": 0.788,
+              "end": 0.958
+            },
+            {
+              "w": "takes",
+              "start": 0.958,
+              "end": 1.256
+            },
+            {
+              "w": "you",
+              "start": 1.256,
+              "end": 1.469
+            },
+            {
+              "w": "almost",
+              "start": 1.469,
+              "end": 1.81
+            },
+            {
+              "w": "three",
+              "start": 1.81,
+              "end": 2.107
+            },
+            {
+              "w": "kilometres",
+              "start": 2.107,
+              "end": 2.618
+            },
+            {
+              "w": "up.",
+              "start": 2.618,
+              "end": 2.916
+            }
+          ]
+        },
+        {
+          "text": "Then you drift back down, and land about seventy minutes after you left.",
+          "start": 3.196,
+          "end": 6.848,
+          "words": [
+            {
+              "w": "Then",
+              "start": 3.196,
+              "end": 3.439
+            },
+            {
+              "w": "you",
+              "start": 3.439,
+              "end": 3.642
+            },
+            {
+              "w": "drift",
+              "start": 3.642,
+              "end": 3.926
+            },
+            {
+              "w": "back",
+              "start": 3.926,
+              "end": 4.17
+            },
+            {
+              "w": "down,",
+              "start": 4.17,
+              "end": 4.535
+            },
+            {
+              "w": "and",
+              "start": 4.535,
+              "end": 4.738
+            },
+            {
+              "w": "land",
+              "start": 4.738,
+              "end": 4.982
+            },
+            {
+              "w": "about",
+              "start": 4.982,
+              "end": 5.266
+            },
+            {
+              "w": "seventy",
+              "start": 5.266,
+              "end": 5.631
+            },
+            {
+              "w": "minutes",
+              "start": 5.631,
+              "end": 5.996
+            },
+            {
+              "w": "after",
+              "start": 5.996,
+              "end": 6.28
+            },
+            {
+              "w": "you",
+              "start": 6.28,
+              "end": 6.483
+            },
+            {
+              "w": "left.",
+              "start": 6.483,
+              "end": 6.848
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "escape",
+      "audioFile": "voice/escape.wav",
+      "duration": 7.748,
+      "sentences": [
+        {
+          "text": "Because the pull is so weak, leaving for good is easy too.",
+          "start": 0.15,
+          "end": 3.107,
+          "words": [
+            {
+              "w": "Because",
+              "start": 0.15,
+              "end": 0.505
+            },
+            {
+              "w": "the",
+              "start": 0.505,
+              "end": 0.702
+            },
+            {
+              "w": "pull",
+              "start": 0.702,
+              "end": 0.939
+            },
+            {
+              "w": "is",
+              "start": 0.939,
+              "end": 1.096
+            },
+            {
+              "w": "so",
+              "start": 1.096,
+              "end": 1.254
+            },
+            {
+              "w": "weak,",
+              "start": 1.254,
+              "end": 1.609
+            },
+            {
+              "w": "leaving",
+              "start": 1.609,
+              "end": 1.964
+            },
+            {
+              "w": "for",
+              "start": 1.964,
+              "end": 2.161
+            },
+            {
+              "w": "good",
+              "start": 2.161,
+              "end": 2.397
+            },
+            {
+              "w": "is",
+              "start": 2.397,
+              "end": 2.555
+            },
+            {
+              "w": "easy",
+              "start": 2.555,
+              "end": 2.792
+            },
+            {
+              "w": "too.",
+              "start": 2.792,
+              "end": 3.107
+            }
+          ]
+        },
+        {
+          "text": "You take off at 11 kilometres an hour. Escaping takes just 20.",
+          "start": 3.387,
+          "end": 7.468,
+          "words": [
+            {
+              "w": "You",
+              "start": 3.387,
+              "end": 3.645
+            },
+            {
+              "w": "take",
+              "start": 3.645,
+              "end": 3.955
+            },
+            {
+              "w": "off",
+              "start": 3.955,
+              "end": 4.214
+            },
+            {
+              "w": "at",
+              "start": 4.214,
+              "end": 4.42
+            },
+            {
+              "w": "11",
+              "start": 4.42,
+              "end": 4.627
+            },
+            {
+              "w": "kilometres",
+              "start": 4.627,
+              "end": 5.247
+            },
+            {
+              "w": "an",
+              "start": 5.247,
+              "end": 5.453
+            },
+            {
+              "w": "hour.",
+              "start": 5.453,
+              "end": 5.918
+            },
+            {
+              "w": "Escaping",
+              "start": 5.918,
+              "end": 6.435
+            },
+            {
+              "w": "takes",
+              "start": 6.435,
+              "end": 6.797
+            },
+            {
+              "w": "just",
+              "start": 6.797,
+              "end": 7.106
+            },
+            {
+              "w": "20.",
+              "start": 7.106,
+              "end": 7.468
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "throw",
+      "audioFile": "voice/throw.wav",
+      "duration": 5.849,
+      "sentences": [
+        {
+          "text": "So throw a ball a little faster than that, and it never falls back.",
+          "start": 0.15,
+          "end": 3.524,
+          "words": [
+            {
+              "w": "So",
+              "start": 0.15,
+              "end": 0.307
+            },
+            {
+              "w": "throw",
+              "start": 0.307,
+              "end": 0.582
+            },
+            {
+              "w": "a",
+              "start": 0.582,
+              "end": 0.699
+            },
+            {
+              "w": "ball",
+              "start": 0.699,
+              "end": 0.935
+            },
+            {
+              "w": "a",
+              "start": 0.935,
+              "end": 1.052
+            },
+            {
+              "w": "little",
+              "start": 1.052,
+              "end": 1.366
+            },
+            {
+              "w": "faster",
+              "start": 1.366,
+              "end": 1.68
+            },
+            {
+              "w": "than",
+              "start": 1.68,
+              "end": 1.915
+            },
+            {
+              "w": "that,",
+              "start": 1.915,
+              "end": 2.268
+            },
+            {
+              "w": "and",
+              "start": 2.268,
+              "end": 2.465
+            },
+            {
+              "w": "it",
+              "start": 2.465,
+              "end": 2.621
+            },
+            {
+              "w": "never",
+              "start": 2.621,
+              "end": 2.896
+            },
+            {
+              "w": "falls",
+              "start": 2.896,
+              "end": 3.171
+            },
+            {
+              "w": "back.",
+              "start": 3.171,
+              "end": 3.524
+            }
+          ]
+        },
+        {
+          "text": "It goes into orbit around Mars.",
+          "start": 3.804,
+          "end": 5.568,
+          "words": [
+            {
+              "w": "It",
+              "start": 3.804,
+              "end": 3.98
+            },
+            {
+              "w": "goes",
+              "start": 3.98,
+              "end": 4.245
+            },
+            {
+              "w": "into",
+              "start": 4.245,
+              "end": 4.51
+            },
+            {
+              "w": "orbit",
+              "start": 4.51,
+              "end": 4.818
+            },
+            {
+              "w": "around",
+              "start": 4.818,
+              "end": 5.171
+            },
+            {
+              "w": "Mars.",
+              "start": 5.171,
+              "end": 5.568
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 1.952,
+      "sentences": [
+        {
+          "text": "Follow for more weird physics.",
+          "start": 0.15,
+          "end": 1.672,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.47
+            },
+            {
+              "w": "for",
+              "start": 0.47,
+              "end": 0.671
+            },
+            {
+              "w": "more",
+              "start": 0.671,
+              "end": 0.911
+            },
+            {
+              "w": "weird",
+              "start": 0.911,
+              "end": 1.191
+            },
+            {
+              "w": "physics.",
+              "start": 1.191,
+              "end": 1.672
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

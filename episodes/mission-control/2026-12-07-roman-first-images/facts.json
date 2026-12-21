@@ -1,0 +1,118 @@
+{
+  "facts": [
+    {
+      "id": "release",
+      "statement": "NASA released the first images from the Nancy Grace Roman Space Telescope on Monday 7 December 2026.",
+      "values": [
+        7,
+        2026
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "launch",
+      "statement": "Roman launched on 30 August 2026.",
+      "values": [
+        30,
+        2026
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/",
+        "title": "NASA's Dark Universe-Seeking Nancy Grace Roman Space Telescope Launches",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "carina",
+      "statement": "Roman's Carina Nebula Complex image has more than a billion pixels; Carina is about 7,500 light-years away. Roman needed 9 hours; previous telescopes would have taken over a month to image such a large section in high resolution.",
+      "values": [
+        1000000000,
+        7500,
+        9
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+        "title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "center",
+      "statement": "Roman's image of the centre of the Milky Way contains over 300 million stars and was captured in under a day.",
+      "values": [
+        300000000,
+        300
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "title": "NASA's Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "planets",
+      "statement": "Roman will monitor hundreds of millions of stars toward the galactic centre for telltale flickers that reveal orbiting planets.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "fov",
+      "statement": "Roman has a field of view at least 100 times larger than Hubble's.",
+      "values": [
+        100
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/",
+        "title": "Nancy Grace Roman Space Telescope",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "infrared",
+      "statement": "Roman observes in infrared light, which passes through dust that blocks optical telescopes.",
+      "values": [],
+      "source": {
+        "type": "url",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+        "title": "NASA's Roman Sees Stellar Melting Pot in Carina Nebula Complex",
+        "publisher": "NASA Science",
+        "accessed": "2026-12-21"
+      }
+    },
+    {
+      "id": "science-start",
+      "statement": "Full science operations were expected to begin by Friday 1 January 2027. The data will be made public as soon as it is processed.",
+      "values": [
+        1,
+        2027
+      ],
+      "source": {
+        "type": "url",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "publisher": "NASA",
+        "accessed": "2026-12-21"
+      }
+    }
+  ]
+}

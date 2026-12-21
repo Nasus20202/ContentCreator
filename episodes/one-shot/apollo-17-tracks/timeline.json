@@ -1,0 +1,768 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "be9f6c2586692e29",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 2.416,
+      "sentences": [
+        {
+          "text": "Look closely: people have walked here.",
+          "start": 0.15,
+          "end": 2.136,
+          "words": [
+            {
+              "w": "Look",
+              "start": 0.15,
+              "end": 0.393
+            },
+            {
+              "w": "closely:",
+              "start": 0.393,
+              "end": 0.879
+            },
+            {
+              "w": "people",
+              "start": 0.879,
+              "end": 1.204
+            },
+            {
+              "w": "have",
+              "start": 1.204,
+              "end": 1.447
+            },
+            {
+              "w": "walked",
+              "start": 1.447,
+              "end": 1.771
+            },
+            {
+              "w": "here.",
+              "start": 1.771,
+              "end": 2.136
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "how",
+      "audioFile": "voice/how.wav",
+      "duration": 6.281,
+      "sentences": [
+        {
+          "text": "NASA's Lunar Reconnaissance Orbiter took this photo in 2011, from about 22 kilometres up.",
+          "start": 0.15,
+          "end": 6.001,
+          "words": [
+            {
+              "w": "NASA's",
+              "start": 0.15,
+              "end": 0.583
+            },
+            {
+              "w": "Lunar",
+              "start": 0.583,
+              "end": 0.963
+            },
+            {
+              "w": "Reconnaissance",
+              "start": 0.963,
+              "end": 1.83
+            },
+            {
+              "w": "Orbiter",
+              "start": 1.83,
+              "end": 2.317
+            },
+            {
+              "w": "took",
+              "start": 2.317,
+              "end": 2.642
+            },
+            {
+              "w": "this",
+              "start": 2.642,
+              "end": 2.967
+            },
+            {
+              "w": "photo",
+              "start": 2.967,
+              "end": 3.346
+            },
+            {
+              "w": "in",
+              "start": 3.346,
+              "end": 3.563
+            },
+            {
+              "w": "2011,",
+              "start": 3.563,
+              "end": 4.051
+            },
+            {
+              "w": "from",
+              "start": 4.051,
+              "end": 4.376
+            },
+            {
+              "w": "about",
+              "start": 4.376,
+              "end": 4.755
+            },
+            {
+              "w": "22",
+              "start": 4.755,
+              "end": 4.972
+            },
+            {
+              "w": "kilometres",
+              "start": 4.972,
+              "end": 5.622
+            },
+            {
+              "w": "up.",
+              "start": 5.622,
+              "end": 6.001
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "lander",
+      "audioFile": "voice/lander.wav",
+      "duration": 9.314,
+      "sentences": [
+        {
+          "text": "This bright spot is the base of Challenger, the Apollo 17 lander.",
+          "start": 0.15,
+          "end": 4.165,
+          "words": [
+            {
+              "w": "This",
+              "start": 0.15,
+              "end": 0.444
+            },
+            {
+              "w": "bright",
+              "start": 0.444,
+              "end": 0.836
+            },
+            {
+              "w": "spot",
+              "start": 0.836,
+              "end": 1.129
+            },
+            {
+              "w": "is",
+              "start": 1.129,
+              "end": 1.325
+            },
+            {
+              "w": "the",
+              "start": 1.325,
+              "end": 1.57
+            },
+            {
+              "w": "base",
+              "start": 1.57,
+              "end": 1.864
+            },
+            {
+              "w": "of",
+              "start": 1.864,
+              "end": 2.06
+            },
+            {
+              "w": "Challenger,",
+              "start": 2.06,
+              "end": 2.794
+            },
+            {
+              "w": "the",
+              "start": 2.794,
+              "end": 3.039
+            },
+            {
+              "w": "Apollo",
+              "start": 3.039,
+              "end": 3.431
+            },
+            {
+              "w": "17",
+              "start": 3.431,
+              "end": 3.627
+            },
+            {
+              "w": "lander.",
+              "start": 3.627,
+              "end": 4.165
+            }
+          ]
+        },
+        {
+          "text": "It touched down in December 1972, with the last people to stand on the Moon.",
+          "start": 4.445,
+          "end": 9.034,
+          "words": [
+            {
+              "w": "It",
+              "start": 4.445,
+              "end": 4.636
+            },
+            {
+              "w": "touched",
+              "start": 4.636,
+              "end": 5.067
+            },
+            {
+              "w": "down",
+              "start": 5.067,
+              "end": 5.353
+            },
+            {
+              "w": "in",
+              "start": 5.353,
+              "end": 5.545
+            },
+            {
+              "w": "December",
+              "start": 5.545,
+              "end": 6.022
+            },
+            {
+              "w": "1972,",
+              "start": 6.022,
+              "end": 6.453
+            },
+            {
+              "w": "with",
+              "start": 6.453,
+              "end": 6.739
+            },
+            {
+              "w": "the",
+              "start": 6.739,
+              "end": 6.978
+            },
+            {
+              "w": "last",
+              "start": 6.978,
+              "end": 7.265
+            },
+            {
+              "w": "people",
+              "start": 7.265,
+              "end": 7.648
+            },
+            {
+              "w": "to",
+              "start": 7.648,
+              "end": 7.839
+            },
+            {
+              "w": "stand",
+              "start": 7.839,
+              "end": 8.173
+            },
+            {
+              "w": "on",
+              "start": 8.173,
+              "end": 8.364
+            },
+            {
+              "w": "the",
+              "start": 8.364,
+              "end": 8.603
+            },
+            {
+              "w": "Moon.",
+              "start": 8.603,
+              "end": 9.034
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "tracks",
+      "audioFile": "voice/tracks.wav",
+      "duration": 9.634,
+      "sentences": [
+        {
+          "text": "Now follow the thin dark lines leading away from it.",
+          "start": 0.15,
+          "end": 3.126,
+          "words": [
+            {
+              "w": "Now",
+              "start": 0.15,
+              "end": 0.379
+            },
+            {
+              "w": "follow",
+              "start": 0.379,
+              "end": 0.745
+            },
+            {
+              "w": "the",
+              "start": 0.745,
+              "end": 0.974
+            },
+            {
+              "w": "thin",
+              "start": 0.974,
+              "end": 1.249
+            },
+            {
+              "w": "dark",
+              "start": 1.249,
+              "end": 1.524
+            },
+            {
+              "w": "lines",
+              "start": 1.524,
+              "end": 1.844
+            },
+            {
+              "w": "leading",
+              "start": 1.844,
+              "end": 2.256
+            },
+            {
+              "w": "away",
+              "start": 2.256,
+              "end": 2.531
+            },
+            {
+              "w": "from",
+              "start": 2.531,
+              "end": 2.806
+            },
+            {
+              "w": "it.",
+              "start": 2.806,
+              "end": 3.126
+            }
+          ]
+        },
+        {
+          "text": "Some are the rover's wheel tracks.",
+          "start": 3.406,
+          "end": 5.041,
+          "words": [
+            {
+              "w": "Some",
+              "start": 3.406,
+              "end": 3.634
+            },
+            {
+              "w": "are",
+              "start": 3.634,
+              "end": 3.824
+            },
+            {
+              "w": "the",
+              "start": 3.824,
+              "end": 4.015
+            },
+            {
+              "w": "rover's",
+              "start": 4.015,
+              "end": 4.357
+            },
+            {
+              "w": "wheel",
+              "start": 4.357,
+              "end": 4.623
+            },
+            {
+              "w": "tracks.",
+              "start": 4.623,
+              "end": 5.041
+            }
+          ]
+        },
+        {
+          "text": "Others are footprints: trails left by Gene Cernan and Harrison Schmitt.",
+          "start": 5.321,
+          "end": 9.354,
+          "words": [
+            {
+              "w": "Others",
+              "start": 5.321,
+              "end": 5.692
+            },
+            {
+              "w": "are",
+              "start": 5.692,
+              "end": 5.924
+            },
+            {
+              "w": "footprints:",
+              "start": 5.924,
+              "end": 6.619
+            },
+            {
+              "w": "trails",
+              "start": 6.619,
+              "end": 6.99
+            },
+            {
+              "w": "left",
+              "start": 6.99,
+              "end": 7.268
+            },
+            {
+              "w": "by",
+              "start": 7.268,
+              "end": 7.453
+            },
+            {
+              "w": "Gene",
+              "start": 7.453,
+              "end": 7.731
+            },
+            {
+              "w": "Cernan",
+              "start": 7.731,
+              "end": 8.102
+            },
+            {
+              "w": "and",
+              "start": 8.102,
+              "end": 8.334
+            },
+            {
+              "w": "Harrison",
+              "start": 8.334,
+              "end": 8.798
+            },
+            {
+              "w": "Schmitt.",
+              "start": 8.798,
+              "end": 9.354
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "rover",
+      "audioFile": "voice/rover.wav",
+      "duration": 5.028,
+      "sentences": [
+        {
+          "text": "This is the rover that made those tracks.",
+          "start": 0.15,
+          "end": 2.158,
+          "words": [
+            {
+              "w": "This",
+              "start": 0.15,
+              "end": 0.382
+            },
+            {
+              "w": "is",
+              "start": 0.382,
+              "end": 0.536
+            },
+            {
+              "w": "the",
+              "start": 0.536,
+              "end": 0.729
+            },
+            {
+              "w": "rover",
+              "start": 0.729,
+              "end": 0.999
+            },
+            {
+              "w": "that",
+              "start": 0.999,
+              "end": 1.231
+            },
+            {
+              "w": "made",
+              "start": 1.231,
+              "end": 1.463
+            },
+            {
+              "w": "those",
+              "start": 1.463,
+              "end": 1.733
+            },
+            {
+              "w": "tracks.",
+              "start": 1.733,
+              "end": 2.158
+            }
+          ]
+        },
+        {
+          "text": "They drove it more than 35 kilometres.",
+          "start": 2.438,
+          "end": 4.748,
+          "words": [
+            {
+              "w": "They",
+              "start": 2.438,
+              "end": 2.726
+            },
+            {
+              "w": "drove",
+              "start": 2.726,
+              "end": 3.063
+            },
+            {
+              "w": "it",
+              "start": 3.063,
+              "end": 3.256
+            },
+            {
+              "w": "more",
+              "start": 3.256,
+              "end": 3.545
+            },
+            {
+              "w": "than",
+              "start": 3.545,
+              "end": 3.833
+            },
+            {
+              "w": "35",
+              "start": 3.833,
+              "end": 4.026
+            },
+            {
+              "w": "kilometres.",
+              "start": 4.026,
+              "end": 4.748
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "age",
+      "audioFile": "voice/age.wav",
+      "duration": 7.335,
+      "sentences": [
+        {
+          "text": "When this photo was taken, the tracks were already 38 years old.",
+          "start": 0.15,
+          "end": 3.723,
+          "words": [
+            {
+              "w": "When",
+              "start": 0.15,
+              "end": 0.415
+            },
+            {
+              "w": "this",
+              "start": 0.415,
+              "end": 0.679
+            },
+            {
+              "w": "photo",
+              "start": 0.679,
+              "end": 0.988
+            },
+            {
+              "w": "was",
+              "start": 0.988,
+              "end": 1.209
+            },
+            {
+              "w": "taken,",
+              "start": 1.209,
+              "end": 1.65
+            },
+            {
+              "w": "the",
+              "start": 1.65,
+              "end": 1.87
+            },
+            {
+              "w": "tracks",
+              "start": 1.87,
+              "end": 2.223
+            },
+            {
+              "w": "were",
+              "start": 2.223,
+              "end": 2.488
+            },
+            {
+              "w": "already",
+              "start": 2.488,
+              "end": 2.885
+            },
+            {
+              "w": "38",
+              "start": 2.885,
+              "end": 3.061
+            },
+            {
+              "w": "years",
+              "start": 3.061,
+              "end": 3.37
+            },
+            {
+              "w": "old.",
+              "start": 3.37,
+              "end": 3.723
+            }
+          ]
+        },
+        {
+          "text": "And one of them is the last path anyone has made on the Moon.",
+          "start": 4.003,
+          "end": 7.055,
+          "words": [
+            {
+              "w": "And",
+              "start": 4.003,
+              "end": 4.198
+            },
+            {
+              "w": "one",
+              "start": 4.198,
+              "end": 4.394
+            },
+            {
+              "w": "of",
+              "start": 4.394,
+              "end": 4.551
+            },
+            {
+              "w": "them",
+              "start": 4.551,
+              "end": 4.786
+            },
+            {
+              "w": "is",
+              "start": 4.786,
+              "end": 4.942
+            },
+            {
+              "w": "the",
+              "start": 4.942,
+              "end": 5.138
+            },
+            {
+              "w": "last",
+              "start": 5.138,
+              "end": 5.373
+            },
+            {
+              "w": "path",
+              "start": 5.373,
+              "end": 5.607
+            },
+            {
+              "w": "anyone",
+              "start": 5.607,
+              "end": 5.92
+            },
+            {
+              "w": "has",
+              "start": 5.92,
+              "end": 6.116
+            },
+            {
+              "w": "made",
+              "start": 6.116,
+              "end": 6.351
+            },
+            {
+              "w": "on",
+              "start": 6.351,
+              "end": 6.507
+            },
+            {
+              "w": "the",
+              "start": 6.507,
+              "end": 6.703
+            },
+            {
+              "w": "Moon.",
+              "start": 6.703,
+              "end": 7.055
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 3.369,
+      "sentences": [
+        {
+          "text": "One photo, one detail.",
+          "start": 0.15,
+          "end": 1.638,
+          "words": [
+            {
+              "w": "One",
+              "start": 0.15,
+              "end": 0.39
+            },
+            {
+              "w": "photo,",
+              "start": 0.39,
+              "end": 0.87
+            },
+            {
+              "w": "one",
+              "start": 0.87,
+              "end": 1.11
+            },
+            {
+              "w": "detail.",
+              "start": 1.11,
+              "end": 1.638
+            }
+          ]
+        },
+        {
+          "text": "Follow for the next one.",
+          "start": 1.918,
+          "end": 3.089,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 1.918,
+              "end": 2.21
+            },
+            {
+              "w": "for",
+              "start": 2.21,
+              "end": 2.393
+            },
+            {
+              "w": "the",
+              "start": 2.393,
+              "end": 2.576
+            },
+            {
+              "w": "next",
+              "start": 2.576,
+              "end": 2.796
+            },
+            {
+              "w": "one.",
+              "start": 2.796,
+              "end": 3.089
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

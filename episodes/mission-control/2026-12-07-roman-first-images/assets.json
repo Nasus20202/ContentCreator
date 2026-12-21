@@ -1,0 +1,89 @@
+{
+  "assets": [
+    {
+      "id": "carina",
+      "kind": "image",
+      "file": "assets/carina.jpg",
+      "sha256": "e960d2997ac7053852ff931e804feaf06a29a9b9ebae53ade3a4febbb7bbf00b",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+        "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+        "title": "Carina Nebula Complex (Roman first images)",
+        "credit": "NASA, STScI, Caltech/IPAC",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "downloaded at 2400 px width, unaltered"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:42.751Z"
+    },
+    {
+      "id": "cliffs",
+      "kind": "image",
+      "file": "assets/cliffs.jpg",
+      "sha256": "f47d9428f26deecfa974052963b7a42134c7d65a2bd3005a088dc80cc001bc16",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+        "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex",
+        "title": "Carina Cosmic Cliffs close-up (Roman first images)",
+        "credit": "NASA, STScI, Caltech/IPAC",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "downloaded at 2400 px width, unaltered"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:43.626Z"
+    },
+    {
+      "id": "center",
+      "kind": "image",
+      "file": "assets/center.jpg",
+      "sha256": "2a9bd8dfbb47db5f2ed5b232e2d0cf929cad66553ade27f97da85b0ffecc0bd1",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "title": "Galactic Center (Roman first images)",
+        "credit": "NASA, STScI, Caltech/IPAC",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "downloaded at 2400 px width, unaltered"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:44.438Z"
+    },
+    {
+      "id": "heart",
+      "kind": "image",
+      "file": "assets/heart.jpg",
+      "sha256": "81d334aaf8b10a37e6ad5335f8392c2566bc55cdae861740c9e900f52aff90a0",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+        "title": "Close-up on the heart of the Milky Way (Roman first images)",
+        "credit": "NASA, STScI, Caltech/IPAC",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "downloaded at 2400 px width, unaltered"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:45.328Z"
+    },
+    {
+      "id": "orion",
+      "kind": "image",
+      "file": "assets/orion.jpg",
+      "sha256": "038ae52ab24b84b54f3c2c7e42705f78705267ab4d3b4adc31263f5c4f70d59e",
+      "source": {
+        "provider": "web",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+        "pageUrl": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth",
+        "title": "Orion Nebula (Roman first images)",
+        "credit": "NASA, STScI, Caltech/IPAC",
+        "license": "NASA media usage guidelines (generally not subject to copyright in the United States)",
+        "derivation": "downloaded at 2400 px width, unaltered"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:46.145Z"
+    }
+  ]
+}

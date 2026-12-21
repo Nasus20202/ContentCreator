@@ -1,0 +1,827 @@
+{
+  "engine": "kokoro-82M-v1.0-onnx-q8",
+  "voice": "af_heart",
+  "narrationHash": "f4631a024063e502",
+  "timing": "estimated-proportional",
+  "scenes": [
+    {
+      "sceneId": "hook",
+      "audioFile": "voice/hook.wav",
+      "duration": 4.895,
+      "sentences": [
+        {
+          "text": "The five farthest worlds we have ever landed on, by distance from Earth at touchdown.",
+          "start": 0.15,
+          "end": 4.615,
+          "words": [
+            {
+              "w": "The",
+              "start": 0.15,
+              "end": 0.363
+            },
+            {
+              "w": "five",
+              "start": 0.363,
+              "end": 0.618
+            },
+            {
+              "w": "farthest",
+              "start": 0.618,
+              "end": 1.043
+            },
+            {
+              "w": "worlds",
+              "start": 1.043,
+              "end": 1.383
+            },
+            {
+              "w": "we",
+              "start": 1.383,
+              "end": 1.553
+            },
+            {
+              "w": "have",
+              "start": 1.553,
+              "end": 1.808
+            },
+            {
+              "w": "ever",
+              "start": 1.808,
+              "end": 2.063
+            },
+            {
+              "w": "landed",
+              "start": 2.063,
+              "end": 2.404
+            },
+            {
+              "w": "on,",
+              "start": 2.404,
+              "end": 2.701
+            },
+            {
+              "w": "by",
+              "start": 2.701,
+              "end": 2.871
+            },
+            {
+              "w": "distance",
+              "start": 2.871,
+              "end": 3.297
+            },
+            {
+              "w": "from",
+              "start": 3.297,
+              "end": 3.552
+            },
+            {
+              "w": "Earth",
+              "start": 3.552,
+              "end": 3.849
+            },
+            {
+              "w": "at",
+              "start": 3.849,
+              "end": 4.019
+            },
+            {
+              "w": "touchdown.",
+              "start": 4.019,
+              "end": 4.615
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n5",
+      "audioFile": "voice/n5.wav",
+      "duration": 9.525,
+      "sentences": [
+        {
+          "text": "Number five: asteroid Bennu, 333 million kilometres away.",
+          "start": 0.15,
+          "end": 4.548,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.639
+            },
+            {
+              "w": "five:",
+              "start": 0.639,
+              "end": 1.188
+            },
+            {
+              "w": "asteroid",
+              "start": 1.188,
+              "end": 1.799
+            },
+            {
+              "w": "Bennu,",
+              "start": 1.799,
+              "end": 2.41
+            },
+            {
+              "w": "333",
+              "start": 2.41,
+              "end": 2.715
+            },
+            {
+              "w": "million",
+              "start": 2.715,
+              "end": 3.265
+            },
+            {
+              "w": "kilometres",
+              "start": 3.265,
+              "end": 3.998
+            },
+            {
+              "w": "away.",
+              "start": 3.998,
+              "end": 4.548
+            }
+          ]
+        },
+        {
+          "text": "In 2020, a NASA spacecraft touched down briefly and grabbed a sample.",
+          "start": 4.828,
+          "end": 9.245,
+          "words": [
+            {
+              "w": "In",
+              "start": 4.828,
+              "end": 5.033
+            },
+            {
+              "w": "2020,",
+              "start": 5.033,
+              "end": 5.495
+            },
+            {
+              "w": "a",
+              "start": 5.495,
+              "end": 5.65
+            },
+            {
+              "w": "NASA",
+              "start": 5.65,
+              "end": 5.958
+            },
+            {
+              "w": "spacecraft",
+              "start": 5.958,
+              "end": 6.574
+            },
+            {
+              "w": "touched",
+              "start": 6.574,
+              "end": 7.037
+            },
+            {
+              "w": "down",
+              "start": 7.037,
+              "end": 7.345
+            },
+            {
+              "w": "briefly",
+              "start": 7.345,
+              "end": 7.807
+            },
+            {
+              "w": "and",
+              "start": 7.807,
+              "end": 8.064
+            },
+            {
+              "w": "grabbed",
+              "start": 8.064,
+              "end": 8.526
+            },
+            {
+              "w": "a",
+              "start": 8.526,
+              "end": 8.68
+            },
+            {
+              "w": "sample.",
+              "start": 8.68,
+              "end": 9.245
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n4",
+      "audioFile": "voice/n4.wav",
+      "duration": 8.257,
+      "sentences": [
+        {
+          "text": "Number four: asteroid Ryugu, 342 million.",
+          "start": 0.15,
+          "end": 3.569,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.657
+            },
+            {
+              "w": "four:",
+              "start": 0.657,
+              "end": 1.226
+            },
+            {
+              "w": "asteroid",
+              "start": 1.226,
+              "end": 1.86
+            },
+            {
+              "w": "Ryugu,",
+              "start": 1.86,
+              "end": 2.493
+            },
+            {
+              "w": "342",
+              "start": 2.493,
+              "end": 2.809
+            },
+            {
+              "w": "million.",
+              "start": 2.809,
+              "end": 3.569
+            }
+          ]
+        },
+        {
+          "text": "Japan's Hayabusa2 fired a projectile into it to collect samples.",
+          "start": 3.849,
+          "end": 7.977,
+          "words": [
+            {
+              "w": "Japan's",
+              "start": 3.849,
+              "end": 4.332
+            },
+            {
+              "w": "Hayabusa2",
+              "start": 4.332,
+              "end": 4.921
+            },
+            {
+              "w": "fired",
+              "start": 4.921,
+              "end": 5.297
+            },
+            {
+              "w": "a",
+              "start": 5.297,
+              "end": 5.457
+            },
+            {
+              "w": "projectile",
+              "start": 5.457,
+              "end": 6.101
+            },
+            {
+              "w": "into",
+              "start": 6.101,
+              "end": 6.422
+            },
+            {
+              "w": "it",
+              "start": 6.422,
+              "end": 6.637
+            },
+            {
+              "w": "to",
+              "start": 6.637,
+              "end": 6.851
+            },
+            {
+              "w": "collect",
+              "start": 6.851,
+              "end": 7.334
+            },
+            {
+              "w": "samples.",
+              "start": 7.334,
+              "end": 7.977
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n3",
+      "audioFile": "voice/n3.wav",
+      "duration": 8.15,
+      "sentences": [
+        {
+          "text": "Number three: Mars, 369 million.",
+          "start": 0.15,
+          "end": 2.938,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.657
+            },
+            {
+              "w": "three:",
+              "start": 0.657,
+              "end": 1.29
+            },
+            {
+              "w": "Mars,",
+              "start": 1.29,
+              "end": 1.861
+            },
+            {
+              "w": "369",
+              "start": 1.861,
+              "end": 2.177
+            },
+            {
+              "w": "million.",
+              "start": 2.177,
+              "end": 2.938
+            }
+          ]
+        },
+        {
+          "text": "Viking 2 landed in 1976, with Mars close to its farthest from us.",
+          "start": 3.218,
+          "end": 7.87,
+          "words": [
+            {
+              "w": "Viking",
+              "start": 3.218,
+              "end": 3.666
+            },
+            {
+              "w": "2",
+              "start": 3.666,
+              "end": 3.834
+            },
+            {
+              "w": "landed",
+              "start": 3.834,
+              "end": 4.282
+            },
+            {
+              "w": "in",
+              "start": 4.282,
+              "end": 4.507
+            },
+            {
+              "w": "1976,",
+              "start": 4.507,
+              "end": 5.011
+            },
+            {
+              "w": "with",
+              "start": 5.011,
+              "end": 5.347
+            },
+            {
+              "w": "Mars",
+              "start": 5.347,
+              "end": 5.684
+            },
+            {
+              "w": "close",
+              "start": 5.684,
+              "end": 6.076
+            },
+            {
+              "w": "to",
+              "start": 6.076,
+              "end": 6.3
+            },
+            {
+              "w": "its",
+              "start": 6.3,
+              "end": 6.58
+            },
+            {
+              "w": "farthest",
+              "start": 6.58,
+              "end": 7.141
+            },
+            {
+              "w": "from",
+              "start": 7.141,
+              "end": 7.477
+            },
+            {
+              "w": "us.",
+              "start": 7.477,
+              "end": 7.87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n2",
+      "audioFile": "voice/n2.wav",
+      "duration": 9.741,
+      "sentences": [
+        {
+          "text": "Number two: a comet, 510 million.",
+          "start": 0.15,
+          "end": 2.756,
+          "words": [
+            {
+              "w": "Number",
+              "start": 0.15,
+              "end": 0.603
+            },
+            {
+              "w": "two:",
+              "start": 0.603,
+              "end": 1.057
+            },
+            {
+              "w": "a",
+              "start": 1.057,
+              "end": 1.226
+            },
+            {
+              "w": "comet,",
+              "start": 1.226,
+              "end": 1.793
+            },
+            {
+              "w": "510",
+              "start": 1.793,
+              "end": 2.076
+            },
+            {
+              "w": "million.",
+              "start": 2.076,
+              "end": 2.756
+            }
+          ]
+        },
+        {
+          "text": "Europe's Philae lander touched down in 2014, bounced, and was lost.",
+          "start": 3.036,
+          "end": 6.988,
+          "words": [
+            {
+              "w": "Europe's",
+              "start": 3.036,
+              "end": 3.501
+            },
+            {
+              "w": "Philae",
+              "start": 3.501,
+              "end": 3.873
+            },
+            {
+              "w": "lander",
+              "start": 3.873,
+              "end": 4.245
+            },
+            {
+              "w": "touched",
+              "start": 4.245,
+              "end": 4.663
+            },
+            {
+              "w": "down",
+              "start": 4.663,
+              "end": 4.942
+            },
+            {
+              "w": "in",
+              "start": 4.942,
+              "end": 5.128
+            },
+            {
+              "w": "2014,",
+              "start": 5.128,
+              "end": 5.546
+            },
+            {
+              "w": "bounced,",
+              "start": 5.546,
+              "end": 6.104
+            },
+            {
+              "w": "and",
+              "start": 6.104,
+              "end": 6.337
+            },
+            {
+              "w": "was",
+              "start": 6.337,
+              "end": 6.569
+            },
+            {
+              "w": "lost.",
+              "start": 6.569,
+              "end": 6.988
+            }
+          ]
+        },
+        {
+          "text": "Almost two years later, this photo found it.",
+          "start": 7.268,
+          "end": 9.461,
+          "words": [
+            {
+              "w": "Almost",
+              "start": 7.268,
+              "end": 7.575
+            },
+            {
+              "w": "two",
+              "start": 7.575,
+              "end": 7.768
+            },
+            {
+              "w": "years",
+              "start": 7.768,
+              "end": 8.037
+            },
+            {
+              "w": "later,",
+              "start": 8.037,
+              "end": 8.422
+            },
+            {
+              "w": "this",
+              "start": 8.422,
+              "end": 8.653
+            },
+            {
+              "w": "photo",
+              "start": 8.653,
+              "end": 8.923
+            },
+            {
+              "w": "found",
+              "start": 8.923,
+              "end": 9.192
+            },
+            {
+              "w": "it.",
+              "start": 9.192,
+              "end": 9.461
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "n1",
+      "audioFile": "voice/n1.wav",
+      "duration": 8.419,
+      "sentences": [
+        {
+          "text": "And number one: Titan, Saturn's giant moon.",
+          "start": 0.15,
+          "end": 2.764,
+          "words": [
+            {
+              "w": "And",
+              "start": 0.15,
+              "end": 0.379
+            },
+            {
+              "w": "number",
+              "start": 0.379,
+              "end": 0.746
+            },
+            {
+              "w": "one:",
+              "start": 0.746,
+              "end": 1.113
+            },
+            {
+              "w": "Titan,",
+              "start": 1.113,
+              "end": 1.572
+            },
+            {
+              "w": "Saturn's",
+              "start": 1.572,
+              "end": 2.03
+            },
+            {
+              "w": "giant",
+              "start": 2.03,
+              "end": 2.351
+            },
+            {
+              "w": "moon.",
+              "start": 2.351,
+              "end": 2.764
+            }
+          ]
+        },
+        {
+          "text": "1.2 billion kilometres away, Europe's Huygens probe landed, and sent back this.",
+          "start": 3.044,
+          "end": 8.139,
+          "words": [
+            {
+              "w": "1.2",
+              "start": 3.044,
+              "end": 3.254
+            },
+            {
+              "w": "billion",
+              "start": 3.254,
+              "end": 3.727
+            },
+            {
+              "w": "kilometres",
+              "start": 3.727,
+              "end": 4.357
+            },
+            {
+              "w": "away,",
+              "start": 4.357,
+              "end": 4.83
+            },
+            {
+              "w": "Europe's",
+              "start": 4.83,
+              "end": 5.355
+            },
+            {
+              "w": "Huygens",
+              "start": 5.355,
+              "end": 5.828
+            },
+            {
+              "w": "probe",
+              "start": 5.828,
+              "end": 6.195
+            },
+            {
+              "w": "landed,",
+              "start": 6.195,
+              "end": 6.773
+            },
+            {
+              "w": "and",
+              "start": 6.773,
+              "end": 7.036
+            },
+            {
+              "w": "sent",
+              "start": 7.036,
+              "end": 7.351
+            },
+            {
+              "w": "back",
+              "start": 7.351,
+              "end": 7.666
+            },
+            {
+              "w": "this.",
+              "start": 7.666,
+              "end": 8.139
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "compare",
+      "audioFile": "voice/compare.wav",
+      "duration": 4.078,
+      "sentences": [
+        {
+          "text": "Titan is more than twice as far as any other landing we have ever made.",
+          "start": 0.15,
+          "end": 3.798,
+          "words": [
+            {
+              "w": "Titan",
+              "start": 0.15,
+              "end": 0.437
+            },
+            {
+              "w": "is",
+              "start": 0.437,
+              "end": 0.601
+            },
+            {
+              "w": "more",
+              "start": 0.601,
+              "end": 0.847
+            },
+            {
+              "w": "than",
+              "start": 0.847,
+              "end": 1.093
+            },
+            {
+              "w": "twice",
+              "start": 1.093,
+              "end": 1.38
+            },
+            {
+              "w": "as",
+              "start": 1.38,
+              "end": 1.543
+            },
+            {
+              "w": "far",
+              "start": 1.543,
+              "end": 1.748
+            },
+            {
+              "w": "as",
+              "start": 1.748,
+              "end": 1.912
+            },
+            {
+              "w": "any",
+              "start": 1.912,
+              "end": 2.117
+            },
+            {
+              "w": "other",
+              "start": 2.117,
+              "end": 2.404
+            },
+            {
+              "w": "landing",
+              "start": 2.404,
+              "end": 2.773
+            },
+            {
+              "w": "we",
+              "start": 2.773,
+              "end": 2.937
+            },
+            {
+              "w": "have",
+              "start": 2.937,
+              "end": 3.183
+            },
+            {
+              "w": "ever",
+              "start": 3.183,
+              "end": 3.429
+            },
+            {
+              "w": "made.",
+              "start": 3.429,
+              "end": 3.798
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sceneId": "outro",
+      "audioFile": "voice/outro.wav",
+      "duration": 1.686,
+      "sentences": [
+        {
+          "text": "Follow for the next five.",
+          "start": 0.15,
+          "end": 1.406,
+          "words": [
+            {
+              "w": "Follow",
+              "start": 0.15,
+              "end": 0.454
+            },
+            {
+              "w": "for",
+              "start": 0.454,
+              "end": 0.645
+            },
+            {
+              "w": "the",
+              "start": 0.645,
+              "end": 0.835
+            },
+            {
+              "w": "next",
+              "start": 0.835,
+              "end": 1.063
+            },
+            {
+              "w": "five.",
+              "start": 1.063,
+              "end": 1.406
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

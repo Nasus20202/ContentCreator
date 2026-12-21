@@ -1,0 +1,15 @@
+{
+  "checkedAt": "2026-12-21T20:45:37.332Z",
+  "planHash": "2a52c0db96e30c1c",
+  "automated": {
+    "ok": true,
+    "claims": [],
+    "problems": []
+  },
+  "review": {
+    "actor": "claude",
+    "at": "2026-12-21T20:45:38.484Z",
+    "verdict": "pass",
+    "notes": "White above the atmosphere through a filtered visor, blue scattered more than red, more at sunset, ultraviolet images coloured by scientists: match NASA Goddard and Stanford Solar Center. ISS photos are not presented as proof (said in the description). Eye-safety line is spoken and on screen. No numbers."
+  }
+}

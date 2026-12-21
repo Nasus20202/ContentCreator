@@ -1,0 +1,20 @@
+{
+  "id": "wrong-about-space-sun-is-white",
+  "series": "wrong-about-space",
+  "createdAt": "2026-12-21T20:30:50.435Z",
+  "stage": "approved",
+  "hashes": {
+    "plan": "2a52c0db96e30c1c",
+    "factcheckedPlan": "2a52c0db96e30c1c",
+    "narration": "e9257af9c21cf505",
+    "video": "834f3c707222c8b9c3b31cc569ace0061b600d5789c7cfaa7160a1c92c6338cb"
+  },
+  "approvals": [
+    {
+      "by": "Claude",
+      "actor": "claude",
+      "at": "2026-12-21T20:59:25.196Z",
+      "videoSha256": "834f3c707222c8b9c3b31cc569ace0061b600d5789c7cfaa7160a1c92c6338cb"
+    }
+  ]
+}

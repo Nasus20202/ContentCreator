@@ -1,0 +1,223 @@
+{
+  "episodeId": "mission-control-2026-12-07-roman-first-images",
+  "series": "mission-control",
+  "title": "Mission Control · Roman first images",
+  "badge": "Mission Control · Roman first images",
+  "voice": {
+    "id": "af_heart",
+    "speed": 1.05
+  },
+  "music": {
+    "enabled": true,
+    "volume": 0.15
+  },
+  "scenes": [
+    {
+      "id": "hook",
+      "narration": [
+        "These are the first images from NASA's new space telescope."
+      ],
+      "factIds": [
+        "release"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "carina",
+        "zoom": [
+          1,
+          1.1
+        ],
+        "focus": [
+          0.46,
+          0.55
+        ],
+        "fit": "cover"
+      },
+      "title": {
+        "kicker": "Mission Control",
+        "title": "Roman's first images",
+        "from": 0.1,
+        "to": 2.8
+      }
+    },
+    {
+      "id": "launch",
+      "narration": [
+        "It's called Roman, and it launched on August 30th.",
+        "This is the Carina Nebula, about 7,500 light-years away.",
+        "The full picture has more than a billion pixels."
+      ],
+      "factIds": [
+        "launch",
+        "carina"
+      ],
+      "chips": [
+        {
+          "text": "CARINA NEBULA · 7,500 LIGHT-YEARS",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          },
+          "to": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": -0.1
+          }
+        },
+        {
+          "text": "MORE THAN A BILLION PIXELS",
+          "from": {
+            "sentence": 2,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "carina",
+        "zoom": [
+          1.1,
+          1.35
+        ],
+        "focus": [
+          0.44,
+          0.6
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "speed",
+      "narration": [
+        "Roman needed nine hours for it.",
+        "Earlier telescopes would have taken more than a month."
+      ],
+      "factIds": [
+        "carina"
+      ],
+      "chips": [
+        {
+          "text": "9 HOURS, NOT A MONTH",
+          "from": 0.3
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "cliffs",
+        "zoom": [
+          1,
+          1.18
+        ],
+        "focus": [
+          0.45,
+          0.5
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "why",
+      "narration": [
+        "The trick is its wide view: at least a hundred times larger than Hubble's."
+      ],
+      "factIds": [
+        "fov"
+      ],
+      "chips": [],
+      "template": "factCard",
+      "params": {
+        "value": "100×",
+        "label": "Hubble's field of view, at least",
+        "sourceLine": "NASA Science"
+      }
+    },
+    {
+      "id": "center",
+      "narration": [
+        "Here it looks at the heart of our galaxy, in infrared light that slips through dust.",
+        "More than 300 million stars, in under a day."
+      ],
+      "factIds": [
+        "center",
+        "infrared"
+      ],
+      "chips": [
+        {
+          "text": "300 MILLION STARS",
+          "from": {
+            "sentence": 1,
+            "edge": "start",
+            "offset": 0
+          }
+        }
+      ],
+      "template": "image",
+      "params": {
+        "assetId": "center",
+        "zoom": [
+          1.08,
+          1.35
+        ],
+        "focus": [
+          0.42,
+          0.55
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "next",
+      "narration": [
+        "Next, it will watch stars like these for tiny flickers that give away planets.",
+        "NASA expected full science to begin by January 1st.",
+        "And everyone gets the data as soon as it is processed."
+      ],
+      "factIds": [
+        "planets",
+        "science-start"
+      ],
+      "chips": [],
+      "template": "image",
+      "params": {
+        "assetId": "heart",
+        "zoom": [
+          1.05,
+          1.25
+        ],
+        "focus": [
+          0.5,
+          0.5
+        ],
+        "fit": "cover"
+      }
+    },
+    {
+      "id": "outro",
+      "narration": [
+        "Follow for the next mission milestone."
+      ],
+      "factIds": [],
+      "template": "outro",
+      "params": {
+        "kicker": "Mission Control",
+        "cta": "FOLLOW\nFOR THE NEXT\nMILESTONE",
+        "footnote": "Source: NASA · Roman Space Telescope"
+      }
+    }
+  ],
+  "post": {
+    "title": "NASA's new space telescope just showed us 300 million stars 🔭",
+    "description": "NASA released the first images from the Nancy Grace Roman Space Telescope on 7 December 2026. Roman launched on 30 August 2026. Its Carina Nebula mosaic has more than a billion pixels and took 9 hours; previous telescopes would have needed over a month. Its view of the Milky Way's centre holds more than 300 million stars. Full science operations were expected to begin by 1 January 2027.\n\nThese are infrared images: the colours are assigned to wavelengths our eyes cannot see.\n\nSources:\nNASA: https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/\nNASA Science: https://science.nasa.gov/mission/roman-space-telescope/\n\nImages: NASA, STScI, Caltech/IPAC. Narration uses a synthetic voice.",
+    "hashtags": [
+      "#space",
+      "#nasa",
+      "#spaceexploration",
+      "#science",
+      "#romanspacetelescope"
+    ],
+    "coverAt": 0.3
+  }
+}

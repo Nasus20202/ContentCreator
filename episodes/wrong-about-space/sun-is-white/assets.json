@@ -1,0 +1,84 @@
+{
+  "assets": [
+    {
+      "id": "sun-eva",
+      "kind": "image",
+      "file": "assets/sun-eva.jpg",
+      "sha256": "d4d11892437b836e7507140d7bd28d25949551e10deb8cf8ada374a1592bc653",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss063e052528/iss063e052528~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss063e052528",
+        "title": "iss063e052528",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:39.431Z"
+    },
+    {
+      "id": "sun-red",
+      "kind": "image",
+      "file": "assets/sun-red.jpg",
+      "sha256": "4cef23a120032d5e814a3790b9ceb454e3c53da2923057dd7351f075b251a45b",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss036e028913/iss036e028913~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss036e028913",
+        "title": "sunset",
+        "credit": "NASA / JSC / Karen Nyberg",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:41.156Z"
+    },
+    {
+      "id": "sun-ground",
+      "kind": "image",
+      "file": "assets/sun-ground.jpg",
+      "sha256": "54245e3a7fe8f8042f738c71515ec5bf4f2861f663f0eff3ba6e3b706c8f3484",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/KSC-20261212-PH-SPX_0001/KSC-20261212-PH-SPX_0001~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/KSC-20261212-PH-SPX_0001",
+        "title": "SSpaceX Super Heavy Booster KSC Arrival",
+        "credit": "NASA / KSC / SpaceX",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:42.913Z"
+    },
+    {
+      "id": "sun-pumpkin",
+      "kind": "image",
+      "file": "assets/sun-pumpkin.jpg",
+      "sha256": "61d3e887cd1592392f8b09801cf441b3880b07091f5d28b6c8e0e4e4d2232dc3",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000952/GSFC_20171208_Archive_e000952~orig.jpg",
+        "pageUrl": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000952",
+        "title": "Boo!",
+        "credit": "NASA / GSFC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:44.688Z"
+    },
+    {
+      "id": "sun-orbit",
+      "kind": "image",
+      "file": "assets/sun-orbit.jpg",
+      "sha256": "f078563fec358f7435e5ad285711b1a2d22aef0a62f2f7014074e55f1de214d8",
+      "source": {
+        "provider": "nasa-images",
+        "url": "https://images-assets.nasa.gov/image/iss074e0795348/iss074e0795348~large.jpg",
+        "pageUrl": "https://images.nasa.gov/details/iss074e0795348",
+        "title": "A diamond‑like orbital sunset, also known as a sun glint, illuminates Earth’s thin atmosphere",
+        "credit": "NASA / JSC",
+        "license": "NASA media usage guidelines (not copyrighted unless noted)"
+      },
+      "aiGenerated": false,
+      "addedAt": "2026-12-21T20:33:46.283Z"
+    }
+  ]
+}
