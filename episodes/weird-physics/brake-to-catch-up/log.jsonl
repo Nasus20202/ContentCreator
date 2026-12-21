@@ -42,3 +42,6 @@
 {"ts":"2026-12-07T19:27:31.249Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"de8aa41"}
 {"ts":"2026-12-07T19:30:14.826Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/weird-physics/brake-to-catch-up-bfd03d10.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"de8aa41"}
 {"ts":"2026-12-07T19:30:14.831Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"de8aa41"}
+{"ts":"2026-12-21T21:18:44.307Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":45},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:45.271Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:45.282Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":469},"gitSha":"05026e1"}

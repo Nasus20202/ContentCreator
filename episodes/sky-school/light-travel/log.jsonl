@@ -96,3 +96,6 @@
 {"ts":"2026-11-15T08:41:20.134Z","actor":"claude","stage":"published","action":"episode.rename","details":{"from":"sky-school-light-travel-eu-central","to":"sky-school-light-travel","planHash":{"from":"a3b81750046d46f1","to":"d2b38e4bb92f426e"}},"gitSha":"0d80a88"}
 {"ts":"2026-11-26T17:25:15.882Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/light-travel-8aa62282.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:25:15.891Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:54.643Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":251},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:54.675Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:54.753Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":1489},"gitSha":"05026e1"}

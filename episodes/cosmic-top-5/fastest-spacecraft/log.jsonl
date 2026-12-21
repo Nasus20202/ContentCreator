@@ -55,3 +55,6 @@
 {"ts":"2026-12-04T18:33:44.241Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:34:16.299Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/fastest-spacecraft-7b42ef68.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:34:16.304Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"8fab356"}
+{"ts":"2026-12-21T21:18:48.447Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":48},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:48.473Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:48.475Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":473},"gitSha":"05026e1"}

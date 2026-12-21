@@ -91,3 +91,6 @@
 {"ts":"2026-12-04T16:37:31.683Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"a12fde3"}
 {"ts":"2026-12-04T16:59:27.055Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-tonight/2026-12-13-eu-central-68bb1ea1.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"a12fde3"}
 {"ts":"2026-12-04T16:59:27.060Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"a12fde3"}
+{"ts":"2026-12-21T21:18:48.531Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":145},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:49.397Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:49.413Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":1504},"gitSha":"05026e1"}

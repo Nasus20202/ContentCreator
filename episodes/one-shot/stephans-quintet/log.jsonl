@@ -26,3 +26,6 @@
 {"ts":"2026-11-26T18:30:38.312Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T18:32:23.399Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/stephans-quintet-05a38b3d.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T18:32:23.405Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:50.478Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":1456},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:50.505Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:50.507Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":45},"gitSha":"05026e1"}

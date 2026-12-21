@@ -92,3 +92,6 @@
 {"ts":"2026-12-04T16:37:20.160Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"a12fde3"}
 {"ts":"2026-12-04T16:59:13.249Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/geminids-radiant-eu-central-ac7bb431.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"a12fde3"}
 {"ts":"2026-12-04T16:59:13.254Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"a12fde3"}
+{"ts":"2026-12-21T21:18:49.545Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":82},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:50.426Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:50.471Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":289},"gitSha":"05026e1"}

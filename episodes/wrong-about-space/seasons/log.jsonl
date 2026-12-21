@@ -30,3 +30,6 @@
 {"ts":"2026-11-26T18:30:32.443Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T18:31:12.699Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/wrong-about-space/seasons-fe77610e.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T18:31:12.705Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:52.602Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":231},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:52.608Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":185},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:52.622Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}

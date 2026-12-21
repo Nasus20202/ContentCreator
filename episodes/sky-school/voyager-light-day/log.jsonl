@@ -36,3 +36,6 @@
 {"ts":"2026-11-15T08:41:25.484Z","actor":"claude","stage":"published","action":"episode.rename","details":{"from":"sky-school-voyager-light-day-eu-central","to":"sky-school-voyager-light-day","planHash":{"from":"1c17b548c62b4027","to":"de95a69d729574ac"}},"gitSha":"0d80a88"}
 {"ts":"2026-11-26T17:25:09.602Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/voyager-light-day-5a31bb97.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:25:09.610Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:54.772Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":62},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:55.582Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:55.654Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":198},"gitSha":"05026e1"}

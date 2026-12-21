@@ -29,3 +29,6 @@
 {"ts":"2026-12-15T21:41:09.893Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"c24fe82"}
 {"ts":"2026-12-15T21:42:29.517Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/solstice-shadow-eu-central-20b66cf3.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"c24fe82"}
 {"ts":"2026-12-15T21:42:29.522Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"c24fe82"}
+{"ts":"2026-12-21T21:18:43.206Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:43.222Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:43.267Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":38},"gitSha":"05026e1"}

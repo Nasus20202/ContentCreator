@@ -62,3 +62,6 @@
 {"ts":"2026-12-04T18:33:46.708Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:35:39.855Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/one-shot/gaia-magellanic-clouds-7ddb5eca.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:35:39.860Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"8fab356"}
+{"ts":"2026-12-21T21:18:46.439Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":35},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:47.348Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:47.381Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":439},"gitSha":"05026e1"}

@@ -51,3 +51,6 @@
 {"ts":"2026-11-26T18:30:34.027Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T18:31:26.825Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/biggest-moons-34c4e800.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T18:31:26.830Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:51.623Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":35},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:52.496Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:52.559Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":1114},"gitSha":"05026e1"}

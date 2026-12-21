@@ -108,3 +108,6 @@
 {"ts":"2026-11-26T17:24:41.163Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:24:58.742Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/twin-paradox-2bae828c.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:24:58.749Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:55.652Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":72},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:55.693Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:55.776Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":645},"gitSha":"05026e1"}

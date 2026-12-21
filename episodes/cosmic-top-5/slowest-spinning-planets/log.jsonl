@@ -36,3 +36,6 @@
 {"ts":"2026-12-07T19:27:28.098Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"de8aa41"}
 {"ts":"2026-12-07T19:29:43.705Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/cosmic-top-5/slowest-spinning-planets-50008703.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"de8aa41"}
 {"ts":"2026-12-07T19:29:43.710Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"de8aa41"}
+{"ts":"2026-12-21T21:18:45.292Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:46.351Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:46.370Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":10},"gitSha":"05026e1"}

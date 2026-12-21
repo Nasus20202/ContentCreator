@@ -58,3 +58,6 @@
 {"ts":"2026-12-04T18:33:45.051Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:34:38.912Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-12-09-bepicolombo-separation-3d3d0d7f.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:34:38.916Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"8fab356"}
+{"ts":"2026-12-21T21:18:47.473Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":17},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:48.385Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:48.398Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":558},"gitSha":"05026e1"}

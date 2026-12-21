@@ -43,3 +43,6 @@
 {"ts":"2026-11-14T21:12:26.933Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-school-pale-blue-dot-eu-central-6771d54a.mp4","targets":["instagram:submitted"]},"gitSha":"47c29b3"}
 {"ts":"2026-11-14T21:12:26.938Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"47c29b3"}
 {"ts":"2026-11-15T08:41:22.419Z","actor":"claude","stage":"published","action":"episode.rename","details":{"from":"sky-school-pale-blue-dot-eu-central","to":"sky-school-pale-blue-dot","planHash":{"from":"c65947efe8868759","to":"1511d662a662dcd9"}},"gitSha":"0d80a88"}
+{"ts":"2026-12-21T21:19:00.868Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":142},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:02.021Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":4},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:02.032Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":48},"gitSha":"05026e1"}

@@ -131,3 +131,6 @@
 {"ts":"2026-12-15T21:41:07.393Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"c24fe82"}
 {"ts":"2026-12-15T21:41:50.633Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-this-week/2026-12-21-eu-central-7977963a.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"c24fe82"}
 {"ts":"2026-12-15T21:41:50.638Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"c24fe82"}
+{"ts":"2026-12-21T21:18:44.276Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":85},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:44.284Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:44.306Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":1647},"gitSha":"05026e1"}

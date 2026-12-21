@@ -161,6 +161,9 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-sc
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-14T20:38 | youtube | 37 | 4 | — | Buffer API Post.metrics, updated 2026-11-14T20:19Z |
 | 2026-11-14T20:38 | tiktok | 4 | — | — | TikTok public profile grid, 2026-11-14 ~20:45 UTC |
+| 2026-12-21T21:19 | instagram | 142 | 4 | — | Buffer API Post.metrics, updated 2026-12-21T20:49Z |
+| 2026-12-21T21:19 | tiktok | 4 | 1 | — | Buffer API Post.metrics, updated 2026-12-18T08:51Z |
+| 2026-12-21T21:19 | youtube | 48 | 5 | — | Buffer API Post.metrics, updated 2026-12-21T21:10Z |
 
 ## Event log
 
@@ -211,3 +214,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-sc
 | 2026-11-14 21:12:26 | claude | publish | publish.submit | 47c29b3 |
 | 2026-11-14 21:12:26 | claude | published | stage.advance | 47c29b3 |
 | 2026-11-15 08:41:22 | claude | published | episode.rename | 0d80a88 |
+| 2026-12-21 21:19:00 | claude | published | metrics.add | 05026e1 |
+| 2026-12-21 21:19:02 | claude | published | metrics.add | 05026e1 |
+| 2026-12-21 21:19:02 | claude | published | metrics.add | 05026e1 |

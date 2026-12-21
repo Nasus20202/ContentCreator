@@ -134,3 +134,6 @@
 {"ts":"2026-11-14T21:12:19.325Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-this-week-2026-11-16-eu-central-b75585e6.mp4","targets":["instagram:submitted"]},"gitSha":"47c29b3"}
 {"ts":"2026-11-14T21:12:19.331Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"47c29b3"}
 {"ts":"2026-11-15T08:41:26.256Z","actor":"claude","stage":"published","action":"episode.rename","details":{"from":"sky-this-week-2026-11-16-eu-central","to":"sky-this-week-2026-11-16-eu-central","planHash":{"from":"a17d8b8b41c2c6cf","to":"a17d8b8b41c2c6cf"}},"gitSha":"0d80a88"}
+{"ts":"2026-12-21T21:19:00.983Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":344},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:02.595Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":5},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:02.738Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":1328},"gitSha":"05026e1"}

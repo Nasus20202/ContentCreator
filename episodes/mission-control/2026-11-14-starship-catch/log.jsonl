@@ -70,3 +70,6 @@
 {"ts":"2026-11-15T11:15:00.688Z","actor":"claude","stage":"qa-passed","action":"stage.advance","details":{"from":"rendered","to":"qa-passed","hashes":{}},"gitSha":"f9c99ca"}
 {"ts":"2026-11-15T11:16:05.386Z","actor":"human","stage":"approved","action":"stage.advance","details":{"from":"qa-passed","to":"approved","hashes":{}},"gitSha":"f9c99ca"}
 {"ts":"2026-11-15T11:16:53.417Z","actor":"claude","stage":"publish","action":"publish.reschedule","details":{"from":"2026-11-15T17:00:00.000Z","to":"2026-11-15T17:00:00.000Z","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"f9c99ca"}
+{"ts":"2026-12-21T21:18:59.909Z","actor":"claude","stage":"approved","action":"metrics.add","details":{"platform":"instagram","views":8},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:00.633Z","actor":"claude","stage":"approved","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:00.837Z","actor":"claude","stage":"approved","action":"metrics.add","details":{"platform":"youtube","views":1128},"gitSha":"05026e1"}

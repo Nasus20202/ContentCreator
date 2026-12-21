@@ -183,6 +183,14 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/m
 | tiktok | submitted | 6b1307bdeeb274c85cf90511 |  |
 | instagram | submitted | 6b1307be1925655da3b2e76b |  |
 
+## Metrics
+
+| At | Platform | Views | Likes | Avg view % | Source |
+| --- | --- | --- | --- | --- | --- |
+| 2026-12-21T21:18 | instagram | 17 | 0 | — | Buffer API Post.metrics, updated 2026-12-21T20:49Z |
+| 2026-12-21T21:18 | tiktok | 0 | 0 | — | Buffer API Post.metrics, updated 2026-12-21T07:27Z |
+| 2026-12-21T21:18 | youtube | 558 | 11 | — | Buffer API Post.metrics, updated 2026-12-21T21:10Z |
+
 ## Event log
 
 | Time (UTC) | Actor | Stage | Action | Git |
@@ -247,3 +255,6 @@ Media: https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/m
 | 2026-12-04 18:33:45 | claude | publish | publish.dry-run | 8fab356 |
 | 2026-12-04 18:34:38 | claude | publish | publish.submit | 8fab356 |
 | 2026-12-04 18:34:38 | claude | published | stage.advance | 8fab356 |
+| 2026-12-21 21:18:47 | claude | published | metrics.add | 05026e1 |
+| 2026-12-21 21:18:48 | claude | published | metrics.add | 05026e1 |
+| 2026-12-21 21:18:48 | claude | published | metrics.add | 05026e1 |

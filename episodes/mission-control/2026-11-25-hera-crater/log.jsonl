@@ -48,3 +48,6 @@
 {"ts":"2026-12-07T19:27:29.670Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"de8aa41"}
 {"ts":"2026-12-07T19:29:59.076Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/mission-control/2026-11-25-hera-crater-f6aa13f1.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"de8aa41"}
 {"ts":"2026-12-07T19:29:59.081Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"de8aa41"}
+{"ts":"2026-12-21T21:18:45.270Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:45.299Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":19},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:45.325Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":829},"gitSha":"05026e1"}

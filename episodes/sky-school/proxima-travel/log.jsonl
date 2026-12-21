@@ -128,3 +128,6 @@
 {"ts":"2026-11-26T17:52:02.884Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:52:22.234Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/proxima-travel-cc07ba4e.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:52:22.258Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:53.625Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:53.623Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":119},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:53.672Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":390},"gitSha":"05026e1"}

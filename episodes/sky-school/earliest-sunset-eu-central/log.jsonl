@@ -35,3 +35,6 @@
 {"ts":"2026-12-04T18:33:47.514Z","actor":"claude","stage":"publish","action":"publish.dry-run","details":{"mode":"schedule","media":"DRY-RUN","targets":["youtube:dry-run","tiktok:dry-run","instagram:dry-run"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:35:55.626Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/earliest-sunset-eu-central-26052b1f.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"8fab356"}
 {"ts":"2026-12-04T18:35:55.631Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"approved","to":"published","hashes":{}},"gitSha":"8fab356"}
+{"ts":"2026-12-21T21:18:46.357Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":3},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:46.397Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:46.408Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":347},"gitSha":"05026e1"}

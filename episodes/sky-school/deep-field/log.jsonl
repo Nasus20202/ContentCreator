@@ -30,3 +30,6 @@
 {"ts":"2026-11-14T21:12:23.538Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator/videos/sky-school-deep-field-eu-central-f5302bec.mp4","targets":["instagram:submitted"]},"gitSha":"47c29b3"}
 {"ts":"2026-11-14T21:12:23.543Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"47c29b3"}
 {"ts":"2026-11-15T08:41:17.853Z","actor":"claude","stage":"published","action":"episode.rename","details":{"from":"sky-school-deep-field-eu-central","to":"sky-school-deep-field","planHash":{"from":"c3d1f266e7601db5","to":"81a75f2e20553984"}},"gitSha":"0d80a88"}
+{"ts":"2026-12-21T21:19:00.930Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":151},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:01.934Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":3},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:19:01.941Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":848},"gitSha":"05026e1"}

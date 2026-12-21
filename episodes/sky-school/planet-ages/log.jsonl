@@ -44,3 +44,6 @@
 {"ts":"2026-11-26T17:25:21.682Z","actor":"claude","stage":"publish","action":"publish.submit","details":{"mode":"schedule","media":"https://raw.githubusercontent.com/Nasus20202/ContentCreator-assets/main/sky-school/planet-ages-68b56dc6.mp4","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:25:21.689Z","actor":"claude","stage":"published","action":"stage.advance","details":{"from":"published","to":"published","hashes":{}},"gitSha":"2178ad3"}
 {"ts":"2026-11-26T17:51:50.147Z","actor":"claude","stage":"publish","action":"publish.reschedule","details":{"from":"2026-12-05T17:00:00.000Z","to":"2026-11-27T17:00:00.000Z","targets":["youtube:submitted","tiktok:submitted","instagram:submitted"]},"gitSha":"2178ad3"}
+{"ts":"2026-12-21T21:18:53.714Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"instagram","views":114},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:54.555Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"tiktok","views":0},"gitSha":"05026e1"}
+{"ts":"2026-12-21T21:18:54.641Z","actor":"claude","stage":"published","action":"metrics.add","details":{"platform":"youtube","views":497},"gitSha":"05026e1"}
