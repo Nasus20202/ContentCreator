@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@react-three/fiber':
         specifier: ^9.8.2
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@remotion/bundler':
         specifier: 4.0.550
         version: 4.0.550(lightningcss@1.33.0)(postcss@8.5.35)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -202,7 +202,7 @@ importers:
         version: 4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@remotion/three':
         specifier: 4.0.550
-        version: 4.0.550(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(remotion@4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)
+        version: 4.0.550(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(remotion@4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.188.0)
       astronomy-engine:
         specifier: ^2.1.19
         version: 2.1.19
@@ -231,8 +231,8 @@ importers:
         specifier: 4.0.550
         version: 4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.187.0
-        version: 0.187.0
+        specifier: ^0.188.0
+        version: 0.188.0
       tonal:
         specifier: 6.20.0
         version: 6.20.0
@@ -2906,8 +2906,8 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
-  three@0.187.0:
-    resolution: {integrity: sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==}
+  three@0.188.0:
+    resolution: {integrity: sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==}
 
   tiny-invariant@1.3.3:
     resolution: {integrity: sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==}
@@ -3736,7 +3736,7 @@ snapshots:
       modern-tar: 0.8.7
       yargs: 18.2.1
 
-  '@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0)':
+  '@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)':
     dependencies:
       '@babel/runtime': 7.29.20
       '@types/webxr': 0.5.24
@@ -3747,7 +3747,7 @@ snapshots:
       react-use-measure: 2.1.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       scheduler: 0.28.0
       suspend-react: 0.1.3(react@19.3.1)
-      three: 0.187.0
+      three: 0.188.0
       use-sync-external-store: 1.7.0(react@19.3.1)
       zustand: 5.1.0(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     optionalDependencies:
@@ -4041,13 +4041,13 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@remotion/three@4.0.550(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(remotion@4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.187.0)':
+  '@remotion/three@4.0.550(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(remotion@4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(three@0.188.0)':
     dependencies:
-      '@react-three/fiber': 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.187.0)
+      '@react-three/fiber': 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       remotion: 4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      three: 0.187.0
+      three: 0.188.0
 
   '@remotion/timeline-utils@4.0.550(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
@@ -5806,7 +5806,7 @@ snapshots:
       commander: 2.20.3
       source-map-support: 0.5.21
 
-  three@0.187.0: {}
+  three@0.188.0: {}
 
   tiny-invariant@1.3.3: {}
 
